@@ -36,7 +36,6 @@
 
   // ---------- utilitários ----------
   const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
-  const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
   const RM = matchMedia('(prefers-reduced-motion: reduce)');
 
   // ---------- divisão do texto (uma vez, no load) ----------
@@ -99,197 +98,17 @@
     paint();
   }
 
-  // ---------- o sistema no seu setor ----------
-  const DATA = window.SETORES || [];
-  const app = document.getElementById('app');
-  const tabsBox = document.querySelector('.hero .tabs');
-  if (app && tabsBox && DATA.length) {
-    const view = app.querySelector('.app-view');
-    const navBox = app.querySelector('.app-nav');
-    const crumb = app.querySelector('[data-app-crumb]');
-    const setorLabel = app.querySelector('[data-app-setor]');
-    const ICONS = {
-      painel: '<path d="M4 4h7v7H4zM13 4h7v4h-7zM13 10h7v10h-7zM4 13h7v7H4z"/>',
-      comercial: '<path d="M3 5h18l-7 8v6l-4-2v-4z"/>',
-      financeiro: '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/>',
-      operacao: '<rect x="3" y="4" width="6" height="16" rx="1.5"/><rect x="11" y="4" width="10" height="7" rx="1.5"/><rect x="11" y="13" width="10" height="7" rx="1.5"/>',
-      assistente: '<path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/>'
-    };
-    let cur = DATA[0], curView = 'painel';
-
-    const tone = t => (t === 'ok' || t === 'warn' || t === 'alert') ? ' t-' + t : '';
-
-    const VIEWS = {
-      painel(s) {
-        const w = el('div', 'v-painel');
-        const h = el('div', 'v-head');
-        h.append(el('h4', null, 'Olá, Usuário'), el('p', null, 'Quarta-feira, 9 de dezembro'));
-        const k = el('div', 'v-kpis');
-        s.painel.kpis.forEach(x => {
-          const c = el('div', 'v-kpi' + tone(x.tone));
-          c.append(el('span', null, x.l), el('b', null, x.v), el('small', null, x.s));
-          k.appendChild(c);
-        });
-        const row = el('div', 'v-row');
-        const al = el('div', 'v-alert');
-        al.append(el('em', null, 'Alerta da IA'), el('strong', null, s.painel.alerta.titulo), el('p', null, s.painel.alerta.detalhe));
-        const go = el('button', 'v-link', 'Pedir ao assistente');
-        go.type = 'button';
-        go.addEventListener('click', () => show('assistente'));
-        al.appendChild(go);
-        const li = el('div', 'v-list');
-        li.appendChild(el('p', 'v-list-h', s.painel.lista.titulo));
-        s.painel.lista.itens.forEach(x => {
-          const r = el('div', 'v-li' + tone(x.tone));
-          r.append(el('i'), el('span', null, x.t), el('small', null, x.m));
-          li.appendChild(r);
-        });
-        row.append(al, li);
-        w.append(h, k, row);
-        return w;
-      },
-      comercial(s) {
-        const w = el('div', 'v-kanban');
-        s.comercial.colunas.forEach(col => {
-          const c = el('div', 'v-col');
-          const hd = el('p', 'v-col-h');
-          hd.append(el('span', null, col.nome), el('small', null, String(col.cards.length)));
-          c.appendChild(hd);
-          col.cards.forEach(x => {
-            const card = el('button', 'v-card');
-            card.type = 'button';
-            card.append(el('b', null, x.t), el('strong', null, x.v), el('small', null, x.m));
-            card.addEventListener('click', () => card.classList.toggle('picked'));
-            c.appendChild(card);
-          });
-          w.appendChild(c);
-        });
-        return w;
-      },
-      financeiro(s) {
-        const w = el('div', 'v-fin');
-        const k = el('div', 'v-kpis v-kpis-3');
-        s.financeiro.kpis.forEach(x => { const c = el('div', 'v-kpi'); c.append(el('span', null, x.l), el('b', null, x.v)); k.appendChild(c); });
-        const t = el('table', 'v-table');
-        const th = el('tr');
-        ['Lançamento', 'Vencimento', 'Valor', 'Status'].forEach(x => th.appendChild(el('th', null, x)));
-        t.appendChild(th);
-        s.financeiro.linhas.forEach(x => {
-          const r = el('tr');
-          const st = el('td');
-          st.appendChild(el('span', 'v-pill v-' + x.st, x.st));
-          r.append(el('td', null, x.t), el('td', null, x.d), el('td', 'num', x.v), st);
-          t.appendChild(r);
-        });
-        w.append(k, t);
-        return w;
-      },
-      operacao(s) {
-        const w = el('div', 'v-op');
-        w.appendChild(el('p', 'v-list-h', s.operacao.titulo));
-        const t = el('table', 'v-table');
-        const th = el('tr');
-        s.operacao.colunas.forEach(x => th.appendChild(el('th', null, x)));
-        t.appendChild(th);
-        s.operacao.linhas.forEach(line => {
-          const r = el('tr');
-          line.forEach(cell => {
-            const td = el('td');
-            if (cell && typeof cell === 'object') td.appendChild(el('span', 'v-pill' + tone(cell.tone), cell.txt));
-            else td.textContent = cell;
-            r.appendChild(td);
-          });
-          t.appendChild(r);
-        });
-        w.appendChild(t);
-        return w;
-      },
-      assistente(s) {
-        const w = el('div', 'v-chat');
-        w.appendChild(el('p', 'v-q', s.assistente.pergunta));
-        const a = el('div', 'v-a');
-        s.assistente.resposta.forEach(p => a.appendChild(el('p', null, p)));
-        w.appendChild(a);
-        const ap = el('div', 'v-approve');
-        const txt = el('div');
-        txt.append(el('em', null, 'O assistente quer fazer isto'), el('b', null, s.assistente.tarefa.titulo), el('small', null, 'Responsável: ' + s.assistente.tarefa.quem));
-        const btns = el('div', 'v-approve-b');
-        const ok = el('button', 'v-ok', 'Permitir');
-        const no = el('button', 'v-no', 'Não permitir');
-        ok.type = no.type = 'button';
-        ok.addEventListener('click', () => { ap.classList.add('done'); btns.replaceChildren(el('span', 'v-done', 'Aprovado. Tarefa criada e registrada no histórico.')); });
-        no.addEventListener('click', () => { ap.classList.add('done'); btns.replaceChildren(el('span', 'v-done v-done-no', 'Recusado. Nada foi feito.')); });
-        btns.append(ok, no);
-        ap.append(txt, btns);
-        w.appendChild(ap);
-        return w;
-      }
-    };
-
-    const LABEL = s => ({ painel: 'Painel', comercial: 'Comercial', financeiro: 'Financeiro', operacao: s.opNome, assistente: 'Assistente' });
-
-    function buildNav() {
-      navBox.textContent = '';
-      const lab = LABEL(cur);
-      Object.keys(VIEWS).forEach(k => {
-        const b = el('button');
-        b.type = 'button';
-        b.dataset.v = k;
-        b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + ICONS[k] + '</svg>';
-        b.appendChild(document.createTextNode(lab[k]));
-        if (k === curView) b.setAttribute('aria-current', 'page');
-        b.addEventListener('click', () => show(k));
-        navBox.appendChild(b);
+  // ---------- vídeo dos setores: toca só quando está na tela ----------
+  document.querySelectorAll('video[data-autoplay]').forEach(v => {
+    if (RM.matches || !('IntersectionObserver' in window)) { v.controls = true; return; }
+    v.muted = true;
+    new IntersectionObserver(es => {
+      es.forEach(e => {
+        if (e.isIntersecting) { const p = v.play(); if (p && p.catch) p.catch(() => {}); }
+        else if (!v.paused) v.pause();
       });
-    }
-    function show(k) {
-      curView = k;
-      navBox.querySelectorAll('button').forEach(b => b.toggleAttribute('aria-current', b.dataset.v === k));
-      navBox.querySelectorAll('button[aria-current]').forEach(b => b.setAttribute('aria-current', 'page'));
-      crumb.textContent = LABEL(cur)[k];
-      const next = VIEWS[k](cur);
-      if (RM.matches) { view.replaceChildren(next); return; }
-      view.classList.add('swap');
-      setTimeout(() => { view.replaceChildren(next); view.classList.remove('swap'); }, 160);
-    }
-    const tabs = DATA.map((s, i) => {
-      const t = el('button', null, s.nome);
-      t.type = 'button';
-      t.setAttribute('role', 'tab');
-      t.id = 'tab-' + s.id;
-      t.setAttribute('aria-controls', 'app');
-      t.setAttribute('aria-selected', i === 0 ? 'true' : 'false');
-      t.tabIndex = i === 0 ? 0 : -1;
-      tabsBox.appendChild(t);
-      return t;
-    });
-    function pick(i, focus) {
-      cur = DATA[i];
-      tabs.forEach((t, j) => { t.setAttribute('aria-selected', j === i ? 'true' : 'false'); t.tabIndex = j === i ? 0 : -1; });
-      if (focus) tabs[i].focus();
-      app.setAttribute('aria-labelledby', tabs[i].id);
-      setorLabel.textContent = cur.nome;
-      curView = 'painel';
-      buildNav();
-      show('painel');
-    }
-    tabs.forEach((t, i) => {
-      t.addEventListener('click', () => pick(i, false));
-      t.addEventListener('keydown', e => {
-        let n = null;
-        if (e.key === 'ArrowRight') n = (i + 1) % tabs.length;
-        if (e.key === 'ArrowLeft') n = (i - 1 + tabs.length) % tabs.length;
-        if (e.key === 'Home') n = 0;
-        if (e.key === 'End') n = tabs.length - 1;
-        if (n !== null) { e.preventDefault(); pick(n, true); }
-      });
-    });
-    setorLabel.textContent = cur.nome;
-    buildNav();
-    crumb.textContent = 'Painel';
-    view.replaceChildren(VIEWS.painel(cur));
-    app.setAttribute('aria-labelledby', tabs[0].id);
-  }
+    }, { threshold: 0.25 }).observe(v);
+  });
 
 
 })();

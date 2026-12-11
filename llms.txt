@@ -1,0 +1,65 @@
+# Maximus
+
+> A Maximus descobre onde a operação de empresas de serviços trava, constrói o sistema sob medida e as automações com IA, e acompanha até virar rotina. Fica em Nova Petrópolis, RS.
+
+<!-- URL CANÔNICA: https://maximus-site-ecru.vercel.app/ . Trocar aqui, nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml, llms.txt e site.webmanifest quando o domínio maximusflow.com for ligado. -->
+
+A Maximus é uma assessoria de estratégia com IA e automações: entende a operação da empresa, constrói o sistema dela e acompanha o resultado. Começou em 2025, construindo automações e sistemas para empresas pela internet. Os sócios são Marco Hartz e Gustavo.
+
+Atende empresas de serviços. A visita é presencial para empresas da Serra Gaúcha e do Vale do Caí, e por videochamada para as outras regiões.
+
+Nome legal: Maximus Flow. CNPJ 69.163.198/0001-20.
+
+## O que a Maximus faz
+
+- Diagnóstico da operação: mapeia processos e gargalos com cada pessoa do time e entrega a lista de prioridades, o que destrava a operação e dá resultado mais rápido.
+- Sistema sob medida: desenvolve sistemas do zero, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
+- Automação de processos com IA: tira as tarefas repetitivas (digitar, copiar, conferir, cobrar). Inclui atendimento no WhatsApp, follow-up comercial, postagens programadas e um assistente de IA que responde com os dados da empresa. A IA não age sozinha: toda ação passa pela aprovação de alguém do time.
+- Painel do dono: os números que importam numa tela só, atualizados sozinhos.
+
+Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, Operação, Assistente de IA e Painel do dono.
+
+## Como funciona
+
+1. Visita (gratuita): presencial na Serra Gaúcha e no Vale do Caí, por videochamada nas outras regiões. A empresa conta onde trava.
+2. Diagnóstico (2 semanas): processos e gargalos mapeados com cada pessoa do time. Resultado: a lista de prioridades.
+3. Construção sob medida (1 mês): em um mês a empresa já usa o sistema base no dia a dia. Depois entram as automações, na ordem da lista.
+4. Evolução (contínua): ajustes, documentação e acompanhamento. O sistema fica no ar 24 horas, com aviso automático se algo cair.
+
+## Segurança e propriedade
+
+- Um servidor só da empresa cliente; os dados não dividem espaço com os de outra empresa.
+- Cada pessoa vê o que é dela, e a IA obedece a mesma regra.
+- Tudo fica registrado num histórico que não se apaga.
+- Código, dados e acessos ficam com a empresa cliente. Se ela encerrar com a Maximus, nada é desligado.
+
+## Clientes citados no site
+
+- FORVM (importação)
+- Casagrande (gestão comercial)
+- Super Render (construção, Austrália)
+
+## Perguntas frequentes
+
+- Já temos um ERP. Por que contratar vocês? O ERP guarda os dados, mas não diz onde o trabalho trava. A Maximus começa antes: conversa com cada pessoa, encontra os gargalos e monta o passo a passo. Na maioria das vezes o ERP fica, e o que é construído conversa com ele.
+- Quanto tempo leva? O levantamento da operação leva duas semanas. Em um mês, a empresa já usa o sistema base. Depois entram as automações, uma de cada vez, na ordem de prioridade.
+- Vocês fazem a automação que a gente pedir? Primeiro a que der mais resultado, segundo a lista de prioridades do diagnóstico.
+- Vocês desenvolvem um sistema do zero? Sim, sistemas sob medida, do zero.
+- Quanto custa? A visita é gratuita. O projeto depende do tamanho da operação e do que o sistema vai ter, e o valor fica fechado na proposta.
+- Precisamos trocar o que usamos hoje? Não. O sistema se conecta com o que a empresa já usa.
+- E se o time não usar? O sistema nasce das conversas com cada pessoa e sai em partes testadas por quem vai usar. A Maximus acompanha o time até virar rotina.
+- A IA mexe nas coisas sozinha? Não. Ela responde, sugere e prepara; toda ação passa pela aprovação de alguém do time.
+- De quem são o sistema e os dados? Da empresa cliente.
+- A visita precisa ser presencial? Na Serra Gaúcha e no Vale do Caí, a Maximus pode ir até a empresa. Fora dessa região, por videochamada.
+
+## Contato
+
+- Agendar uma visita (gratuita e sem compromisso) pelo WhatsApp: [+55 54 99945-0868](https://wa.me/5554999450868)
+- E-mail: [marco.hartz@maximusflow.com](mailto:marco.hartz@maximusflow.com)
+- LinkedIn de Marco Hartz: [linkedin.com/in/marcoavhartz](https://www.linkedin.com/in/marcoavhartz/)
+
+## Páginas
+
+- [Página inicial](https://maximus-site-ecru.vercel.app/): o que a Maximus faz, como funciona, segurança, quem somos e perguntas frequentes
+- [Política de privacidade](https://maximus-site-ecru.vercel.app/privacidade.html): como os dados pessoais são tratados, conforme a LGPD
+- [Termos de uso](https://maximus-site-ecru.vercel.app/termos.html): regras de uso do site, visitas e propostas

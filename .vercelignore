@@ -6,3 +6,16 @@ assets/logos/maximus.png
 .env*
 hero-*.html
 assets/heroes.css
+assets/setores-data.js
+assets/video/coreos-setores.mp4
+assets/video/coreos-setores.jpg
+assets/logos/forvm.png
+assets/logos/casagrande.png
+assets/logos/super-render.png
+assets/img/marco.jpg
+assets/img/gustavo.jpg
+# fontes auto-hospedadas (opção A, não usada): tirar esta linha se o <head> passar a usar assets/fonts
+assets/fonts
+.impeccable
+.gitignore
+assets/logos/maximus-wordmark.png

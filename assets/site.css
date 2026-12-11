@@ -824,3 +824,77 @@ section:not(.hero){border-top:1px solid var(--hair)}
 }
 @media (max-width:640px){.hv-chaos{height:500px}.hv-chaos .hv-core{top:auto;bottom:0;transform:translateX(-50%)}}
 .hv-b1 .hv-kpis b{font-size:17px;white-space:nowrap}.hv-b1 .hv-kpis span{font-size:10.5px}
+
+/* ===== Ajustes de celular e tablet (11/12) ===== */
+/* contraste dos cards do hero (todas as larguras) */
+.hv-b1 .k-bar i{background:#B85A36}
+.k-wa .b small{color:#A8A091}
+
+/* quem somos: a regra de 2 colunas da rodada 6 vinha depois do media query */
+@media (max-width:860px){.quem{grid-template-columns:minmax(0,1fr)}}
+
+/* como funciona: "Você sai com" alinhado no pé de cada coluna */
+@media (min-width:641px) and (max-width:1100px){
+  @supports (grid-template-rows:subgrid){
+    .steps li{display:grid;grid-row:span 5;grid-template-rows:subgrid;row-gap:6px;align-content:start}
+    .steps li > *{min-width:0}
+    .steps .st-n,.steps .st-time{justify-self:start}
+  }
+}
+
+/* setores: card curto sem vão no meio */
+@media (min-width:641px) and (max-width:1000px){.mod-cards .mod-res{margin-top:0}}
+
+/* rodapé: 3 colunas abaixo da marca, e-mail e WhatsApp cabem */
+@media (min-width:901px) and (max-width:1100px){
+  .foot-top{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .foot-brand{grid-column:1/-1}
+}
+.foot-col a{overflow-wrap:anywhere}
+
+/* áreas de toque */
+@media (max-width:1100px){
+  .nav .brand{padding-block:13px;margin-block:-13px}
+  .foot-col{gap:0}
+  .foot-col a{display:inline-flex;align-items:center;min-height:44px;align-self:flex-start}
+}
+
+/* hero no tablet: h1 usa a largura, cards em volta do painel sem cobrir */
+@media (min-width:641px) and (max-width:1100px){
+  .hero .t1{max-width:24ch;font-size:clamp(40px,5.2vw,54px)}
+  .hv-b1.hv-chaos{height:600px}
+  .hv-b1 .frag{width:190px}
+  .hv-b1 .hv-core{width:250px}
+  .hv-b1 .f1{left:8px;top:0}
+  .hv-b1 .f3{left:8px;top:190px}
+  .hv-b1 .f5{left:8px;top:auto;bottom:4px;width:180px}
+  .hv-b1 .f2{right:8px;left:auto;top:4px}
+  .hv-b1 .f4{right:8px;left:auto;top:236px;width:170px}
+  .hv-b1 .f6{right:8px;left:auto;top:auto;bottom:4px}
+}
+@media (min-width:901px) and (max-width:1100px){
+  .hv-b1 .f1{left:5%}.hv-b1 .f5{left:9%}
+  .hv-b1 .f2{right:6%}.hv-b1 .f6{right:9%}
+}
+
+/* hero no celular: os dois cards lado a lado acima do painel */
+@media (max-width:640px){
+  .hv-b1.hv-chaos{height:550px;margin-inline:calc(8px - var(--pad))}
+  .hv-b1 .hv-core{width:min(300px,86%)}
+  .hv-b1 .f1{left:4px;top:0;width:182px}
+  .hv-b1 .f2{right:4px;left:auto;top:8px;width:calc(100% - 204px)}
+  .hv-b1 .k-sheet table{font-size:10px}
+  .hv-b1 .k-sheet th,.hv-b1 .k-sheet td{padding:4px 5px}
+  .hv-b1 .k-bar span{white-space:normal;overflow-wrap:anywhere}
+  .st-out span,.final-proof span{font-size:12px}
+}
+
+/* formulários: rolam com o teclado aberto e o fechar fica à mão */
+.form-dlg{max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}
+.lead-form .chip{min-height:44px}
+@media (max-width:640px),(max-height:760px){
+  .lead-form{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))}
+  .lead-form .dlg-x{position:sticky;top:6px;grid-row:1;grid-column:1;justify-self:end;align-self:start;width:44px;height:44px;margin:-26px -22px 0 0;z-index:2;background:var(--raise);border-radius:2px}
+  .lead-form h2{grid-row:1;grid-column:1;padding-right:24px}
+}
+@media (min-width:441px) and (max-width:860px){.socios{max-width:560px}}
