@@ -22,8 +22,8 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 ## Como funciona
 
 1. Visita (gratuita): presencial na Serra Gaúcha e no Vale do Caí, por videochamada nas outras regiões. A empresa conta onde trava.
-2. Diagnóstico (2 semanas): processos e gargalos mapeados com cada pessoa do time. Resultado: a lista de prioridades.
-3. Construção sob medida (1 mês): em um mês a empresa já usa o sistema base no dia a dia. Depois entram as automações, na ordem da lista.
+2. Diagnóstico (2 a 4 semanas, conforme o número de áreas): conversas com o diretor e os sócios, com o gestor de cada área e com 1 ou 2 pessoas de cada área, de 10 a 18 conversas. Resultado: o mapa dos gargalos e a lista de prioridades. O diagnóstico tem valor próprio, informado na proposta, e é descontado 100% do projeto de quem segue com a construção.
+3. Construção sob medida (por etapas): começa pela prioridade número 1 da lista e segue uma de cada vez. A ordem segue o gargalo da operação, não o pedido.
 4. Evolução (contínua): ajustes, documentação e acompanhamento. O sistema fica no ar 24 horas, com aviso automático se algo cair.
 
 ## Segurança e propriedade
@@ -35,17 +35,17 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 
 ## Clientes citados no site
 
-- FORVM (importação)
-- Casagrande (gestão comercial)
+- FORVM (importação). Case: [cases/forvm.html](https://maximus-site-ecru.vercel.app/cases/forvm.html). Sistemas de operação de importação, financeiro e funil comercial. Cada importação passou a ter responsável, prazo e alerta.
+- Casagrande (gestão comercial). Case: [cases/casagrande.html](https://maximus-site-ecru.vercel.app/cases/casagrande.html). Plataforma com agentes de IA para tarefas repetitivas do time comercial (análise de ligação, relatório de viagem, avaliação de entrevista) e um roteirizador de visitas.
 - Super Render (construção, Austrália)
 
 ## Perguntas frequentes
 
 - Já temos um ERP. Por que contratar vocês? O ERP guarda os dados, mas não diz onde o trabalho trava. A Maximus começa antes: conversa com cada pessoa, encontra os gargalos e monta o passo a passo. Na maioria das vezes o ERP fica, e o que é construído conversa com ele.
-- Quanto tempo leva? O levantamento da operação leva duas semanas. Em um mês, a empresa já usa o sistema base. Depois entram as automações, uma de cada vez, na ordem de prioridade.
+- Quanto tempo leva? A visita leva de 1 a 2 horas. O diagnóstico leva de 2 a 4 semanas, conforme o número de áreas da empresa. Depois, a construção começa pela prioridade número 1 e segue uma etapa de cada vez.
 - Vocês fazem a automação que a gente pedir? Primeiro a que der mais resultado, segundo a lista de prioridades do diagnóstico.
 - Vocês desenvolvem um sistema do zero? Sim, sistemas sob medida, do zero.
-- Quanto custa? A visita é gratuita. O projeto depende do tamanho da operação e do que o sistema vai ter, e o valor fica fechado na proposta.
+- Quanto custa? A visita é gratuita. O diagnóstico tem um valor que depende do tamanho da empresa, informado na proposta, e é descontado 100% do projeto se a empresa seguir com a construção. Quem já sabe o sistema que precisa recebe direto a proposta de desenvolvimento.
 - Precisamos trocar o que usamos hoje? Não. O sistema se conecta com o que a empresa já usa.
 - E se o time não usar? O sistema nasce das conversas com cada pessoa e sai em partes testadas por quem vai usar. A Maximus acompanha o time até virar rotina.
 - A IA mexe nas coisas sozinha? Não. Ela responde, sugere e prepara; toda ação passa pela aprovação de alguém do time.

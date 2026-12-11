@@ -898,3 +898,36 @@ section:not(.hero){border-top:1px solid var(--hair)}
   .lead-form h2{grid-row:1;grid-column:1;padding-right:24px}
 }
 @media (min-width:441px) and (max-width:860px){.socios{max-width:560px}}
+
+/* ===== Rodada 11 (11/12): pesquisa de mercado e cases ===== */
+/* abertura: segundo caminho discreto e linha local */
+.cta-row{align-items:center}
+.cta-alt{font:500 15px/1.3 var(--body);color:var(--ink);text-decoration:underline;text-decoration-color:rgba(236,230,218,.35);text-underline-offset:4px;padding:12px 4px;min-height:44px;display:inline-flex;align-items:center}
+.cta-alt:hover{text-decoration-color:var(--accent)}
+/* clientes: logos viram links para os cases */
+.cli-link{display:flex;flex-direction:column;align-items:center;gap:18px;text-decoration:none;color:inherit;padding:8px 12px;border-radius:4px}
+.cli-link img{transition:opacity .25s var(--ease)}
+.cli-link:hover img{opacity:.75}
+.cli-grid .cli-case{font:400 11px/1 var(--mono);letter-spacing:.08em;text-transform:none;color:var(--accent);border-bottom:1px solid currentColor;padding-bottom:3px}
+.cli-local{margin-top:14px;font-size:15px;color:var(--text-secondary)}
+/* dores: lista corrida com marcador âmbar, sem cartão */
+.dor-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,64px)}
+.dor{border-top:0;border-bottom:1px solid var(--hair);padding:22px 0 22px 34px}
+.dor::before{content:"";position:absolute;left:0;top:34px;width:16px;height:2px;background:var(--accent)}
+@media (max-width:760px){.dor-grid{grid-template-columns:1fr}.dor{padding:18px 0 18px 30px}.dor::before{top:30px}}
+/* o que muda: ícone por item, sem caixa */
+.muda-grid{gap:clamp(28px,3vw,44px) clamp(28px,4vw,64px)}
+.muda-grid li{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:22px;row-gap:10px;align-content:start;padding:0;border:0;background:none}
+.muda-ico{grid-row:span 2;width:56px;height:56px;display:grid;place-items:center;border:1px solid var(--accent);border-radius:2px;background:var(--accent-muted)}
+.muda-ico svg{width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+@media (max-width:760px){.muda-ico{width:46px;height:46px}.muda-ico svg{width:22px;height:22px}.muda-grid li{column-gap:16px}}
+/* como funciona: prioridade pelo gargalo */
+.gargalo{margin-top:clamp(40px,5vw,64px);padding:clamp(26px,3.2vw,40px);border:1px solid var(--accent);background:linear-gradient(120deg,rgba(217,149,28,.12),rgba(217,149,28,.02));display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,48px);align-items:center}
+.gargalo h3{margin:0;font:500 clamp(28px,2.8vw,40px)/1.1 var(--serif);color:var(--ink);letter-spacing:-.01em}
+.gargalo h3 em{font-family:var(--serif);font-style:italic;color:var(--accent);font-weight:400}
+.gargalo p{margin:0;font-size:clamp(17px,1.3vw,19px);line-height:1.55;color:var(--ink);opacity:.86}
+@media (max-width:860px){.gargalo{grid-template-columns:1fr}}
+/* espaço da foto real (C3), escondido até a foto existir */
+.campo-foto{margin:clamp(32px,4vw,48px) 0 0}
+.campo-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--hair)}
+.campo-foto figcaption{margin-top:10px;font:400 13px/1.4 var(--mono);color:var(--text-secondary)}

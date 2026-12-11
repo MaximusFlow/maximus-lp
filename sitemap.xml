@@ -2,6 +2,8 @@
 <!-- URL CANÔNICA: https://maximus-site-ecru.vercel.app/ . Trocar aqui, nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml, llms.txt e site.webmanifest quando o domínio maximusflow.com for ligado. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://maximus-site-ecru.vercel.app/</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://maximus-site-ecru.vercel.app/cases/forvm.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://maximus-site-ecru.vercel.app/cases/casagrande.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://maximus-site-ecru.vercel.app/privacidade.html</loc><lastmod>2026-12-11</lastmod></url>
   <url><loc>https://maximus-site-ecru.vercel.app/termos.html</loc><lastmod>2026-12-11</lastmod></url>
 </urlset>
