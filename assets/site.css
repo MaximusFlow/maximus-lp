@@ -921,12 +921,6 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .muda-ico{grid-row:span 2;width:56px;height:56px;display:grid;place-items:center;border:1px solid var(--accent);border-radius:2px;background:var(--accent-muted)}
 .muda-ico svg{width:26px;height:26px;fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 @media (max-width:760px){.muda-ico{width:46px;height:46px}.muda-ico svg{width:22px;height:22px}.muda-grid li{column-gap:16px}}
-/* como funciona: prioridade pelo gargalo */
-.gargalo{margin-top:clamp(40px,5vw,64px);padding:clamp(26px,3.2vw,40px);border:1px solid var(--accent);background:linear-gradient(120deg,rgba(217,149,28,.12),rgba(217,149,28,.02));display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(20px,3vw,48px);align-items:center}
-.gargalo h3{margin:0;font:500 clamp(28px,2.8vw,40px)/1.1 var(--serif);color:var(--ink);letter-spacing:-.01em}
-.gargalo h3 em{font-family:var(--serif);font-style:italic;color:var(--accent);font-weight:400}
-.gargalo p{margin:0;font-size:clamp(17px,1.3vw,19px);line-height:1.55;color:var(--ink);opacity:.86}
-@media (max-width:860px){.gargalo{grid-template-columns:1fr}}
 /* espaço da foto real (C3), escondido até a foto existir */
 .campo-foto{margin:clamp(32px,4vw,48px) 0 0}
 .campo-foto img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border:1px solid var(--hair)}
