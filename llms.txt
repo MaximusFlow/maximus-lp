@@ -2,7 +2,7 @@
 
 > A Maximus descobre onde a operação de empresas de serviços trava, constrói o sistema sob medida e as automações com IA, e acompanha até virar rotina. Fica em Nova Petrópolis, RS.
 
-<!-- URL CANÔNICA: https://maximus-site-ecru.vercel.app/ . Trocar aqui, nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml, llms.txt e site.webmanifest quando o domínio maximusflow.com for ligado. -->
+<!-- URL CANÔNICA: https://maximusflow.com/ . Aparece também nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml e llms.txt. -->
 
 A Maximus é uma assessoria de estratégia com IA e automações: entende a operação da empresa, constrói o sistema dela e acompanha o resultado. Começou em 2025, construindo automações e sistemas para empresas pela internet. Os sócios são Marco Hartz e Gustavo.
 
@@ -35,8 +35,8 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 
 ## Clientes citados no site
 
-- FORVM (importação). Case: [cases/forvm.html](https://maximus-site-ecru.vercel.app/cases/forvm.html). Sistemas de operação de importação, financeiro e funil comercial. Cada importação passou a ter responsável, prazo e alerta.
-- Casagrande (gestão comercial). Case: [cases/casagrande.html](https://maximus-site-ecru.vercel.app/cases/casagrande.html). Plataforma com agentes de IA para tarefas repetitivas do time comercial (análise de ligação, relatório de viagem, avaliação de entrevista) e um roteirizador de visitas.
+- FORVM (importação). Case: [cases/forvm.html](https://maximusflow.com/cases/forvm.html). Sistemas de operação de importação, financeiro e funil comercial. Cada importação passou a ter responsável, prazo e alerta.
+- Casagrande (gestão comercial). Case: [cases/casagrande.html](https://maximusflow.com/cases/casagrande.html). Plataforma com agentes de IA para tarefas repetitivas do time comercial (análise de ligação, relatório de viagem, avaliação de entrevista) e um roteirizador de visitas.
 - Super Render (construção, Austrália)
 
 ## Perguntas frequentes
@@ -60,6 +60,6 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 
 ## Páginas
 
-- [Página inicial](https://maximus-site-ecru.vercel.app/): o que a Maximus faz, como funciona, segurança, quem somos e perguntas frequentes
-- [Política de privacidade](https://maximus-site-ecru.vercel.app/privacidade.html): como os dados pessoais são tratados, conforme a LGPD
-- [Termos de uso](https://maximus-site-ecru.vercel.app/termos.html): regras de uso do site, visitas e propostas
+- [Página inicial](https://maximusflow.com/): o que a Maximus faz, como funciona, segurança, quem somos e perguntas frequentes
+- [Política de privacidade](https://maximusflow.com/privacidade.html): como os dados pessoais são tratados, conforme a LGPD
+- [Termos de uso](https://maximusflow.com/termos.html): regras de uso do site, visitas e propostas

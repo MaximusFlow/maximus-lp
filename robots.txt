@@ -1,4 +1,4 @@
-# URL CANÔNICA: https://maximus-site-ecru.vercel.app/ . Trocar aqui, nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml, llms.txt e site.webmanifest quando o domínio maximusflow.com for ligado.
+# URL CANÔNICA: https://maximusflow.com/ . Aparece também nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml e llms.txt.
 
 User-agent: *
 Allow: /
@@ -36,4 +36,4 @@ Allow: /
 User-agent: Applebot-Extended
 Allow: /
 
-Sitemap: https://maximus-site-ecru.vercel.app/sitemap.xml
+Sitemap: https://maximusflow.com/sitemap.xml

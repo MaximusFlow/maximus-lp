@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- URL CANÔNICA: https://maximus-site-ecru.vercel.app/ . Trocar aqui, nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml, llms.txt e site.webmanifest quando o domínio maximusflow.com for ligado. -->
+<!-- URL CANÔNICA: https://maximusflow.com/ . Aparece também nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml e llms.txt. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://maximus-site-ecru.vercel.app/</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://maximus-site-ecru.vercel.app/cases/forvm.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://maximus-site-ecru.vercel.app/cases/casagrande.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://maximus-site-ecru.vercel.app/privacidade.html</loc><lastmod>2026-12-11</lastmod></url>
-  <url><loc>https://maximus-site-ecru.vercel.app/termos.html</loc><lastmod>2026-12-11</lastmod></url>
+  <url><loc>https://maximusflow.com/</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://maximusflow.com/cases/forvm.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://maximusflow.com/cases/casagrande.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://maximusflow.com/privacidade.html</loc><lastmod>2026-12-12</lastmod></url>
+  <url><loc>https://maximusflow.com/termos.html</loc><lastmod>2026-12-12</lastmod></url>
 </urlset>
