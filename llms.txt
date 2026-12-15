@@ -37,7 +37,7 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 
 - FORVM (importação). Case: [cases/forvm.html](https://maximusflow.com/cases/forvm.html). Sistemas de operação de importação, financeiro e funil comercial. Cada importação passou a ter responsável, prazo e alerta.
 - Casagrande (gestão comercial). Case: [cases/casagrande.html](https://maximusflow.com/cases/casagrande.html). Plataforma com agentes de IA para tarefas repetitivas do time comercial (análise de ligação, relatório de viagem, avaliação de entrevista) e um roteirizador de visitas.
-- Super Render (construção, Austrália)
+- Super Render (construção). Case: [cases/super-render.html](https://maximusflow.com/cases/super-render.html). Ecossistema de seis sistemas com um login só: central, gestão de obras, comercial, indicadores e treinamento.
 
 ## Perguntas frequentes
 

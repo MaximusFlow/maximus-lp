@@ -1,3 +1,12 @@
 .vercel
 .env*
 .DS_Store
+hero-jornada.html
+hero-roma.html
+hero-solucoes.html
+# estudos da abertura: ficam só os fontes; os quadros publicados estão em assets/hero/
+estudos/hero-roma/seq
+estudos/hero-roma/solucoes/d
+estudos/hero-roma/solucoes/m
+estudos/hero-roma/*.mp4
+estudos/hero-roma/*.jpg
