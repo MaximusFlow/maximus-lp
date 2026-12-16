@@ -1,0 +1,39 @@
+# Everything listed here stays out of the image, so it is never served.
+# Repository and tooling
+.git
+.github
+.gitignore
+.dockerignore
+.vercel
+.vercelignore
+vercel.json
+.env*
+.DS_Store
+.impeccable
+Dockerfile
+# deploy/ is excluded in the Dockerfile; only deploy/nginx.conf goes in, as the server config
+deploy/production
+deploy/promote.sh
+README.md
+CLAUDE.md
+# Drafts and studies (in the repository, never on the site)
+estudos
+hero-*.html
+# Assets not used by the published pages
+assets/video/hero-scrub.mp4
+assets/video/hero-poster.jpg
+assets/video/hero-ending.jpg
+assets/telas
+assets/logos/maximus.png
+assets/logos/maximus-wordmark.png
+assets/heroes.css
+assets/setores-data.js
+assets/video/coreos-setores.mp4
+assets/video/coreos-setores.jpg
+assets/logos/forvm.png
+assets/logos/casagrande.png
+assets/logos/super-render.png
+assets/img/marco.jpg
+assets/img/gustavo.jpg
+# Self-hosted fonts (option A, not used): remove this line if the <head> starts using assets/fonts
+assets/fonts

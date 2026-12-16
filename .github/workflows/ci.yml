@@ -1,0 +1,32 @@
+name: CI
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  # Required to merge into main: the image builds and serves the pages.
+  build:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: docker build -t lp:ci .
+      - name: Serve and check the pages
+        run: |
+          docker run -d --name lp --read-only --tmpfs /tmp --tmpfs /var/cache/nginx --cap-drop ALL -p 8080:8080 lp:ci
+          for i in $(seq 1 20); do curl -fs http://127.0.0.1:8080/healthz > /dev/null && break; sleep 1; done
+          fail=0
+          for path in / /index.html /privacidade.html /termos.html /cases/forvm.html /cases/casagrande.html /cases/super-render.html /robots.txt /sitemap.xml /llms.txt /favicon.svg /site.webmanifest; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path")
+            echo "$code $path"; [ "$code" = 200 ] || fail=1
+          done
+          # Drafts and repository files must never be served.
+          for path in /estudos/ /hero-a.html /vercel.json /README.md /CLAUDE.md /Dockerfile /deploy/nginx.conf /.git/config; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path")
+            echo "$code $path (must be 404)"; [ "$code" = 404 ] || fail=1
+          done
+          docker logs lp
+          exit $fail
