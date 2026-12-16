@@ -1,0 +1,4 @@
+name: maximus-lp
+working_dir: deploy
+compose_files: [compose.yml]
+timeout: 5m
