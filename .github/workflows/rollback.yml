@@ -1,0 +1,45 @@
+name: Rollback
+# Points production back at an earlier image. The next Deploy run (a merge into main) moves it forward again:
+# fix main first, or turn the Deploy workflow off while the rollback has to hold.
+on:
+  workflow_dispatch:
+    inputs:
+      digest:
+        description: Digest of an earlier image (sha256:...)
+        required: true
+        type: string
+
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+env:
+  IMAGE: ghcr.io/maximusflow/maximus-lp
+
+jobs:
+  rollback:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: read
+      packages: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: docker/login-action@8aa5831fb8d48d8f76594c7ddde61ae58019f550 # v4.8.0
+        with:
+          registry: ghcr.io
+          username: ${{ github.actor }}
+          password: ${{ secrets.GITHUB_TOKEN }}
+      - name: Check that the image exists
+        run: docker buildx imagetools inspect "$IMAGE@$DIGEST" > /dev/null
+        env:
+          DIGEST: ${{ inputs.digest }}
+      - run: |
+          deploy/promote.sh "$IMAGE@$DIGEST" "revert(deploy): roll back to ${DIGEST:0:19}"
+        env:
+          DIGEST: ${{ inputs.digest }}
+          PRODUCTION_DEPLOY_KEY: ${{ secrets.PRODUCTION_DEPLOY_KEY }}

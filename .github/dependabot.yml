@@ -1,0 +1,14 @@
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule: { interval: weekly }
+    commit-message: { prefix: ci }
+  - package-ecosystem: docker
+    directory: /
+    schedule: { interval: weekly }
+    commit-message: { prefix: chore }
+    ignore:
+      # nginx stays on the stable line (1.30): patches only, never the mainline (1.31, 1.33...).
+      - dependency-name: nginxinc/nginx-unprivileged
+        update-types: ['version-update:semver-major', 'version-update:semver-minor']
