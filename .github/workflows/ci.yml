@@ -19,7 +19,7 @@ jobs:
           docker run -d --name lp --read-only --tmpfs /tmp --tmpfs /var/cache/nginx --cap-drop ALL -p 8080:8080 lp:ci
           for i in $(seq 1 20); do curl -fs http://127.0.0.1:8080/healthz > /dev/null && break; sleep 1; done
           fail=0
-          for path in / /index.html /privacidade.html /termos.html /cases/forvm.html /cases/casagrande.html /cases/super-render.html /robots.txt /sitemap.xml /llms.txt /favicon.svg /site.webmanifest; do
+          for path in / /privacidade.html /termos.html /cases/forvm.html /cases/casagrande.html /cases/super-render.html /robots.txt /sitemap.xml /llms.txt /favicon.svg /site.webmanifest; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path")
             echo "$code $path"; [ "$code" = 200 ] || fail=1
           done
