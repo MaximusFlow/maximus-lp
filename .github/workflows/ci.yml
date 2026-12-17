@@ -23,6 +23,12 @@ jobs:
             code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path")
             echo "$code $path"; [ "$code" = 200 ] || fail=1
           done
+          # One address per page: duplicates redirect, and a missing page is a real 404.
+          for pair in "/index.html 301" "/privacidade 301" "/cases/forvm 301" "/nao-existe 404"; do
+            set -- $pair
+            code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$1")
+            echo "$code $1 (must be $2)"; [ "$code" = "$2" ] || fail=1
+          done
           # Drafts and repository files must never be served.
           for path in /estudos/ /hero-a.html /vercel.json /README.md /CLAUDE.md /Dockerfile /deploy/nginx.conf /.git/config; do
             code=$(curl -s -o /dev/null -w '%{http_code}' "http://127.0.0.1:8080$path")
