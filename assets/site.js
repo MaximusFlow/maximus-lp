@@ -6,10 +6,11 @@
   const WHATSAPP = '5554999450868';
   const WA = {
     visita: 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nEmpresa:\nSetor:\nPessoas no time:',
-    orcamento: 'Oi, vim pelo site da Maximus. Quero um sistema sob medida para a minha empresa.\n\nEmpresa:\nO que o sistema precisa fazer:'
+    orcamento: 'Oi, vim pelo site da Maximus. Quero um sistema sob medida para a minha empresa.\n\nEmpresa:\nO que o sistema precisa fazer:',
+    site: 'Oi, quero um site para a minha empresa.\n\nEmpresa:\nPessoas na empresa:'
   };
   const waLink = t => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
-  const dlg = { visita: document.getElementById('dlg-visita'), orcamento: document.getElementById('dlg-orcamento') };
+  const dlg = { visita: document.getElementById('dlg-visita'), orcamento: document.getElementById('dlg-orcamento'), site: document.getElementById('dlg-site') };
   function wire(sel, kind) {
     document.querySelectorAll(sel).forEach(a => {
       a.href = waLink(WA[kind]); a.target = '_blank'; a.rel = 'noopener';
@@ -19,13 +20,28 @@
   }
   wire('a.wa', 'visita');
   wire('a.wa-orc', 'orcamento');
+  wire('a.wa-site', 'site');
+
+  // ---------- grava o contato do formulário do site antes de abrir o WhatsApp ----------
+  // Recebe um POST com JSON. Vazio: ainda não há destino e nada é gravado.
+  const LEAD_URL = '';
+  const query = new URLSearchParams(location.search);
+  const fromAd = query.has('gclid') || query.get('utm_source') === 'google';
+  function saveLead(lead) {
+    if (!LEAD_URL) return;
+    // keepalive: o envio termina mesmo se o celular trocar a página pelo WhatsApp
+    fetch(LEAD_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).catch(() => {});
+  }
   document.querySelectorAll('.lead-form').forEach(f => {
     f.addEventListener('submit', e => {
       if (e.submitter && e.submitter.value === 'cancel') return;
       const v = n => (f.elements[n] ? f.elements[n].value.trim() : '');
       const tipos = [...f.querySelectorAll('input[name="tipo"]:checked')].map(c => c.value).join(', ');
+      if (f.dataset.kind === 'site') saveLead({ nome: v('nome'), telefone: v('telefone'), empresa: v('empresa'), pessoas: v('pessoas'), gclid: query.get('gclid') || '', campanha: query.get('utm_campaign') || '' });
       const text = f.dataset.kind === 'visita'
         ? 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa')
+        : f.dataset.kind === 'site'
+        ? 'Oi, quero um site para a minha empresa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (fromAd ? '\nComo conheci: anúncio do Google' : '')
         : 'Oi, vim pelo site da Maximus e quero um sistema sob medida.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + (tipos ? '\nPreciso de: ' + tipos : '') + '\nO que o sistema precisa fazer: ' + v('dor');
       const origem = v('origem');
       window.open(waLink(text + (origem ? '\nComo conheci: ' + origem : '')), '_blank', 'noopener');
