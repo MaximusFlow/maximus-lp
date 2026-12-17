@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barro Azul Cerâmica · modelo de exemplo da Maximus</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#CF6238">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;display=swap">
+<link rel="stylesheet" href="modelo.css">
+<style>
+body{background:#FFF9F0;color:#14205E;font:400 18px/1.5 "Bricolage Grotesque",sans-serif}
+.l{width:min(1240px,100% - 40px);margin-inline:auto}
+h1,h2{font-weight:750;letter-spacing:-.045em;line-height:.94}
+h1{font-size:clamp(58px,10.6vw,158px)}h2{font-size:clamp(39px,5.6vw,82px)}
+.zap{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border:0;border-radius:14px;background:#1F3FBF;color:#fff;font:650 18px/1 "Bricolage Grotesque",sans-serif;cursor:pointer}.zap:hover{background:#14205E}
+.zap:focus-visible,a:focus-visible{outline:3px solid #1F3FBF;outline-offset:3px}
+.ab{position:relative;background:#CF6238;color:#FFF9F0;overflow:hidden}
+.ab img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 100%}
+.ab .l{position:relative;min-height:min(800px,92vh);display:flex;flex-direction:column;padding-block:26px 40px}
+.ab header{display:flex;justify-content:space-between;align-items:center;font-size:17px}.ab header span{font-weight:700}.ab nav{display:flex;gap:24px}.ab nav a{text-decoration:none}.ab nav a:hover{text-decoration:underline;text-underline-offset:5px}
+.ab h1{margin-top:16px}
+.pe{margin-top:auto;display:flex;justify-content:space-between;align-items:center;gap:24px}.pe p{font-size:20px;font-weight:500;max-width:30ch;line-height:1.3}
+.pc{padding-block:clamp(60px,7vw,104px)}
+.pc ul{margin-top:40px;display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pc li img{width:100%;aspect-ratio:8/9;object-fit:cover;border-radius:18px}.pc li div{display:flex;justify-content:space-between;gap:12px;margin-top:12px;font-weight:600}
+.vs{background:#1F3FBF;color:#FFF9F0;padding-block:clamp(60px,8vw,120px)}
+.vs .l{display:grid;grid-template-columns:1.2fr 1fr;gap:56px;align-items:end}
+.vs .zap{background:#FFF9F0;color:#14205E;margin-top:34px}.vs .zap:hover{background:#F5C9B2}
+.vs dl{display:grid;gap:18px;font-size:19px}.vs dt{font-weight:700}
+footer{padding:24px 0 32px;font-size:16px}
+@media (max-width:820px){.ab nav{display:none}.ab .l{min-height:660px;padding-block:20px 22px}.ab img{object-position:37% 100%}.ab h1{margin-top:18px}.pe{margin:12px 0 0;flex:1;flex-direction:column;align-items:stretch;justify-content:space-between;gap:14px}.pe p{font-size:20px}
+ .pc ul{grid-template-columns:1fr 1fr;gap:22px 12px}.pc li div{flex-direction:column;gap:0;font-size:17px;line-height:1.3}.vs .l{grid-template-columns:1fr;gap:40px}.zap{width:100%}}
+</style>
+</head>
+<body>
+<aside class="faixa" aria-label="Aviso">Modelo de exemplo, empresa fictícia. <a href="../">Quero um site assim</a></aside>
+<main>
+<section class="ab"><img src="/assets/oferta/ceramica-mesa.webp" width="1600" height="1100" alt="Vasos, canecas e tigelas de cerâmica sobre fundo laranja" fetchpriority="high"><div class="l"><header><span>Nova Petrópolis, RS</span><nav aria-label="Principal"><a href="#pecas">Peças</a><a href="#visita">Visite a loja</a></nav></header><h1>Barro Azul</h1><div class="pe"><p>Cerâmica feita à mão, uma peça por vez.</p><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Encomendar uma peça</button></div></div></section>
+<section class="pc" id="pecas"><div class="l"><h2>Saíram do forno</h2><ul><li><img src="/assets/oferta/ceramica-vaso.webp" width="640" height="720" alt="Vaso azul de bojo redondo" loading="lazy"><div><span>Vaso Bojo</span><span>R$ 240</span></div></li><li><img src="/assets/oferta/ceramica-canecas.webp" width="640" height="720" alt="Caneca clara e caneca azul" loading="lazy"><div><span>Caneca</span><span>R$ 78</span></div></li><li><img src="/assets/oferta/ceramica-tigelas.webp" width="640" height="720" alt="Três tigelas empilhadas" loading="lazy"><div><span>Trio de tigelas</span><span>R$ 195</span></div></li><li><img src="/assets/oferta/ceramica-terra.webp" width="640" height="720" alt="Vaso alto de terracota ao lado de um vaso baixo claro" loading="lazy"><div><span>Par Terra e Osso</span><span>R$ 310</span></div></li></ul></div></section>
+<section class="vs" id="visita"><div class="l"><div><h2>Vem ver de perto.</h2><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</button></div><dl><div><dt>Loja e ateliê</dt><dd>Avenida de Exemplo, 300, Nova Petrópolis</dd></div><div><dt>Horário</dt><dd>Todos os dias, 10h às 18h</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></div></section>
+</main>
+<footer><div class="l">Barro Azul Cerâmica, empresa fictícia. Preços de exemplo.</div></footer>
+<p class="aviso" role="status"></p>
+<script src="modelo.js" defer></script>
+</body>
+</html>

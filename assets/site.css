@@ -930,3 +930,10 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .legal .pg-faq{margin-top:56px;padding-top:28px}
 .legal .pg-faq .t2{font:500 clamp(28px,3.2vw,38px)/1.1 var(--serif);letter-spacing:-.01em;margin-bottom:8px}
 .legal .pg-faq summary{font-size:19px}
+
+/* ===== 17/12: botão para a página de sites (/site) ===== */
+.nav-site,.nav-site+.btn{white-space:nowrap;gap:0}
+.nav-site+.btn{margin-left:-14px}
+.nav-site+.btn::before{margin-right:10px}
+@media (max-width:520px){.nav{gap:10px}.nav-site+.btn{margin-left:0}.nav-site+.btn span{display:none}.nav .btn-sm{padding-inline:11px}.nav-site+.btn::before{margin-right:8px}}
+@media (max-width:389px){.nav{gap:8px}.nav .btn-sm{padding-inline:9px;font-size:14px}.nav-site span{display:none}.nav-site+.btn::before{display:none}}

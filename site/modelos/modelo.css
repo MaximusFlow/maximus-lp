@@ -1,0 +1,14 @@
+/* Shared by the three sample sites: reset, the "sample" strip and the WhatsApp notice. Each site keeps its own design in its page. */
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}
+ul{list-style:none}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+h1,h2,h3{text-wrap:balance}
+.faixa{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 18px;padding:9px 16px;background:#0A0908;color:#ECE6DA;font:400 13px/1.4 system-ui,sans-serif;text-align:center}
+.faixa a{color:#F2A007;text-underline-offset:3px;padding:4px 0}
+.aviso{position:fixed;left:50%;bottom:20px;z-index:20;transform:translate(-50%,24px);width:max-content;max-width:calc(100vw - 32px);padding:13px 18px;border-radius:10px;background:#0A0908;color:#fff;font:500 15px/1.35 system-ui,sans-serif;opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s}
+.aviso.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.aviso{transition:none}}
