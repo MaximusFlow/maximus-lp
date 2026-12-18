@@ -1,4 +1,4 @@
-// /site: the opening loop (search, website, WhatsApp) and the fixed button on phones.
+// /site: the opening loop (search, website, WhatsApp), the sample videos and the fixed button on phones.
 (() => {
   'use strict';
   const stage = document.querySelector('.palco');
@@ -58,6 +58,14 @@
       toggle.textContent = paused ? 'Continuar animação' : 'Pausar animação';
     });
     loop();
+  }
+
+  // Sample videos load and play only while on screen. With reduced motion the poster stays.
+  if (!RM.matches) {
+    const play = new IntersectionObserver(es => es.forEach(e => {
+      e.isIntersecting ? e.target.play().catch(() => {}) : e.target.pause();
+    }), { threshold: 0.25 });
+    document.querySelectorAll('.exc-v').forEach(v => play.observe(v));
   }
 
   // The fixed button shows only while no other "Quero meu site" is on screen.

@@ -5,50 +5,158 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Alba Verde Estética · modelo de exemplo da Maximus</title>
 <meta name="robots" content="noindex,follow">
-<meta name="theme-color" content="#DCE5DA">
+<meta name="theme-color" content="#16342A">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Forum&amp;family=Mulish:wght@400;600;700&amp;display=swap">
-<link rel="stylesheet" href="modelo.css">
+<link rel="stylesheet" href="modelo.css?v=20261218b">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-body{background:#DCE5DA;color:#22352B;font:400 17px/1.65 Mulish,sans-serif}
-.l{width:min(1120px,100% - 44px);margin-inline:auto}
-h1,h2{font-family:Forum,serif;font-weight:400;line-height:1.04}
-h1{font-size:clamp(45px,6.8vw,94px);letter-spacing:-.02em}h2{font-size:clamp(35px,4.4vw,60px);letter-spacing:-.01em}
-.topo{display:flex;align-items:center;justify-content:space-between;min-height:80px}
-.m{font:400 27px/1 Forum,serif}.topo nav{display:flex;gap:28px}.topo nav a{text-decoration:none}.topo nav a:hover{text-decoration:underline;text-underline-offset:6px}
-.zap{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 28px;border:0;border-radius:99px;background:#22352B;color:#fff;font:700 16px/1 Mulish,sans-serif;cursor:pointer}.zap:hover{background:#35523F}
-.zap:focus-visible,a:focus-visible{outline:3px solid #A4574A;outline-offset:3px}
-.ab{display:grid;grid-template-columns:1fr 1.05fr;align-items:end;gap:48px;padding-top:24px}
-.ab div{padding-bottom:84px;display:grid;gap:26px;justify-items:start}.ab p{font-size:19px;max-width:34ch}
-.ab figure{border-radius:420px 420px 0 0;overflow:hidden}.ab img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:56% 50%}
-.tr{background:#FBFCFA;padding-block:clamp(64px,8vw,116px)}
-.tr .l{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
-.tr li{display:grid;grid-template-columns:1fr auto;gap:2px 24px;padding:22px 0;border-top:1px solid #C7D3C4}.tr li:last-child{border-bottom:1px solid #C7D3C4}
-.tr b{font:400 27px/1.2 Forum,serif}.tr span{align-self:center;color:#55705A;font-weight:600;font-size:15px}.tr li p{grid-column:1/-1;color:#55665B;max-width:48ch}
-.cu{display:grid;grid-template-columns:1.1fr 1fr;background:#E9D2C5}
-.cu img{width:100%;height:100%;min-height:460px;object-fit:cover}
-.cu div{padding:clamp(40px,6vw,96px);display:grid;gap:22px;align-content:center;justify-items:start}.cu p{max-width:38ch;font-size:18px}
-.ct{padding-block:clamp(64px,8vw,116px);text-align:center}
-.ct .zap{margin-top:30px}.ct dl{margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:24px;border-top:1px solid #B5C4B3;padding-top:28px}.ct dt{font:400 23px/1.3 Forum,serif}
-footer{text-align:center;padding:22px 20px 34px;font-size:15px}
-@media (max-width:820px){.topo{min-height:66px}.topo nav{display:none}.m{font-size:25px}
- .ab{grid-template-columns:1fr;gap:26px;padding-top:6px}.ab div{order:1;padding-bottom:52px;gap:18px}.ab p{font-size:18px}.ab img{aspect-ratio:1/1.02}.zap{width:100%}
- .tr .l{grid-template-columns:1fr;gap:28px}.cu{grid-template-columns:1fr}.cu img{min-height:0;aspect-ratio:4/3}.cu div{padding:40px 22px 52px}.ct dl{grid-template-columns:1fr}}
+:root{--v:#16342A;--v2:#21463A;--f:#E4EAE2;--f2:#D3DDD2;--t2:#4B6256;--g:clamp(20px,5vw,72px);--ease:cubic-bezier(.16,1,.3,1)}
+body{background:var(--f);color:var(--v);font:400 18px/1.65 Mulish,sans-serif}
+h1,h2,h3{font-family:Forum,serif;font-weight:400;line-height:1.04;letter-spacing:-.015em}
+h2{font-size:clamp(40px,5.6vw,84px)}
+.l{width:min(1240px,100% - 2*var(--g));margin-inline:auto}
+:focus-visible{outline:3px solid #2F7A5C;outline-offset:3px;border-radius:6px}
+.zap{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 30px;border:0;border-radius:99px;background:var(--v);color:#fff;font-weight:700;font-size:17px;white-space:nowrap;text-decoration:none;transition:background .3s,transform .3s var(--ease)}
+.zap:hover{background:#2B5A4A}.zap:active{transform:scale(.98)}
+
+.topo{position:absolute;z-index:5;left:0;right:0;top:40px;display:flex;justify-content:space-between;align-items:center;padding:24px var(--g)}
+.m{font:400 29px/1 Forum,serif}.topo nav{display:flex;gap:30px}.topo nav a{text-decoration:none;font-weight:600;font-size:16px}.topo nav a:hover{text-decoration:underline;text-underline-offset:6px}
+
+/* hero: one hour of sun crosses the room */
+.hora{position:relative;height:340vh;background:#CFC4B2}
+.palco{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden}
+.palco picture img,.palco canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
+.palco canvas{opacity:0;transition:opacity .6s}.palco.gl canvas{opacity:1}
+.palco::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#efe7d8d9 0,#efe7d88c 30%,transparent 52%)}
+.fala{position:absolute;z-index:2;left:0;right:0;top:clamp(124px,16vh,170px);padding:0 var(--g);text-align:center;transition:opacity .5s,transform .8s var(--ease),visibility .5s}
+.fala h1,.fala h2{font-size:clamp(50px,8vw,128px);line-height:.96}
+.fala p{margin:18px auto 24px;max-width:38ch;font-size:clamp(17px,1.4vw,20px)}
+.js .fala:not(.on){opacity:0;visibility:hidden;transform:translateY(26px)}
+.relogio{position:absolute;z-index:2;right:var(--g);bottom:34px;display:flex;align-items:baseline;gap:14px;padding:12px 24px 10px;border-radius:99px;background:#f4f1e9e8;font:400 34px/1.1 Forum,serif;font-variant-numeric:tabular-nums}
+.relogio small{font:600 15px/1 Mulish,sans-serif}
+
+.trat{padding:clamp(90px,11vw,170px) 0}
+.trat .l{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(30px,6vw,100px);align-items:start}
+.trat h2{margin-bottom:36px}
+.trat label{position:relative;display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:baseline;padding:24px 0;border-top:1px solid #B2C2B4;cursor:pointer}
+.trat input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.trat b{font:400 clamp(28px,3.3vw,46px)/1.08 Forum,serif;transition:transform .6s var(--ease)}
+.trat label>span{font-weight:700;font-size:16px}
+.trat label p{grid-column:1/-1;max-width:46ch;color:var(--t2);font-size:17px;display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.trat label p i{font-style:normal;overflow:hidden}
+.trat label:hover b,.trat input:checked~b{transform:translateX(14px)}
+.trat input:checked~p{grid-template-rows:1fr}
+.trat input:focus-visible~b{outline:3px solid #2F7A5C;outline-offset:6px;border-radius:6px}
+.lado{position:sticky;top:56px;display:grid;gap:18px}
+.arco{position:relative;overflow:hidden;aspect-ratio:4/4.1;border-radius:999px 999px 24px 24px;background:#C5D0C3}
+.arco img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.07);transition:opacity .7s,transform 1.4s var(--ease)}
+.arco img.on{opacity:1;transform:none}
+.per{display:flex;gap:8px}
+.per label{flex:1;display:block;padding:0;border:0}
+.per label span{display:flex;align-items:center;justify-content:center;min-height:50px;border:1px solid #93A898;border-radius:99px;transition:background .25s,color .25s}
+.per input:checked+span{background:var(--v);color:#fff;border-color:var(--v)}
+.per input:focus-visible+span{outline:3px solid #2F7A5C;outline-offset:3px}
+.lado output{display:block;font-size:17px;line-height:1.5;min-height:3em}
+.lado .zap{width:100%}
+
+.vez{position:relative;overflow:hidden;min-height:min(900px,110svh);display:flex;align-items:flex-end;background:var(--v);color:#F1F4EE}
+.vez>img{position:absolute;inset:-7% 0;width:100%;height:114%;object-fit:cover;object-position:50% 70%;transform:translateY(calc((var(--p,.5) - .5)*-9%))}
+.vez::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 20%,#12291fe8 78%)}
+.vez .l{position:relative;z-index:1;padding:120px 0 70px;display:grid;grid-template-columns:1.3fr 1fr;gap:30px 60px;align-items:end}
+.vez p{font-size:20px;max-width:40ch}.vez .zap{margin-top:24px;background:#F1F4EE;color:var(--v)}.vez .zap:hover{background:#fff}
+
+.ritmo{background:var(--v);color:#F1F4EE;padding:clamp(80px,10vw,150px) 0}
+.ritmo ol{margin-top:54px;display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.ritmo li{padding:26px 34px 10px 0;border-top:1px solid #57786A}
+.ritmo h3{font-size:clamp(28px,2.8vw,40px);margin-bottom:12px}.ritmo p{color:#C9D6CC;max-width:30ch}
+
+.ct{padding:clamp(90px,11vw,170px) 0 60px;text-align:center}
+.ct h2{font-size:clamp(48px,8vw,124px);margin:0 auto 34px}.ct h2 span{display:block}
+.ct dl{margin-top:clamp(60px,8vw,110px);display:grid;grid-template-columns:repeat(3,1fr);gap:24px;text-align:left;border-top:1px solid #B2C2B4;padding-top:30px}
+.ct dt{font:400 26px/1.2 Forum,serif;margin-bottom:4px}
+footer{padding:22px 20px 34px;text-align:center;font-size:15px;color:var(--t2)}
+@media (max-width:820px){
+ body{font-size:17px}.topo{padding-block:18px}.topo nav{display:none}.hora{height:300vh}
+ .palco::after{background:linear-gradient(#efe7d8e0 0,#efe7d89e 38%,transparent 58%)}
+ .fala{top:112px}.fala h1,.fala h2{font-size:clamp(50px,15vw,72px)}.fala p{margin:14px auto 18px}
+ .relogio{right:auto;left:50%;transform:translateX(-50%);bottom:22px;width:max-content;font-size:29px}
+ .trat .l,.vez .l{grid-template-columns:1fr}.lado{position:static}.arco{aspect-ratio:4/4.2}
+ .ritmo ol,.ct dl{grid-template-columns:1fr}.ritmo li{padding:22px 0 30px}.ct .zap{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.hora{height:auto}.palco{position:relative}.trat *,.arco img{transition:none!important}}
 </style>
 </head>
 <body>
 <aside class="faixa" aria-label="Aviso">Modelo de exemplo, empresa fictícia. <a href="../">Quero um site assim</a></aside>
-<header class="topo l"><span class="m">Alba Verde</span><nav aria-label="Principal"><a href="#tratamentos">Tratamentos</a><a href="#contato">Contato</a></nav></header>
 <main>
-<section class="ab l"><div><h1>Uma hora só sua.</h1><p>Cuidados para o rosto e o corpo, com hora marcada, no centro de Gramado.</p><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Marcar horário</button></div><figure><img src="/assets/oferta/estetica-mesa.webp" width="1200" height="900" alt="Creme, sérum, pedras e folhas sobre uma base clara" fetchpriority="high"></figure></section>
-<section class="tr" id="tratamentos"><div class="l"><h2>Tratamentos</h2><ul><li><b>Limpeza de pele</b><span>60 min</span><p>Avaliação, extração e máscara para o seu tipo de pele.</p></li><li><b>Massagem relaxante</b><span>50 min</span><p>Costas, ombros e pernas, com óleo morno.</p></li><li><b>Drenagem linfática</b><span>50 min</span><p>Movimentos leves, para inchaço e pernas pesadas.</p></li><li><b>Design de sobrancelhas</b><span>30 min</span><p>Desenho pelo formato do rosto.</p></li></ul></div></section>
-<section class="cu"><img src="/assets/oferta/estetica-toalhas.webp" width="1200" height="900" alt="Toalhas enroladas, creme e pedras" loading="lazy"><div><h2>Primeira vez aqui?</h2><p>A gente conversa antes sobre a sua pele, o que você já usa e o que quer mudar.</p><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Tirar uma dúvida</button></div></section>
-<section class="ct l" id="contato"><h2>Escolha o dia. A gente confirma.</h2><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Marcar pelo WhatsApp</button><dl><div><dt>Endereço</dt><dd>Rua de Exemplo, 200, Gramado</dd></div><div><dt>Horário</dt><dd>Terça a sábado, 9h às 19h</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></section>
+<section class="hora" aria-labelledby="t">
+  <header class="topo"><span class="m">Alba Verde</span><nav aria-label="Principal"><a href="#tratamentos">Tratamentos</a><a href="#primeira">Primeira vez</a><a href="#contato">Contato</a></nav></header>
+  <div class="palco">
+    <picture><source media="(max-aspect-ratio:9/10)" srcset="/assets/oferta/alba/m-poster.webp" width="510" height="906"><img src="/assets/oferta/alba/d-poster.webp" width="1152" height="690" alt="Sala de massagem com maca de madeira, oliveira e janelas em arco, com o sol entrando" fetchpriority="high"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="fala on"><h1 id="t">Uma hora só sua.</h1><p>Cuidados para o rosto e o corpo, com hora marcada, no centro de Gramado.</p><a class="zap" href="#tratamentos">Marcar horário</a></div>
+    <div class="fala"><h2>O celular fica na porta.</h2></div>
+    <div class="fala"><h2>E o sol muda de lugar.</h2></div>
+    <p class="relogio" aria-hidden="true"><span>14:00</span><small>0 min</small></p>
+  </div>
+</section>
+
+<section class="trat" id="tratamentos"><form class="l" data-msg="Oi! Quero marcar {trat}, de preferência {per}. Que dias vocês têm?">
+  <div><h2>Escolha o seu cuidado</h2>
+    <label><input type="radio" name="trat" value="limpeza de pele" data-i="0" checked><b>Limpeza de pele</b><span>60 min</span><p><i>Avaliação, extração e máscara para o seu tipo de pele.</i></p></label>
+    <label><input type="radio" name="trat" value="massagem relaxante" data-i="1"><b>Massagem relaxante</b><span>50 min</span><p><i>Costas, ombros e pernas, com óleo morno.</i></p></label>
+    <label><input type="radio" name="trat" value="drenagem linfática" data-i="2"><b>Drenagem linfática</b><span>50 min</span><p><i>Movimentos leves, para inchaço e pernas pesadas.</i></p></label>
+    <label><input type="radio" name="trat" value="design de sobrancelhas" data-i="3"><b>Design de sobrancelhas</b><span>30 min</span><p><i>Desenho pelo formato do rosto.</i></p></label>
+  </div>
+  <div class="lado" data-r>
+    <div class="arco"><img class="on" src="/assets/oferta/alba/pele.webp" width="736" height="900" alt="Creme, sérum e folhas" loading="lazy"><img src="/assets/oferta/alba/maca.webp" width="736" height="900" alt="Maca com toalhas e pedras ao sol" loading="lazy"><img src="/assets/oferta/alba/toalhas.webp" width="736" height="900" alt="Toalhas enroladas" loading="lazy"><img src="/assets/oferta/alba/nicho.webp" width="736" height="900" alt="Nicho verde com potes e toalhas" loading="lazy"></div>
+    <fieldset><legend class="so">Período</legend><div class="per"><label><input type="radio" name="per" value="de manhã"><span>Manhã</span></label><label><input type="radio" name="per" value="à tarde" checked><span>Tarde</span></label></div></fieldset>
+    <output aria-live="polite" aria-label="Sua mensagem"></output>
+    <button class="zap" type="button">Enviar pelo WhatsApp</button>
+  </div>
+</form></section>
+
+<section class="vez" id="primeira" data-passa><img src="/assets/oferta/alba/fim.webp" width="1440" height="864" alt="Sala com o sol do fim da tarde na parede" loading="lazy"><div class="l"><h2>Primeira vez aqui?</h2><div><p>A gente conversa antes sobre a sua pele, o que você já usa e o que quer mudar.</p><button class="zap" type="button">Tirar uma dúvida</button></div></div></section>
+
+<section class="ritmo"><div class="l"><h2>Como é a visita</h2><ol>
+  <li data-r><h3>Conversa</h3><p>Você conta o que sente e o que espera. A gente indica o que faz sentido.</p></li>
+  <li data-r style="--i:1"><h3>Cuidado</h3><p>Uma pessoa por vez em cada sala, sem pressa e sem interrupção.</p></li>
+  <li data-r style="--i:2"><h3>Em casa</h3><p>Você sai com a orientação do que usar e de quando voltar.</p></li>
+</ol></div></section>
+
+<section class="ct" id="contato"><div class="l"><h2>Escolha o dia. <span>A gente confirma.</span></h2><button class="zap" type="button">Chamar no WhatsApp</button><dl><div><dt>Endereço</dt><dd>Rua de Exemplo, 200, Gramado</dd></div><div><dt>Horário</dt><dd>Terça a sábado, 9h às 19h</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></div></section>
 </main>
 <footer>Alba Verde Estética, empresa fictícia.</footer>
 <p class="aviso" role="status"></p>
-<script src="modelo.js" defer></script>
+<script src="modelo.js?v=20261218b"></script>
+<script>
+// One hour of sun: rendered frames, blended two by two so the light glides.
+(() => {
+  const { $$, calm, clamp, progress, sequence, cover, fit } = modelo, N = 30;
+  const stage = document.querySelector('.palco'), cv = stage.querySelector('canvas'), says = $$('.fala');
+  const [clock, mins] = $$('.relogio > *'), tall = matchMedia('(max-aspect-ratio:9/10)');
+  let get, dirty = true, last = -1, kind;
+  const load = () => { const k = tall.matches ? 'm' : 'd'; if (k === kind) return; kind = k; get = sequence(i => `/assets/oferta/alba/${k}/${String(i).padStart(3, '0')}.webp`, N, () => { dirty = true; }); };
+  if (!calm) { load(); tall.addEventListener('change', load);
+    progress(document.querySelector('.hora'), p => {
+      const m = Math.round(p * 60), s = p < .3 ? 0 : p < .64 ? 1 : 2;
+      says.forEach((e, i) => e.classList.toggle('on', i === s));
+      clock.textContent = m === 60 ? '15:00' : '14:' + String(m).padStart(2, '0'); mins.textContent = m + ' min';
+      if (fit(cv)) dirty = true;
+      if (!dirty && Math.abs(p - last) < .0003) return;
+      const f = p * (N - 1), i = Math.floor(f), a = get(i), b = get(Math.min(N - 1, i + 1));
+      if (!a) return;
+      cover(cv, a, 1, .5, .6); if (b && b !== a) cover(cv, b, f - i, .5, .6);
+      last = p; dirty = false; stage.classList.add('gl');
+    });
+  }
+  $$('[data-passa]').forEach(s => progress(s, v => s.style.setProperty('--p', calm ? .5 : v), 'pass'));
+  const pics = $$('.arco img');
+  document.querySelector('.trat form').addEventListener('change', e => { if (e.target.dataset.i) pics.forEach((g, i) => g.classList.toggle('on', i == e.target.dataset.i)); });
+})();
+</script>
 </body>
 </html>
