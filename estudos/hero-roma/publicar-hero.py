@@ -1,9 +1,9 @@
-# Leva a abertura aprovada para o site: arquivos em assets/hero/v1 e a seção no index.html.
-# Os arquivos de assets/ ficam um ano no cache do navegador. Se mudar a abertura, trocar v1 por v2.
+# Leva a abertura aprovada para o site: arquivos em assets/hero/v2 e a seção no index.html.
+# Os arquivos de assets/ ficam um ano no cache do navegador. Se mudar a abertura, trocar v2 por v3.
 import pathlib, shutil, re
 aqui = pathlib.Path(__file__).resolve().parent
 raiz = aqui.parents[1]
-V = 'assets/hero/v1/'
+V = 'assets/hero/v2/'
 dest = raiz / V
 shutil.copytree(aqui / 'solucoes' / 'd', dest / 'd', dirs_exist_ok=True)
 shutil.copytree(aqui / 'solucoes' / 'm', dest / 'm', dirs_exist_ok=True)

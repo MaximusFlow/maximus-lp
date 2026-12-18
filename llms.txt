@@ -4,7 +4,7 @@
 
 <!-- URL CANÔNICA: https://maximusflow.com/ . Aparece também nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml e llms.txt. -->
 
-A Maximus é uma assessoria de estratégia com IA e automações: entende a operação da empresa, constrói o sistema dela e acompanha o resultado. Começou em 2025, construindo automações e sistemas para empresas pela internet. Os sócios são Marco Hartz e Gustavo.
+A Maximus é uma assessoria de estratégia com IA e automações: entende a operação da empresa, constrói o sistema dela e acompanha o resultado. Começou em 2025, construindo automações e sistemas para empresas de todo o Brasil, e também da Espanha, dos Estados Unidos e da Austrália. Os sócios são Marco Hartz e Gustavo, técnicos em Informática pelo IFRS, Campus Feliz, onde se conheceram durante o curso.
 
 Atende empresas de serviços. A visita é presencial para empresas da Serra Gaúcha e do Vale do Caí, e por videochamada para as outras regiões.
 
