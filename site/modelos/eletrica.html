@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&amp;display=swap">
-<link rel="stylesheet" href="modelo.css?v=20261218c">
+<link rel="stylesheet" href="modelo.css?v=20261218d">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--n:#0A0F14;--n2:#111922;--n3:#1A2530;--li:#2B3946;--tx:#EDF1F3;--t2:#A9B6C0;--ac:#FFB23E;--g:clamp(20px,5vw,72px);--ease:cubic-bezier(.16,1,.3,1)}
@@ -83,26 +83,19 @@ h2{font-size:clamp(32px,4.3vw,60px)}
 .caiu .l>div{max-width:560px;display:grid;gap:22px;justify-items:start;padding-block:110px}
 .caiu h2{font-size:clamp(40px,6vw,88px)}.caiu p{font-size:20px;max-width:34ch;color:#DCE4E9}
 
-.como{padding:clamp(80px,10vw,150px) 0}
+.seg{background:var(--n2)}.como{padding:clamp(80px,10vw,150px) 0}
 .como ol{margin-top:clamp(40px,6vw,80px);display:grid;gap:clamp(44px,6vw,84px)}
 .como li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,60px);align-items:baseline}
 .como h3{font-size:clamp(27px,3.5vw,48px)}.como p{color:var(--t2);font-size:19px;max-width:40ch}
 
-.duv{padding-bottom:clamp(80px,10vw,150px)}
-.duv .l{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(30px,6vw,96px);align-items:start}
-.duv details{border-bottom:1px solid var(--li)}
-.duv summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:20px;font-weight:600}
-.duv summary::-webkit-details-marker{display:none}
-.duv summary::after{content:"";flex:none;width:12px;height:12px;margin:7px 4px 0 0;border:solid var(--ac);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .3s var(--ease)}
-.duv details[open] summary::after{transform:translateY(5px) rotate(-135deg)}
-.duv details p{padding:0 40px 26px 0;color:var(--t2);max-width:60ch}
+.duv summary::after{border-color:var(--ac)!important}.duv details p{color:var(--t2)}
 
 .fim{position:relative;z-index:2;overflow:hidden;background:#080805}
 .fim>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(.16) saturate(.4);transition:filter 1.5s .25s}
 .fim.v>img{filter:none}
 .fim::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080805 4%,#080805a6 34%,transparent 62%),linear-gradient(transparent 46%,#080805e0 80%,#080805)}
 .fim .l{position:relative;z-index:1;min-height:min(860px,100svh);padding:120px 0 44px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:60px}
-.fim h2{font-size:clamp(42px,6.4vw,96px);max-width:9ch;margin-bottom:30px}
+.fim h2{font-size:clamp(42px,6vw,88px);max-width:10ch;margin-bottom:30px}
 .fim dl{width:100%;display:grid;grid-template-columns:repeat(4,auto);gap:24px 40px;justify-content:space-between}
 .fim dt{font-weight:700;margin-bottom:4px}.fim dd{color:#D8D3C6;font-size:16px;line-height:1.5}
 footer{position:relative;z-index:2;background:#080805;color:#A8A294;font-size:15px;padding:10px 0 34px}
@@ -113,7 +106,7 @@ footer{position:relative;z-index:2;background:#080805;color:#A8A294;font-size:15
  .palco::after{background:linear-gradient(#070b10cc 0,#070b1099 34%,transparent 56%),linear-gradient(transparent 78%,var(--n))}
  .fala{top:108px;transform:none;gap:16px}.fala h1{font-size:clamp(36px,10.4vw,50px)}
  .chaves{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;bottom:18px}.chave{padding:0 8px;gap:8px;font-size:14px;min-height:50px}.chave i{width:18px;height:28px}.chave i::after{left:5px}
- .ped form,.duv .l{grid-template-columns:1fr}.zap{width:100%}.fala .zap{width:auto}
+ .ped form{grid-template-columns:1fr}.zap{width:100%}.fala .zap{width:auto}
  .serv ul{grid-template-columns:1fr}.serv li,.serv li:nth-child(n){grid-column:auto;min-height:400px}.serv li div{padding:22px}
  .caiu>img{object-position:72% 50%}.caiu::after{background:linear-gradient(transparent 10%,#070b10d9 58%,#070b10 92%),linear-gradient(var(--n),transparent 18%)}.caiu{align-items:flex-end}.caiu .l>div{padding-block:280px 70px}
  .como li{grid-template-columns:1fr}
@@ -126,11 +119,11 @@ footer{position:relative;z-index:2;background:#080805;color:#A8A294;font-size:15
 <aside class="faixa" aria-label="Aviso">Modelo de exemplo, empresa fictícia. <a href="../">Quero um site assim</a></aside>
 <main>
 <section class="casa" aria-labelledby="t">
-  <header class="topo"><span class="m">Boa Fase</span><nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></header>
+  <header class="topo"><span class="m">Boa Fase</span><nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#como">Como funciona</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></header>
   <div class="palco">
     <picture><source media="(max-aspect-ratio:9/10)" srcset="/assets/oferta/casa/m-tudo.webp" width="840" height="1400"><img src="/assets/oferta/casa/d-tudo.webp" width="1680" height="980" alt="Casa de dois andares ao anoitecer, com todas as luzes acesas" fetchpriority="high"></picture>
     <canvas aria-hidden="true"></canvas>
-    <div class="fala"><h1 id="t">Elétrica resolvida em Caxias do Sul.</h1><p>Instalação, conserto e quadro de luz para casa, loja e indústria.</p><a class="zap" href="#orcamento" data-ir>Pedir orçamento</a></div>
+    <div class="fala"><h1 id="t">Eletricista em Caxias&nbsp;do&nbsp;Sul, para casa e empresa</h1><p>Instalação, conserto e quadro de luz, com o valor fechado antes de começar. Orçamento direto no WhatsApp.</p><a class="zap" href="#orcamento" data-ir>Pedir orçamento</a></div>
     <div class="chaves" role="group" aria-label="Acenda a casa"><button class="chave" type="button" aria-pressed="true" data-l="entrada"><i></i>Entrada</button><button class="chave" type="button" aria-pressed="true" data-l="jardim"><i></i>Jardim</button><button class="chave" type="button" aria-pressed="true" data-l="sala"><i></i>Sala</button><button class="chave" type="button" aria-pressed="true" data-l="cozinha"><i></i>Cozinha</button><button class="chave" type="button" aria-pressed="true" data-l="quarto"><i></i>Quarto</button><button class="chave" type="button" aria-pressed="true" data-l="escritorio"><i></i>Escritório</button></div>
   </div>
 </section>
@@ -148,35 +141,38 @@ footer{position:relative;z-index:2;background:#080805;color:#A8A294;font-size:15
   <div class="env" data-r style="--i:1"><output aria-live="polite" aria-label="Sua mensagem"></output><button class="zap" type="button">Enviar pelo WhatsApp</button></div>
 </form></div></section>
 
-<section class="serv" id="servicos"><div class="l"><h2>O que a gente faz</h2><ul>
-  <li data-r><img src="/assets/oferta/casa/quadro.webp" width="1190" height="892" alt="Quadro de luz com todos os disjuntores ligados" loading="lazy"><div><h3>Quadro de luz</h3><p>Troca, reforma e separação por circuito.</p><a href="#orcamento" data-pick="quadro de luz">Orçar quadro</a></div></li>
-  <li data-r style="--i:1"><img src="/assets/oferta/casa/cabos.webp" width="1200" height="900" alt="Cabos elétricos coloridos organizados" loading="lazy"><div><h3>Instalação nova</h3><p>Da entrada de energia até a última tomada.</p><a href="#orcamento" data-pick="instalação nova">Orçar instalação</a></div></li>
-  <li data-r><img src="/assets/oferta/casa/luzes.webp" width="900" height="800" alt="Fachada de casa iluminada à noite" loading="lazy"><div><h3>Iluminação</h3><p>Casa, vitrine, fachada e galpão.</p><a href="#orcamento" data-pick="iluminação">Orçar iluminação</a></div></li>
-  <li data-r style="--i:1"><img src="/assets/oferta/casa/tomadas.webp" width="1200" height="900" alt="Interruptor e tomada em uso na parede" loading="lazy"><div><h3>Conserto</h3><p>Disjuntor que cai, tomada que esquenta, luz que pisca.</p><a href="#orcamento" data-pick="conserto">Orçar conserto</a></div></li>
+<section class="serv" id="servicos"><div class="l"><h2>Do conserto à instalação completa.</h2><ul>
+  <li data-r><img src="/assets/oferta/casa/quadro.webp" width="1190" height="892" alt="Quadro de luz com todos os disjuntores ligados" loading="lazy"><div><h3>Quadro de luz</h3><p>Troca, reforma e separação por circuito. Cada disjuntor fica identificado.</p><a href="#orcamento" data-pick="quadro de luz">Orçar quadro</a></div></li>
+  <li data-r style="--i:1"><img src="/assets/oferta/casa/cabos.webp" width="1200" height="900" alt="Cabos elétricos coloridos organizados" loading="lazy"><div><h3>Instalação nova</h3><p>Casa, loja ou galpão, da entrada de energia até a última tomada.</p><a href="#orcamento" data-pick="instalação nova">Orçar instalação</a></div></li>
+  <li data-r><img src="/assets/oferta/casa/luzes.webp" width="900" height="800" alt="Fachada de casa iluminada à noite" loading="lazy"><div><h3>Iluminação</h3><p>Fachada, jardim, escritório e produção, com a luz certa para cada lugar.</p><a href="#orcamento" data-pick="iluminação">Orçar iluminação</a></div></li>
+  <li data-r style="--i:1"><img src="/assets/oferta/casa/tomadas.webp" width="1200" height="900" alt="Interruptor e tomada em uso na parede" loading="lazy"><div><h3>Conserto</h3><p>Disjuntor que cai, tomada que esquenta, luz que pisca. A gente acha a causa.</p><a href="#orcamento" data-pick="conserto">Orçar conserto</a></div></li>
 </ul></div></section>
 
-<section class="como"><div class="l"><h2>Da mensagem à luz acesa</h2><ol>
-  <li data-r><h3>Você manda uma foto</h3><p>Conta o que está acontecendo e mostra o quadro, a tomada ou o lugar da obra.</p></li>
-  <li data-r><h3>A gente passa o valor</h3><p>Se precisar ver de perto, combinamos a visita. O valor fica fechado antes de começar.</p></li>
-  <li data-r><h3>A gente testa com você</h3><p>No fim, cada ponto é ligado na sua frente, com o quadro identificado.</p></li>
+<section class="como" id="como"><div class="l"><h2>Como funciona</h2><ol>
+  <li data-r><h3>Conta o que precisa</h3><p>Serviço, lugar e cidade, no formulário desta página. Uma foto do quadro ou da tomada ajuda.</p></li>
+  <li data-r><h3>Recebe o orçamento</h3><p>No WhatsApp. Se precisar ver de perto, a gente combina a visita. O valor fica fechado antes de começar.</p></li>
+  <li data-r><h3>Serviço feito e testado</h3><p>No fim, cada ponto é ligado na sua frente, e o lugar fica limpo.</p></li>
 </ol></div></section>
 
-<section class="caiu" data-passa><img src="/assets/oferta/casa/caiu.webp" width="1500" height="1125" alt="" loading="lazy"><div class="l"><div><h2>Disjuntor caiu de novo?</h2><p>Manda uma foto do quadro. A gente diz se é urgente antes de ir até aí.</p><button class="zap" type="button">Mandar a foto</button></div></div></section>
+<section class="seg"><div class="l"><div><h2>Segurança vem antes de ligar a luz.</h2><p>Elétrica mal feita esquenta, derruba o disjuntor e pode causar incêndio. Por isso nenhum serviço termina sem teste.</p></div><ul><li data-r>Energia desligada e testada antes de mexer</li><li data-r>Material com selo do Inmetro</li><li data-r>Fio e disjuntor certos para cada carga</li><li data-r>Quadro identificado, circuito por circuito</li><li data-r>Teste de cada ponto com você</li></ul></div></section>
 
-<section class="duv" id="duvidas" style="padding-top:clamp(80px,10vw,150px)"><div class="l"><h2>Antes de chamar</h2><div>
+<section class="caiu" data-passa><img src="/assets/oferta/casa/caiu.webp" width="1500" height="1125" alt="" loading="lazy"><div class="l"><div><h2>Disjuntor caiu de novo?</h2><p>Isso é aviso de que algo está errado. Mande uma foto do quadro e a gente diz se é urgente antes de ir até aí.</p><button class="zap" type="button">Mandar a foto</button></div></div></section>
+
+<section class="duv" id="duvidas"><div class="l"><h2>Perguntas frequentes</h2><div>
   <details open><summary>Vocês atendem fora de Caxias do Sul?</summary><p>Sim, em Farroupilha e Flores da Cunha também.</p></details>
+  <details><summary>Como peço um orçamento?</summary><p>Responda às três perguntas desta página. A conversa abre no WhatsApp com o serviço, o lugar e a cidade.</p></details>
   <details><summary>Posso mandar só uma foto?</summary><p>Pode. Foto do quadro ou da tomada já ajuda a entender se é simples ou urgente.</p></details>
   <details><summary>Fazem serviço no sábado?</summary><p>Sim, das 8h às 12h.</p></details>
   <details><summary>Atendem empresa?</summary><p>Sim. Loja, galpão e indústria, com horário combinado para não parar o trabalho.</p></details>
 </div></div></section>
 </div>
 
-<section class="fim" id="contato"><img src="/assets/oferta/casa/lampadas.webp" width="1200" height="900" alt="Três lâmpadas de filamento acesas" loading="lazy"><div class="l"><div><h2>Chama que a gente vai.</h2><button class="zap" type="button">Chamar no WhatsApp</button></div><dl><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div><div><dt>Horário</dt><dd>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</dd></div><div><dt>Endereço</dt><dd>Rua de Exemplo, 100<br>Caxias do Sul</dd></div><div><dt>Atende</dt><dd>Caxias do Sul, Farroupilha<br>e Flores da Cunha</dd></div></dl></div></section>
+<section class="fim" id="contato"><img src="/assets/oferta/casa/lampadas.webp" width="1200" height="900" alt="Três lâmpadas de filamento acesas" loading="lazy"><div class="l"><div><h2>Peça seu orçamento agora.</h2><button class="zap" type="button">Chamar no WhatsApp</button></div><dl><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div><div><dt>Horário</dt><dd>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</dd></div><div><dt>Endereço</dt><dd>Rua de Exemplo, 100<br>Caxias do Sul</dd></div><div><dt>Atende</dt><dd>Caxias do Sul, Farroupilha<br>e Flores da Cunha</dd></div></dl></div></section>
 </main>
 <footer><div class="l">Elétrica Boa Fase, empresa fictícia.</div></footer>
 <p class="aviso" role="status"></p>
-<script src="modelo.js?v=20261218c"></script>
-<script src="/assets/oferta/casa/luz.js?v=20261218c"></script>
-<script src="casa.js?v=20261218c"></script>
+<script src="modelo.js?v=20261218d"></script>
+<script src="/assets/oferta/casa/luz.js?v=20261218d"></script>
+<script src="casa.js?v=20261218d"></script>
 </body>
 </html>

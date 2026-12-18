@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&amp;display=swap">
-<link rel="stylesheet" href="modelo.css?v=20261218c">
+<link rel="stylesheet" href="modelo.css?v=20261218d">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 :root{--v:#1F4A3E;--v2:#12312A;--b:#F3F7F4;--t:#12312A;--y:#F4EA9A;--g:clamp(18px,4vw,60px);--ease:cubic-bezier(.16,1,.3,1)}
@@ -29,7 +29,7 @@ h2{font-size:clamp(42px,6vw,92px)}
 .palco canvas{position:absolute;inset:0;width:100%;height:100%}
 .topo{position:absolute;z-index:3;left:0;top:40px;width:min(37%,560px);padding:22px 0 22px var(--g);font-weight:700}
 .diz{position:absolute;z-index:2;left:var(--g);top:50%;transform:translateY(-46%);width:clamp(260px,24.5vw,520px)}
-.diz h1{font-size:clamp(40px,4.2vw,86px)}
+.diz h1{font-size:clamp(36px,3.3vw,66px)}
 .diz p{position:relative;margin:24px 0 30px;min-height:6em;font-size:clamp(18px,1.4vw,22px);line-height:1.45;max-width:29ch}
 .diz p span{position:absolute;left:0;top:0;transition:opacity .4s,transform .7s var(--ease)}
 .js .diz p span:not(.on){opacity:0;transform:translateY(16px)}
@@ -54,9 +54,10 @@ h2{font-size:clamp(42px,6vw,92px)}
 .gente h2{max-width:15ch}.gente p{margin-top:22px;font-size:21px;max-width:44ch}
 
 .mes{padding:clamp(100px,12vw,190px) 0}
-.mes ol{display:grid;gap:clamp(34px,4.6vw,74px);counter-reset:a}
-.mes li{font-size:clamp(34px,5.4vw,84px);font-weight:700;letter-spacing:-.045em;line-height:1.02;max-width:17ch;color:#8FA39B;transition:color .6s}
-.mes li.on{color:var(--t)}.mes li:nth-child(2){margin-left:12%}.mes li:nth-child(3){margin-left:24%}
+.seg{background:var(--v2);color:#F3F7F4}.seg h2,.duv h2{font-size:clamp(38px,4.6vw,70px)}
+.mes ol{margin-top:clamp(40px,5vw,76px);display:grid;gap:clamp(34px,4.6vw,74px);counter-reset:a}
+.mes li{font-size:clamp(31px,4.4vw,68px);font-weight:700;letter-spacing:-.045em;line-height:1.02;max-width:17ch;color:#8FA39B;transition:color .6s}
+.mes li.on{color:var(--t)}.mes li:nth-child(2){margin-left:9%}.mes li:nth-child(3){margin-left:18%}.mes li:nth-child(4){margin-left:27%}
 
 .prop{padding:clamp(80px,9vw,140px) 0;background:var(--v) url(/assets/oferta/mesa/mesa.webp) center/cover;color:#F3F7F4}
 .prop .l{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(34px,6vw,100px);align-items:center}
@@ -77,7 +78,7 @@ h2{font-size:clamp(42px,6vw,92px)}
 footer{padding:30px 0 34px;font-size:16px}
 @media (max-width:820px){
  .mesa{height:340vh}.topo{width:auto;padding-block:16px}
- .diz{top:96px;transform:none;width:auto;right:var(--g)}.diz h1{font-size:clamp(40px,11.4vw,64px)}.diz p{margin:14px 0 18px;min-height:4.5em;font-size:18px;max-width:34ch}
+ .diz{top:96px;transform:none;width:auto;right:var(--g)}.diz h1{font-size:clamp(36px,10vw,58px)}.diz p{margin:14px 0 18px;min-height:4.5em;font-size:18px;max-width:34ch}
  .faz ul{grid-template-columns:1fr}.faz li:nth-child(n){grid-column:auto;height:370px}
  .gente .ft{height:74svh}.gente .ft img{object-position:34% 30%}
  .mes li:nth-child(n){margin-left:0}
@@ -94,23 +95,25 @@ footer{padding:30px 0 34px;font-size:16px}
   <div class="palco">
     <canvas role="img" aria-label="Mesa cheia de notas, recibos e pastas que vai ficando arrumada"></canvas>
     <header class="topo">Mesa Limpa Contabilidade</header>
-    <div class="diz"><h1 id="t">A papelada sai da sua mesa.</h1><p><span class="on">Fiscal, folha e contábil da sua empresa, com um contador que atende quando você chama.</span><span aria-hidden="true">Nota, recibo, guia, contrato. A gente recolhe e organiza.</span><span aria-hidden="true">Pronto. Agora dá para trabalhar.</span></p><a class="bt" href="#proposta">Pedir proposta</a></div>
+    <div class="diz"><h1 id="t">Contabilidade para empresas em Caxias do Sul</h1><p><span class="on">Impostos, folha e balanço em dia, com um contador que responde no WhatsApp.</span><span aria-hidden="true">Você manda as notas. A gente confere, calcula e organiza.</span><span aria-hidden="true">Você recebe as guias prontas e cuida só da sua empresa.</span></p><a class="bt" href="#proposta">Pedir proposta</a></div>
   </div>
 </section>
 
-<section class="faz"><div class="l"><h2>O que a gente assume</h2><ul>
-  <li class="md" data-r><h3>Fiscal</h3><p>Notas conferidas, imposto calculado e a guia com a data de pagar.</p><img class="x1" src="/assets/oferta/mesa/c.webp" width="260" height="421" alt="" loading="lazy"><img class="x2" src="/assets/oferta/mesa/f.webp" width="210" height="279" alt="" loading="lazy"></li>
-  <li class="am" data-r style="--i:1"><h3>Folha</h3><p>Admissão, férias, holerite e eSocial.</p><img class="x3" src="/assets/oferta/mesa/calc.webp" width="220" height="286" alt="" loading="lazy"></li>
-  <li class="es" data-r><h3>Contábil</h3><p>Balanço e relatório explicados em português claro.</p><img class="x4" src="/assets/oferta/mesa/pilha.webp" width="377" height="509" alt="" loading="lazy"></li>
-  <li data-r style="--i:1"><h3>Societário</h3><p>Abertura, alteração de contrato e licenças.</p><img class="x5" src="/assets/oferta/mesa/i.webp" width="428" height="485" alt="" loading="lazy"><img class="x6" src="/assets/oferta/mesa/pasta.webp" width="383" height="505" alt="" loading="lazy"></li>
+<section class="faz"><div class="l"><h2>Cada obrigação em dia, sem você correr atrás.</h2><ul>
+  <li class="md" data-r><h3>Fiscal</h3><p>Notas conferidas, imposto calculado e a guia na sua mão antes de vencer.</p><img class="x1" src="/assets/oferta/mesa/c.webp" width="260" height="421" alt="" loading="lazy"><img class="x2" src="/assets/oferta/mesa/f.webp" width="210" height="279" alt="" loading="lazy"></li>
+  <li class="am" data-r style="--i:1"><h3>Folha</h3><p>Admissão, férias, holerite e eSocial feitos no prazo.</p><img class="x3" src="/assets/oferta/mesa/calc.webp" width="220" height="286" alt="" loading="lazy"></li>
+  <li class="es" data-r><h3>Contábil</h3><p>Balanço e relatório explicados em português claro, para você decidir melhor.</p><img class="x4" src="/assets/oferta/mesa/pilha.webp" width="377" height="509" alt="" loading="lazy"></li>
+  <li data-r style="--i:1"><h3>Societário</h3><p>Abertura de empresa, mudança de contrato e licenças.</p><img class="x5" src="/assets/oferta/mesa/i.webp" width="428" height="485" alt="" loading="lazy"><img class="x6" src="/assets/oferta/mesa/pasta.webp" width="383" height="505" alt="" loading="lazy"></li>
 </ul></div></section>
 
-<section class="gente" data-passa><div class="ft"><img src="/assets/oferta/mesa/conversa.webp" width="2000" height="1125" alt="Contadora conversa com o dono de uma empresa à mesa" loading="lazy"></div><div class="l"><h2>Você fala sempre com a mesma pessoa.</h2><p>Quem cuida da sua empresa conhece o seu negócio. Você não explica tudo de novo a cada ligação.</p></div></section>
+<section class="gente" data-passa><div class="ft"><img src="/assets/oferta/mesa/conversa.webp" width="2000" height="1125" alt="Contadora conversa com o dono de uma empresa à mesa" loading="lazy"></div><div class="l"><h2>Um contador que conhece a sua empresa.</h2><p>Você fala sempre com a mesma pessoa, no WhatsApp ou por telefone. Não precisa explicar tudo de novo a cada contato.</p></div></section>
 
-<section class="mes" aria-label="Como funciona o mês"><div class="l"><ol><li>Você manda as notas pelo WhatsApp.</li><li>A gente confere, calcula e tira suas dúvidas.</li><li>Você recebe as guias prontas para pagar.</li></ol></div></section>
+<section class="mes" aria-labelledby="cf"><div class="l"><h2 id="cf">Como funciona</h2><ol><li>Você conta como é a empresa e recebe a proposta.</li><li>Todo mês, manda as notas pelo WhatsApp.</li><li>A gente confere, calcula e tira suas dúvidas.</li><li>As guias chegam prontas, com a data de pagar.</li></ol></div></section>
+
+<section class="seg"><div class="l"><div><h2>Nada vence sem você saber.</h2><p>Cada empresa tem um calendário com as datas dela. Antes de cada vencimento, a gente confere, envia a guia e avisa.</p></div><ul><li data-r>Calendário de vencimentos da sua empresa</li><li data-r>Guias enviadas no WhatsApp e por e-mail</li><li data-r>Notas conferidas antes de fechar o mês</li><li data-r>Certidões e licenças acompanhadas</li><li data-r>Documentos guardados e fáceis de achar</li></ul></div></section>
 
 <section class="prop" id="proposta"><div class="l"><form data-msg="Olá! Minha empresa é do ramo de {ramo}, com {equipe}. Hoje {momento} e quero uma proposta.">
-  <div><h2>Conte como é a sua empresa.</h2>
+  <div><h2>Peça sua proposta em três toques.</h2>
     <fieldset><legend>Ramo</legend><div class="chips"><label><input type="radio" name="ramo" value="serviços" checked><span>Serviços</span></label><label><input type="radio" name="ramo" value="tecnologia"><span>Tecnologia</span></label><label><input type="radio" name="ramo" value="indústria"><span>Indústria</span></label><label><input type="radio" name="ramo" value="transporte"><span>Transporte</span></label></div></fieldset>
     <fieldset><legend>Equipe</legend><div class="chips"><label><input type="radio" name="equipe" value="só os sócios" checked><span>Só os sócios</span></label><label><input type="radio" name="equipe" value="até 10 pessoas"><span>Até 10</span></label><label><input type="radio" name="equipe" value="11 a 50 pessoas"><span>11 a 50</span></label><label><input type="radio" name="equipe" value="mais de 50 pessoas"><span>Mais de 50</span></label></div></fieldset>
     <fieldset><legend>Momento</legend><div class="chips"><label><input type="radio" name="momento" value="já tenho contador" checked><span>Quero trocar de contador</span></label><label><input type="radio" name="momento" value="estou abrindo a empresa"><span>Estou abrindo a empresa</span></label></div></fieldset>
@@ -118,11 +121,19 @@ footer{padding:30px 0 34px;font-size:16px}
   <div class="bilhete"><output></output><button class="bt zap" type="button">Enviar no WhatsApp</button></div>
 </form></div></section>
 
-<section class="cont" aria-label="Contato"><dl class="l"><div><dt>Escritório</dt><dd>Rua de Exemplo, 120</dd></div><div><dt>Atendimento</dt><dd>Segunda a sexta, 8h às 18h</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></section>
+<section class="duv" id="duvidas"><div class="l"><h2>Perguntas frequentes</h2><div>
+  <details open><summary>É complicado trocar de contador?</summary><p>Não. A gente fala com o contador atual, pede os documentos e cuida da transferência. A sua empresa não para.</p></details>
+  <details><summary>Quais empresas vocês atendem?</summary><p>Empresas de serviço, tecnologia, indústria e transporte, da abertura até as que já têm equipe grande.</p></details>
+  <details><summary>Como envio as notas e os documentos?</summary><p>Pelo WhatsApp ou por e-mail. Uma foto ou o arquivo já serve.</p></details>
+  <details><summary>Quanto custa?</summary><p>Depende do ramo, do regime da empresa e do tamanho da equipe. Responda às três perguntas desta página e a proposta chega no WhatsApp.</p></details>
+  <details><summary>Vocês abrem empresa?</summary><p>Sim. A gente cuida do contrato, do CNPJ e das licenças, e já deixa a empresa pronta para emitir nota.</p></details>
+</div></div></section>
+
+<section class="cont" aria-label="Contato"><dl class="l"><div><dt>Escritório</dt><dd>Rua de Exemplo, 120, Caxias do Sul</dd></div><div><dt>Atendimento</dt><dd>Segunda a sexta, 8h às 18h</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></section>
 </main>
 <footer><div class="l">Mesa Limpa Contabilidade, empresa fictícia.</div></footer>
 <p class="aviso" role="status"></p>
-<script src="modelo.js?v=20261218c"></script>
+<script src="modelo.js?v=20261218d"></script>
 <script>
 // The desk is drawn from cutouts placed on a 2000 x 1125 scene.
 (() => {
@@ -185,7 +196,7 @@ footer{padding:30px 0 34px;font-size:16px}
 
   $$('[data-passa]').forEach(s => progress(s, v => s.style.setProperty('--p', calm ? .5 : v), 'pass'));
   const month = document.querySelector('.mes ol'), lines = $$('li', month);
-  progress(month, v => lines.forEach((e, i) => e.classList.toggle('on', calm || v > .2 + i * .13)), 'pass');
+  progress(month, v => lines.forEach((e, i) => e.classList.toggle('on', calm || v > .2 + i * .1)), 'pass');
 })();
 </script>
 </body>

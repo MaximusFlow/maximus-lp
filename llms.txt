@@ -61,6 +61,6 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 ## Páginas
 
 - [Página inicial](https://maximusflow.com/): o que a Maximus faz, como funciona, segurança, quem somos e perguntas frequentes
-- [Site em 7 dias](https://maximusflow.com/site/): site de uma página para empresas, no ar em 7 dias a partir do material completo, com WhatsApp, Google Meu Negócio, domínio e e-mail configurados
+- [Site em 7 dias](https://maximusflow.com/site/): site de uma página para empresas, no ar em 7 dias a partir do material completo, com WhatsApp, Google Meu Negócio, domínio e e-mail configurados, plaquinha de avaliação do Google inclusa, preparado para busca (SEO), respostas de IA (AIEO) e carregamento rápido
 - [Política de privacidade](https://maximusflow.com/privacidade.html): como os dados pessoais são tratados, conforme a LGPD
 - [Termos de uso](https://maximusflow.com/termos.html): regras de uso do site, visitas e propostas

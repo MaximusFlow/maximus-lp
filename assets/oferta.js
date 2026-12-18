@@ -1,4 +1,4 @@
-// /site: the opening loop (search, website, WhatsApp), the sample videos and the fixed button on phones.
+// /site: the opening loop (search, website, WhatsApp), the sample videos, the search scenes and the fixed button on phones.
 (() => {
   'use strict';
   const stage = document.querySelector('.palco');
@@ -67,6 +67,16 @@
     }), { threshold: 0.25 });
     document.querySelectorAll('.exc-v').forEach(v => play.observe(v));
   }
+
+  // Search, AI and speed: the text in the reading line chooses the scene.
+  const scenes = document.querySelector('.acha-g'), steps = [...scenes.querySelectorAll('.acha-l>li')];
+  const phone = matchMedia('(max-width:640px)').matches;
+  const reading = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    scenes.dataset.a = steps.indexOf(e.target) + 1;
+    steps.forEach(s => s.classList.toggle('on', s === e.target));
+  }), { rootMargin: phone ? '-70% 0px -29% 0px' : '-50% 0px -49% 0px' });
+  steps.forEach(s => reading.observe(s));
 
   // The fixed button shows only while no other "Quero meu site" is on screen.
   const bar = document.querySelector('.fixo');
