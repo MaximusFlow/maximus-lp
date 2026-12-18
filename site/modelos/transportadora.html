@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Estrada Larga Transportes · modelo de exemplo da Maximus</title>
+<meta name="robots" content="noindex,follow">
+<meta name="theme-color" content="#0A1526">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800&amp;family=Sofia+Sans:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="modelo.css?v=20261218c">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{--n:#0A1526;--n2:#14233B;--t:#EEF2F7;--s:#B4C0D0;--y:#F5C21B;--g:clamp(18px,4vw,60px);--ease:cubic-bezier(.16,1,.3,1)}
+body{background:var(--n);color:var(--t);font:400 18px/1.5 "Sofia Sans",sans-serif}
+h1,h2,h3{font-family:"Sofia Sans Extra Condensed",sans-serif;font-weight:800;line-height:.88;letter-spacing:-.015em}
+h2{font-size:clamp(58px,8.4vw,132px)}
+.l{width:min(1360px,100% - 2*var(--g));margin-inline:auto}
+:focus-visible{outline:3px solid var(--y);outline-offset:3px;border-radius:6px}
+.bt{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border:0;border-radius:6px;background:var(--y);color:#17130A;font-weight:700;font-size:18px;white-space:nowrap;text-decoration:none;transition:background .3s,transform .3s var(--ease)}
+.bt:hover{background:#FFD548}.bt:active{transform:scale(.98)}
+
+/* hero: the same truck from morning to night, in front of the headline */
+.viagem{position:relative;height:420vh}
+.palco{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden;background:#9abad8;--w:max(100vw,177.78vh);--noite:0;--luz:0;--z:1;--desce:6svh}
+.palco::before{content:"";position:absolute;inset:0;background:#02142b;opacity:var(--noite)}
+.cena{position:absolute;top:var(--desce);left:clamp(100vw - var(--w),50vw - .7*var(--w),0px);width:var(--w);aspect-ratio:16/9;transform:scale(var(--z));transform-origin:72% 62%}
+.cena img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.cena .ap{opacity:var(--noite)}.cena .ac{opacity:var(--luz)}
+.cena:not(.corte){-webkit-mask:linear-gradient(transparent,#000 14%);mask:linear-gradient(transparent,#000 14%)}.corte{z-index:2}.corte img{left:37.75%;top:21.778%;width:48.5%;height:33.333%;inset-inline-end:auto;bottom:auto}
+.palco h1{position:absolute;z-index:1;left:0;right:0;top:calc(116px - var(--sobe,0)*1px);text-align:center;font-size:min(20vw,38svh);line-height:.74;white-space:nowrap;color:#0E2344;transition:color 1s}
+.palco.n h1{color:#F3F6FA}
+.veu{position:absolute;z-index:2;inset:55% 0 0;background:linear-gradient(to top,rgba(6,12,24,.82),rgba(6,12,24,.5) 45%,transparent)}
+.topo{position:absolute;z-index:4;left:0;right:0;top:40px;display:flex;justify-content:space-between;align-items:center;padding:14px var(--g);font-weight:700;color:#0E2344;transition:color 1s}.n .topo{color:var(--t)}
+.topo nav{display:flex;gap:28px;font-weight:600}.topo nav a{text-decoration:none}.topo nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.pe{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:38px;display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.pe p{position:relative;width:min(25ch,100%);min-height:2.4em;font-size:clamp(22px,2vw,30px);font-weight:600;line-height:1.2}
+.pe p span{position:absolute;left:0;bottom:0;width:100%;text-wrap:balance;transition:opacity .4s,transform .7s var(--ease)}
+.js .pe p span:not(.on){opacity:0;transform:translateY(16px)}
+
+.jeitos{padding:clamp(90px,10vw,160px) 0}
+.jeitos .l{display:grid;grid-template-columns:1.15fr 1fr;gap:clamp(30px,5vw,84px)}
+.jeitos figure{position:sticky;top:64px;align-self:start;overflow:hidden;border-radius:6px}
+.jeitos figure img{width:100%;height:calc(100vh - 100px);min-height:480px;max-height:820px;object-fit:cover;object-position:46% 50%}
+.jeitos ul{margin-top:clamp(50px,8vw,120px);display:grid;gap:clamp(64px,10vw,150px);padding-bottom:40px}
+.jeitos h3{font-size:clamp(44px,4.6vw,72px);color:var(--y)}
+.jeitos li p{margin:14px 0 18px;font-size:21px;max-width:32ch}
+.jeitos li a{display:inline-block;padding:10px 0;font-weight:700;text-decoration-color:var(--y);text-decoration-thickness:2px;text-underline-offset:7px}
+
+.rota{padding:clamp(80px,9vw,140px) 0 clamp(100px,11vw,170px);background:var(--n2)}
+.rota h2{max-width:11ch}
+.rota ol{position:relative;margin-top:clamp(50px,6vw,90px);padding-top:64px;display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,48px)}
+.rota ol::before{content:"";position:absolute;left:calc(var(--g)*-2);right:calc(50% - 50vw);top:0;height:20px;border-block:6px solid var(--y);transform:scaleX(var(--p,1));transform-origin:0 50%}
+.rota li{opacity:.38;transition:opacity .6s}.rota li.on{opacity:1}
+.rota h3{font-size:clamp(36px,3.2vw,50px)}.rota li p{margin-top:12px;max-width:24ch;color:var(--s)}.rota li.on p{color:var(--t)}
+
+.cota{padding:clamp(80px,9vw,140px) 0}
+.cota form{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(30px,5vw,80px);padding:clamp(24px,4.4vw,68px);border-radius:6px;background:var(--y);color:#17130A}
+.cota :focus-visible{outline-color:#17130A}
+.cota h2{grid-column:1/-1;font-size:clamp(54px,7vw,112px)}
+.campos{display:grid;gap:26px}
+.cota legend,.cota label.r{display:block;margin-bottom:10px;padding:0;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{position:relative;cursor:pointer}.chips input{position:absolute;opacity:0;inset:0}
+.chips span{display:flex;align-items:center;min-height:48px;padding:0 18px;border:2px solid #17130A;border-radius:6px;font-weight:600;transition:background .2s,color .2s}
+.chips label:hover span{background:rgba(23,19,10,.1)}.chips input:checked+span{background:#17130A;color:#fff}.chips input:focus-visible+span{outline:3px solid #17130A;outline-offset:3px}
+.dois{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cota input[type=text]{width:100%;min-height:52px;padding:0 16px;border:2px solid #17130A;border-radius:6px;background:#FFF6D6;color:#17130A;font:500 18px "Sofia Sans",sans-serif}
+.cota input::placeholder{color:#6A5B2A}
+.msg{display:flex;flex-direction:column;gap:20px;justify-content:space-between}
+.msg output{display:block;padding:24px;border-radius:6px;background:#17130A;color:#F6F1E2;font-size:20px;line-height:1.45;min-height:220px;overflow-wrap:anywhere}
+.msg .bt{background:#17130A;color:#fff}.msg .bt:hover{background:#3A311B}
+
+.fim{position:relative;overflow:hidden;min-height:min(100svh,64vw);display:flex;align-items:flex-end}
+.fim>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:70% 50%;transform:translateY(calc((var(--p,.5) - .5)*-9%))}
+.fim::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,var(--n) 4%,rgba(10,21,38,.72) 34%,transparent 70%)}
+.fim .l{position:relative;z-index:1;padding:160px 0 50px;display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:24px 40px}
+.fim dt{font-weight:700}.fim dd{color:var(--s)}
+footer{padding:20px 0 34px;font-size:16px;color:var(--s)}
+@media (max-width:820px){
+ .topo nav{display:none}.viagem{height:340vh}
+ .palco{--desce:15svh}.palco h1{top:calc(98px - var(--sobe,0)*1px);font-size:37vw;line-height:.72;white-space:normal}
+ .veu{inset:60% 0 0}.pe{bottom:20px;flex-direction:column;align-items:stretch;gap:16px}.pe p{min-height:2.4em}
+ .jeitos .l{grid-template-columns:1fr}.jeitos figure{position:relative;top:0;order:1}.jeitos figure img{height:auto;min-height:0;aspect-ratio:4/5}.jeitos ul{margin-top:44px;gap:44px;padding:0}
+ .rota ol{grid-template-columns:1fr;gap:38px;padding:0 0 0 44px}.rota ol::before{left:0;right:auto;top:0;bottom:0;width:18px;height:auto;border-block:0;border-inline:5px solid var(--y);transform:scaleY(var(--p,1));transform-origin:50% 0}
+ .cota form{grid-template-columns:1fr;margin-inline:calc(var(--g)*-.4)}.cota .bt{width:100%}
+ .fim{min-height:90svh}.fim .l{grid-template-columns:1fr}
+}
+@media (max-width:420px){.dois{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.viagem{height:auto}.palco{position:relative}.palco h1,.topo,.pe p span,.rota li{transition:none}}
+</style>
+</head>
+<body>
+<aside class="faixa" aria-label="Aviso">Modelo de exemplo, empresa fictícia. <a href="../">Quero um site assim</a></aside>
+<main>
+<section class="viagem" aria-labelledby="t">
+  <div class="palco">
+    <div class="cena"><img src="/assets/oferta/estrada/dia.webp" width="2400" height="1350" alt="Caminhão amarelo com baú branco em uma rodovia entre morros" fetchpriority="high"><img class="ap" src="/assets/oferta/estrada/apagado.webp" width="2400" height="1350" alt=""><img class="ac" src="/assets/oferta/estrada/noite.webp" width="2400" height="1350" alt=""></div>
+    <h1 id="t">Dia e noite</h1>
+    <div class="cena corte" aria-hidden="true"><img src="/assets/oferta/estrada/dia-c.webp" width="1164" height="450" alt=""><img class="ap" src="/assets/oferta/estrada/noite-c.webp" width="1164" height="450" alt=""></div>
+    <div class="veu"></div>
+    <header class="topo"><span>Estrada Larga Transportes</span><nav aria-label="Principal"><a href="#jeitos">Tipos de carga</a><a href="#rota">Acompanhamento</a><a href="#contato">Contato</a></nav></header>
+    <div class="pe"><p><span class="on">Transporte de carga para indústria e distribuidora.</span><span aria-hidden="true">Coleta de manhã, na sua doca.</span><span aria-hidden="true">Anoiteceu, a carga segue viagem.</span></p><a class="bt" href="#cotacao">Pedir cotação</a></div>
+  </div>
+</section>
+
+<section class="jeitos" id="jeitos"><div class="l">
+  <figure><img src="/assets/oferta/estrada/doca.webp" width="2000" height="1125" alt="Funcionário leva um palete de caixas para dentro do baú" loading="lazy"></figure>
+  <div><h2>Três jeitos de mandar.</h2><ul>
+    <li data-r><h3>Carga fechada</h3><p>O caminhão vai só com a sua mercadoria, da sua doca até a do cliente.</p><a href="#cotacao" data-pick="carga fechada">Cotar carga fechada</a></li>
+    <li data-r><h3>Carga fracionada</h3><p>Poucos paletes? Você divide a viagem e paga só o espaço que usa.</p><a href="#cotacao" data-pick="carga fracionada">Cotar carga fracionada</a></li>
+    <li data-r><h3>Frota dedicada</h3><p>Caminhão e motorista fixos, trabalhando no horário da sua fábrica.</p><a href="#cotacao" data-pick="frota dedicada">Cotar frota dedicada</a></li>
+  </ul></div>
+</div></section>
+
+<section class="rota" id="rota"><div class="l"><h2>Você sabe onde a carga está.</h2><ol>
+  <li><h3>Coleta</h3><p>Você recebe a foto da carga e do lacre.</p></li>
+  <li><h3>Saída</h3><p>Placa, motorista e previsão de chegada no seu WhatsApp.</p></li>
+  <li><h3>Estrada</h3><p>Mudou alguma coisa no caminho, a gente avisa antes.</p></li>
+  <li><h3>Entrega</h3><p>O comprovante assinado chega assim que descarrega.</p></li>
+</ol></div></section>
+
+<section class="cota" id="cotacao"><div class="l"><form data-msg="Olá! Preciso cotar {tipo}, de {de} para {para}, com coleta {quando}.">
+  <h2>O que vai e para onde?</h2>
+  <div class="campos">
+    <fieldset><legend>Tipo de carga</legend><div class="chips"><label><input type="radio" name="tipo" value="carga fechada" checked><span>Fechada</span></label><label><input type="radio" name="tipo" value="carga fracionada"><span>Fracionada</span></label><label><input type="radio" name="tipo" value="frota dedicada"><span>Frota dedicada</span></label></div></fieldset>
+    <div class="dois"><div><label class="r" for="de">Cidade da coleta</label><input type="text" id="de" name="de" placeholder="Caxias do Sul" maxlength="50" autocomplete="off"></div><div><label class="r" for="para">Cidade da entrega</label><input type="text" id="para" name="para" placeholder="Campinas" maxlength="50" autocomplete="off"></div></div>
+    <fieldset><legend>Quando coletar</legend><div class="chips"><label><input type="radio" name="quando" value="o quanto antes" checked><span>O quanto antes</span></label><label><input type="radio" name="quando" value="nesta semana"><span>Nesta semana</span></label><label><input type="radio" name="quando" value="toda semana"><span>Toda semana</span></label></div></fieldset>
+  </div>
+  <div class="msg"><output></output><button class="bt zap" type="button">Enviar no WhatsApp</button></div>
+</form></div></section>
+
+<section class="fim" id="contato" data-passa><img src="/assets/oferta/estrada/noite.webp" width="2400" height="1350" alt="O mesmo caminhão à noite, com os faróis acesos" loading="lazy"><dl class="l"><div><dt>Pátio</dt><dd>Rodovia de Exemplo, km 10</dd></div><div><dt>Coletas</dt><dd>Segunda a sábado</dd></div><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div></dl></section>
+</main>
+<footer><div class="l">Estrada Larga Transportes, empresa fictícia.</div></footer>
+<p class="aviso" role="status"></p>
+<script src="modelo.js?v=20261218c"></script>
+<script>
+// Scroll moves the clock: daylight fades, then the headlights switch on.
+(() => {
+  const { $$, calm, clamp, progress } = modelo;
+  const stage = document.querySelector('.palco'), says = $$('.pe span');
+  const ease = x => x * x * (3 - 2 * x), part = (p, a, b) => ease(clamp((p - a) / (b - a)));
+  const set = (k, v) => stage.style.setProperty(k, v.toFixed(4));
+  const frame = p => {
+    const night = part(p, .16, .6), on = clamp((p - .66) / .07);
+    set('--noite', night);
+    set('--luz', on <= 0 ? 0 : on < .3 ? .75 : on < .5 ? .15 : on < 1 ? .8 : 1); // two short flickers
+    set('--z', 1 + .14 * ease(p)); set('--sobe', 14 * p);
+    stage.classList.toggle('n', night > .42);
+    const s = p < .2 ? 0 : p < .5 ? 1 : 2;
+    says.forEach((e, i) => e.classList.toggle('on', i === s));
+  };
+  if (calm) frame(0); else progress(document.querySelector('.viagem'), frame);
+
+  const road = document.querySelector('.rota ol'), stops = $$('li', road);
+  progress(road, v => {
+    const k = calm ? 1 : clamp((v - .12) / .5);
+    road.style.setProperty('--p', k);
+    stops.forEach((e, i) => e.classList.toggle('on', k >= i / stops.length + .06));
+  }, 'pass');
+  $$('[data-passa]').forEach(s => progress(s, v => s.style.setProperty('--p', calm ? .5 : v), 'pass'));
+})();
+</script>
+</body>
+</html>
