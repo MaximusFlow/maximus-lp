@@ -1,4 +1,4 @@
-/* Shared by the three sample sites: reset, the "sample" strip, the WhatsApp button icon, reveals and the notice. Each site keeps its own design in its page. */
+/* Shared by the sample sites: reset, the "sample" strip, the WhatsApp button icon, reveals and the notice. Each site keeps its own design in its page. */
 *,*::before,*::after{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
 body{margin:0;-webkit-font-smoothing:antialiased;overflow-x:clip}

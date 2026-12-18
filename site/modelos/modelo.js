@@ -1,4 +1,4 @@
-// Shared by the three sample sites.
+// Shared by the sample sites.
 (() => {
   const $$ = (s, e = document) => [...e.querySelectorAll(s)];
   const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -83,7 +83,7 @@
       const d = new FormData(f);
       out.textContent = f.dataset.msg.replace(/\{(\w+)\}/g, (_, k) => d.getAll(k).join(', ') || '...');
     };
-    f.addEventListener('change', write);
+    f.addEventListener('input', write);
     f.addEventListener('submit', e => e.preventDefault());
     $$('[data-pick]').forEach(b => b.addEventListener('click', () => {
       const i = f.querySelector(`input[value="${b.dataset.pick}"]`);
