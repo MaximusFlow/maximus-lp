@@ -5,61 +5,178 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Elétrica Boa Fase · modelo de exemplo da Maximus</title>
 <meta name="robots" content="noindex,follow">
-<meta name="theme-color" content="#12231F">
+<meta name="theme-color" content="#0A0F14">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&amp;display=swap">
-<link rel="stylesheet" href="modelo.css">
+<link rel="stylesheet" href="modelo.css?v=20261218b">
+<script>document.documentElement.classList.add('js')</script>
 <style>
-body{background:#F2F4F0;color:#12231F;font:400 17px/1.55 Archivo,sans-serif}
-.l{width:min(1180px,100% - 40px);margin-inline:auto}
-h1,h2{font-stretch:118%;font-weight:750;letter-spacing:-.025em;line-height:1.02}
-h1{font-size:clamp(37px,5.1vw,70px)}h2{font-size:clamp(29px,3.6vw,48px)}
-.topo{background:#12231F;color:#F2F4F0}
-.topo .l{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:72px}
-.m{font-stretch:118%;font-weight:750;font-size:20px;letter-spacing:-.02em;display:flex;align-items:center;gap:10px}
-.m i{width:12px;height:22px;background:#FF5A2B;border-radius:2px;box-shadow:0 0 0 4px #0A1512}
-.topo nav{display:flex;gap:26px;font-size:16px}.topo nav a{text-decoration:none}.topo nav a:hover{text-decoration:underline;text-underline-offset:5px}
-.zap{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 24px;border:0;border-radius:4px;background:#FF5A2B;color:#12100E;font:700 17px/1 Archivo,sans-serif;cursor:pointer}
-.zap:hover{background:#FF7347}.zap:focus-visible,a:focus-visible{outline:3px solid #3D8F78;outline-offset:3px}
-.ab{background:#12231F;color:#F2F4F0;display:grid;grid-template-columns:max(20px,calc(50% - 590px)) minmax(0,1fr) minmax(0,1.08fr);align-items:stretch}
-.ab div{grid-column:2;padding:clamp(40px,6vw,92px) 48px clamp(44px,6vw,92px) 0;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:24px}
-.ab p{font-size:19px;color:#C7D3CC;max-width:34ch}
-.ab img{width:100%;height:100%;min-height:560px;object-fit:cover}
-.sv{padding-block:clamp(64px,8vw,112px)}
-.sv h2{max-width:14ch}
-.q{margin-top:44px;display:grid;grid-template-columns:repeat(4,1fr);gap:3px;background:#C9CFC8;border:3px solid #C9CFC8;border-radius:6px}
-.q li{background:#FBFCFA;padding:22px 22px 30px;display:flex;flex-direction:column;gap:8px;min-height:250px}
-.q li::before{content:"";width:34px;height:52px;margin-bottom:58px;border-radius:4px;background:linear-gradient(#FF5A2B 0 55%,transparent 55%),#12231F;border:5px solid #12231F}
-.q b{font-size:20px;font-stretch:108%;line-height:1.15}.q p{font-size:16px;color:#4A5B55;line-height:1.45}
-.fx{background:#0B0A07;color:#F2F4F0}
-.fx .l{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;gap:56px;width:min(1180px,100%)}
-.fx img{width:100%;height:100%;min-height:420px;object-fit:cover}
-.fx div div{padding:48px 20px 48px 0;display:grid;gap:20px;justify-items:start}.fx p{color:#CFC9BB;font-size:18px;max-width:38ch}
-.ct{padding-block:clamp(64px,8vw,112px)}
-.ct .l{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.ct dl{display:grid;gap:0;border-top:2px solid #12231F}
-.ct dl div{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid #C9CFC8}.ct dt{font-weight:700}
-.ct h2{margin-bottom:26px}
-footer{padding:26px 0 34px;border-top:1px solid #C9CFC8;font-size:15px;color:#4A5B55}
-@media (max-width:820px){.topo nav{display:none}.topo .l{min-height:62px}
- .ab{grid-template-columns:1fr}.ab img{order:-1;min-height:0;aspect-ratio:4/3}.ab div{grid-column:1;padding:30px 20px 44px;gap:18px}.ab p{font-size:18px}.zap{width:100%}
- .q{grid-template-columns:1fr}.q li{min-height:0;display:grid;grid-template-columns:34px 1fr;column-gap:18px;row-gap:4px;padding:20px}.q li::before{grid-row:span 2;margin:0}
- .fx .l,.ct .l{grid-template-columns:1fr;gap:0}.fx img{min-height:0;aspect-ratio:4/3}.fx div div{padding:34px 20px 48px}.ct dl{margin-top:34px}}
+:root{--n:#0A0F14;--n2:#111922;--n3:#1A2530;--li:#2B3946;--tx:#EDF1F3;--t2:#A9B6C0;--ac:#FFB23E;--g:clamp(20px,5vw,72px);--ease:cubic-bezier(.16,1,.3,1)}
+body{background:var(--n);color:var(--tx);font:400 17px/1.6 Archivo,sans-serif}
+h1,h2,h3{font-stretch:118%;font-weight:720;letter-spacing:-.03em;line-height:1.03}
+h2{font-size:clamp(32px,4.3vw,60px)}
+.l{width:min(1240px,100% - 2*var(--g));margin-inline:auto}
+:focus-visible{outline:3px solid var(--ac);outline-offset:3px;border-radius:6px}
+.zap{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 26px;border:0;border-radius:8px;background:var(--ac);color:#171004;font-weight:700;white-space:nowrap;text-decoration:none;transition:background .3s,transform .3s var(--ease)}
+.zap:hover{background:#FFC469}.zap:active{transform:scale(.98)}
+
+.topo{position:absolute;z-index:30;left:0;right:0;top:40px;display:flex;align-items:center;justify-content:space-between;padding:22px var(--g)}
+.m{font-stretch:118%;font-weight:750;font-size:21px;letter-spacing:-.02em}
+.topo nav{display:flex;gap:30px}.topo nav a{text-decoration:none;font-weight:500;text-shadow:0 1px 12px #000a}.topo nav a:hover{color:var(--ac)}
+
+/* hero: the house lights up */
+.casa{position:relative;height:300vh;background:#070B10}
+.palco{position:sticky;top:0;height:100vh;height:100svh;min-height:600px;overflow:hidden}
+.palco picture,.palco picture img,.palco canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.palco canvas{opacity:0;transition:opacity .8s}.palco.gl canvas{opacity:1}
+.palco::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#070b10c4 0,#070b1080 30%,transparent 56%),linear-gradient(transparent 74%,var(--n))}
+.fala{position:absolute;z-index:2;left:var(--g);top:50%;transform:translateY(-54%);width:min(600px,100% - 2*var(--g));display:grid;gap:24px;justify-items:start}
+.fala h1{font-size:clamp(40px,4.5vw,76px)}
+.fala p{font-size:clamp(17px,1.4vw,20px);max-width:36ch;color:#DCE4E9}
+.chaves{position:absolute;z-index:3;left:var(--g);right:var(--g);bottom:30px;display:flex;gap:10px;justify-content:flex-end}
+.chave{display:flex;align-items:center;gap:12px;min-height:52px;padding:0 16px 0 12px;border:1px solid #ffffff2e;border-radius:8px;background:#0b1219d9;color:var(--t2);font-weight:600;font-size:15px;transition:color .3s,border-color .3s}
+.chave i{position:relative;width:22px;height:34px;border-radius:5px;background:#D9DEDF;box-shadow:inset 0 -3px 0 #9aa4aa;transition:box-shadow .2s}
+.chave i::after{content:"";position:absolute;left:7px;top:6px;width:8px;height:3px;border-radius:2px;background:#8d979d;transition:background .2s}
+.chave[aria-pressed=true]{color:var(--tx);border-color:#ffb23e8c}
+.chave[aria-pressed=true] i{box-shadow:inset 0 3px 0 #9aa4aa}.chave[aria-pressed=true] i::after{background:#F08A00}
+
+/* the live wire that runs down the page and ends at the lamps */
+.corpo{position:relative}
+.fio{position:absolute;z-index:1;left:calc(var(--g)*.42);top:0;bottom:0;width:2px;background:#202C37;pointer-events:none}
+.fio i{position:absolute;inset:0;background:var(--ac);transform-origin:top;transform:scaleY(var(--y,0))}
+.fio b{position:absolute;left:-5px;top:0;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:#FFE0AB;transform:translateY(var(--q,0px))}
+
+.ped{padding:clamp(56px,8vw,110px) 0 clamp(70px,9vw,130px)}
+.ped form{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(30px,5vw,80px);align-items:end}
+.ped h2{grid-column:1/-1;max-width:17ch}
+.ped .op{display:grid;gap:28px}
+.ped legend{padding:0;margin-bottom:12px;font-weight:650;font-size:18px}
+.ped .esc{display:flex;flex-wrap:wrap;gap:8px}
+.ped label{position:relative;display:inline-flex}
+.ped input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ped label span{display:flex;align-items:center;min-height:50px;padding:0 20px;border:1px solid var(--li);border-radius:8px;background:var(--n2);font-weight:550;transition:background .25s,color .25s,border-color .25s}
+.ped label:hover span{border-color:#60727f}
+.ped input:checked+span{background:var(--tx);border-color:var(--tx);color:#0B1117}
+.ped input:focus-visible+span{outline:3px solid var(--ac);outline-offset:3px}
+.ped .env{display:grid;gap:18px;justify-items:start}
+.ped output{display:block;position:relative;width:100%;padding:22px 24px;border-radius:8px 8px 8px 0;background:#DDF3C9;color:#14231A;font-size:19px;line-height:1.45;min-height:126px}
+.ped .env .zap{width:100%}
+
+.serv{padding-bottom:clamp(80px,10vw,140px)}
+.serv ul{margin-top:44px;display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
+.serv li{position:relative;overflow:hidden;border-radius:8px;background:var(--n2);min-height:clamp(380px,42vw,560px);grid-column:span 7;display:flex;align-items:flex-end}
+.serv li:nth-child(2),.serv li:nth-child(3){grid-column:span 5}
+.serv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.4s var(--ease)}
+.serv li:hover img{transform:scale(1.045)}
+.serv li::after{content:"";position:absolute;inset:0;background:linear-gradient(transparent 34%,#070b10f2 88%)}
+.serv li div{position:relative;z-index:1;padding:30px;display:grid;gap:8px;justify-items:start}
+.serv h3{font-size:clamp(25px,2.4vw,34px)}.serv p{color:#D5DEE3;max-width:34ch}
+.serv a{margin-top:8px;padding:8px 0;color:var(--ac);font-weight:650;text-underline-offset:6px;text-decoration-thickness:1px}
+.serv a:hover{text-decoration-thickness:2px}
+
+.caiu{position:relative;z-index:2;overflow:hidden;min-height:min(820px,100svh);display:flex;align-items:center;background:#0a0f14}
+.caiu>img{position:absolute;inset:-8% 0;width:100%;height:116%;object-fit:cover;object-position:60% 50%;transform:translateY(calc((var(--p,.5) - .5)*-9%))}
+.caiu::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#070b10f5 0,#070b10d9 34%,#070b1033 70%),linear-gradient(var(--n),transparent 22%,transparent 78%,var(--n))}
+.caiu .l{position:relative;z-index:1}
+.caiu .l>div{max-width:560px;display:grid;gap:22px;justify-items:start;padding-block:110px}
+.caiu h2{font-size:clamp(40px,6vw,88px)}.caiu p{font-size:20px;max-width:34ch;color:#DCE4E9}
+
+.como{padding:clamp(80px,10vw,150px) 0}
+.como ol{margin-top:clamp(40px,6vw,80px);display:grid;gap:clamp(44px,6vw,84px)}
+.como li{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(16px,4vw,60px);align-items:baseline}
+.como h3{font-size:clamp(27px,3.5vw,48px)}.como p{color:var(--t2);font-size:19px;max-width:40ch}
+
+.duv{padding-bottom:clamp(80px,10vw,150px)}
+.duv .l{display:grid;grid-template-columns:1fr 1.6fr;gap:clamp(30px,6vw,96px);align-items:start}
+.duv details{border-bottom:1px solid var(--li)}
+.duv summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:20px;font-weight:600}
+.duv summary::-webkit-details-marker{display:none}
+.duv summary::after{content:"";flex:none;width:12px;height:12px;margin:7px 4px 0 0;border:solid var(--ac);border-width:0 2px 2px 0;transform:rotate(45deg);transition:transform .3s var(--ease)}
+.duv details[open] summary::after{transform:translateY(5px) rotate(-135deg)}
+.duv details p{padding:0 40px 26px 0;color:var(--t2);max-width:60ch}
+
+.fim{position:relative;z-index:2;overflow:hidden;background:#080805}
+.fim>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%;filter:brightness(.16) saturate(.4);transition:filter 1.5s .25s}
+.fim.v>img{filter:none}
+.fim::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#080805 4%,#080805a6 34%,transparent 62%),linear-gradient(transparent 46%,#080805e0 80%,#080805)}
+.fim .l{position:relative;z-index:1;min-height:min(860px,100svh);padding:120px 0 44px;display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:60px}
+.fim h2{font-size:clamp(42px,6.4vw,96px);max-width:9ch;margin-bottom:30px}
+.fim dl{width:100%;display:grid;grid-template-columns:repeat(4,auto);gap:24px 40px;justify-content:space-between}
+.fim dt{font-weight:700;margin-bottom:4px}.fim dd{color:#D8D3C6;font-size:16px;line-height:1.5}
+footer{position:relative;z-index:2;background:#080805;color:#A8A294;font-size:15px;padding:10px 0 34px}
+
+@media (max-width:820px){
+ .topo{padding-block:16px}.topo nav{display:none}
+ .casa{height:260vh}
+ .palco::after{background:linear-gradient(#070b10cc 0,#070b1099 34%,transparent 56%),linear-gradient(transparent 78%,var(--n))}
+ .fala{top:108px;transform:none;gap:16px}.fala h1{font-size:clamp(36px,10.4vw,50px)}
+ .chaves{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;bottom:18px}.chave{padding:0 8px;gap:8px;font-size:14px;min-height:50px}.chave i{width:18px;height:28px}.chave i::after{left:5px}
+ .ped form,.duv .l{grid-template-columns:1fr}.zap{width:100%}.fala .zap{width:auto}
+ .serv ul{grid-template-columns:1fr}.serv li,.serv li:nth-child(n){grid-column:auto;min-height:400px}.serv li div{padding:22px}
+ .caiu>img{object-position:72% 50%}.caiu::after{background:linear-gradient(transparent 10%,#070b10d9 58%,#070b10 92%),linear-gradient(var(--n),transparent 18%)}.caiu{align-items:flex-end}.caiu .l>div{padding-block:280px 70px}
+ .como li{grid-template-columns:1fr}
+ .fim dl{grid-template-columns:1fr 1fr}.fim .l{padding-top:90px}.fim::after{background:linear-gradient(#080805b3,transparent 40%,#080805 86%)}.fim>img{height:70%}
+}
+@media (prefers-reduced-motion:reduce){.casa{height:auto}.palco{position:relative}.fim>img{filter:none}.serv img,.zap{transition:none}}
 </style>
 </head>
 <body>
 <aside class="faixa" aria-label="Aviso">Modelo de exemplo, empresa fictícia. <a href="../">Quero um site assim</a></aside>
-<header class="topo"><div class="l"><span class="m"><i></i>Boa Fase</span><nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav></div></header>
 <main>
-<section class="ab"><div><h1>Elétrica resolvida em Caxias do Sul.</h1><p>Instalação, conserto e quadro de luz para casa, loja e indústria.</p><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Pedir orçamento</button></div><img src="/assets/oferta/eletrica-quadro.webp" width="1200" height="900" alt="Quadro de disjuntores com cabos coloridos" fetchpriority="high"></section>
-<section class="sv" id="servicos"><div class="l"><h2>O que a gente faz</h2><ul class="q"><li><b>Quadro de luz</b><p>Troca, reforma e separação por circuito.</p></li><li><b>Instalação nova</b><p>Da entrada de energia até a última tomada.</p></li><li><b>Conserto</b><p>Disjuntor que cai, tomada que esquenta, luz que pisca.</p></li><li><b>Iluminação</b><p>Casa, vitrine, fachada e galpão.</p></li></ul></div></section>
-<section class="fx"><div class="l"><img src="/assets/oferta/eletrica-lampadas.webp" width="1200" height="900" alt="Três lâmpadas de filamento acesas" loading="lazy"><div><h2>Disjuntor caiu de novo?</h2><p>Manda uma foto do quadro. A gente diz se é urgente antes de ir até aí.</p><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Mandar a foto</button></div></div></section>
-<section class="ct" id="contato"><div class="l"><div><h2>Chama que a gente vai.</h2><button class="zap" type="button"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1-1.5-.7-2.4-1.3-3.4-3-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.8.8-1.1 1.900-.8 3 .2 1 .8 2 1.600 3 1.600 2 3.200 3 5.200 3.600 1.300.4 2.600.2 3.300-.8.3-.5.4-1 .3-1.200-.1-.2-.3-.2-.5-.3z"/></svg>Chamar no WhatsApp</button></div><dl><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div><div><dt>Horário</dt><dd>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</dd></div><div><dt>Endereço</dt><dd>Rua de Exemplo, 100, Caxias do Sul</dd></div><div><dt>Atende</dt><dd>Caxias do Sul, Farroupilha e Flores da Cunha</dd></div></dl></div></section>
+<section class="casa" aria-labelledby="t">
+  <header class="topo"><span class="m">Boa Fase</span><nav aria-label="Principal"><a href="#servicos">Serviços</a><a href="#duvidas">Dúvidas</a><a href="#contato">Contato</a></nav></header>
+  <div class="palco">
+    <picture><source media="(max-aspect-ratio:9/10)" srcset="/assets/oferta/casa/m-tudo.webp" width="840" height="1400"><img src="/assets/oferta/casa/d-tudo.webp" width="1680" height="980" alt="Casa de dois andares ao anoitecer, com todas as luzes acesas" fetchpriority="high"></picture>
+    <canvas aria-hidden="true"></canvas>
+    <div class="fala"><h1 id="t">Elétrica resolvida em Caxias do Sul.</h1><p>Instalação, conserto e quadro de luz para casa, loja e indústria.</p><a class="zap" href="#orcamento" data-ir>Pedir orçamento</a></div>
+    <div class="chaves" role="group" aria-label="Acenda a casa"><button class="chave" type="button" aria-pressed="true" data-l="entrada"><i></i>Entrada</button><button class="chave" type="button" aria-pressed="true" data-l="jardim"><i></i>Jardim</button><button class="chave" type="button" aria-pressed="true" data-l="sala"><i></i>Sala</button><button class="chave" type="button" aria-pressed="true" data-l="cozinha"><i></i>Cozinha</button><button class="chave" type="button" aria-pressed="true" data-l="quarto"><i></i>Quarto</button><button class="chave" type="button" aria-pressed="true" data-l="escritorio"><i></i>Escritório</button></div>
+  </div>
+</section>
+
+<div class="corpo">
+<div class="fio" aria-hidden="true"><i></i><b></b></div>
+
+<section class="ped" id="orcamento"><div class="l"><form data-msg="Oi! Preciso de {servico} para {lugar}, em {cidade}. Conseguem me passar um orçamento?">
+  <h2>Seu orçamento em três toques.</h2>
+  <div class="op" data-r>
+    <fieldset><legend>Do que você precisa?</legend><div class="esc"><label><input type="radio" name="servico" value="conserto" checked><span>Conserto</span></label><label><input type="radio" name="servico" value="quadro de luz"><span>Quadro de luz</span></label><label><input type="radio" name="servico" value="instalação nova"><span>Instalação nova</span></label><label><input type="radio" name="servico" value="iluminação"><span>Iluminação</span></label></div></fieldset>
+    <fieldset><legend>Para onde?</legend><div class="esc"><label><input type="radio" name="lugar" value="casa" checked><span>Casa</span></label><label><input type="radio" name="lugar" value="loja"><span>Loja</span></label><label><input type="radio" name="lugar" value="indústria"><span>Indústria</span></label></div></fieldset>
+    <fieldset><legend>Em qual cidade?</legend><div class="esc"><label><input type="radio" name="cidade" value="Caxias do Sul" checked><span>Caxias do Sul</span></label><label><input type="radio" name="cidade" value="Farroupilha"><span>Farroupilha</span></label><label><input type="radio" name="cidade" value="Flores da Cunha"><span>Flores da Cunha</span></label></div></fieldset>
+  </div>
+  <div class="env" data-r style="--i:1"><output aria-live="polite" aria-label="Sua mensagem"></output><button class="zap" type="button">Enviar pelo WhatsApp</button></div>
+</form></div></section>
+
+<section class="serv" id="servicos"><div class="l"><h2>O que a gente faz</h2><ul>
+  <li data-r><img src="/assets/oferta/casa/quadro.webp" width="1190" height="892" alt="Quadro de luz com todos os disjuntores ligados" loading="lazy"><div><h3>Quadro de luz</h3><p>Troca, reforma e separação por circuito.</p><a href="#orcamento" data-pick="quadro de luz">Orçar quadro</a></div></li>
+  <li data-r style="--i:1"><img src="/assets/oferta/casa/cabos.webp" width="1200" height="900" alt="Cabos elétricos coloridos organizados" loading="lazy"><div><h3>Instalação nova</h3><p>Da entrada de energia até a última tomada.</p><a href="#orcamento" data-pick="instalação nova">Orçar instalação</a></div></li>
+  <li data-r><img src="/assets/oferta/casa/luzes.webp" width="900" height="800" alt="Fachada de casa iluminada à noite" loading="lazy"><div><h3>Iluminação</h3><p>Casa, vitrine, fachada e galpão.</p><a href="#orcamento" data-pick="iluminação">Orçar iluminação</a></div></li>
+  <li data-r style="--i:1"><img src="/assets/oferta/casa/tomadas.webp" width="1200" height="900" alt="Interruptor e tomada em uso na parede" loading="lazy"><div><h3>Conserto</h3><p>Disjuntor que cai, tomada que esquenta, luz que pisca.</p><a href="#orcamento" data-pick="conserto">Orçar conserto</a></div></li>
+</ul></div></section>
+
+<section class="como"><div class="l"><h2>Da mensagem à luz acesa</h2><ol>
+  <li data-r><h3>Você manda uma foto</h3><p>Conta o que está acontecendo e mostra o quadro, a tomada ou o lugar da obra.</p></li>
+  <li data-r><h3>A gente passa o valor</h3><p>Se precisar ver de perto, combinamos a visita. O valor fica fechado antes de começar.</p></li>
+  <li data-r><h3>A gente testa com você</h3><p>No fim, cada ponto é ligado na sua frente, com o quadro identificado.</p></li>
+</ol></div></section>
+
+<section class="caiu" data-passa><img src="/assets/oferta/casa/caiu.webp" width="1500" height="1125" alt="" loading="lazy"><div class="l"><div><h2>Disjuntor caiu de novo?</h2><p>Manda uma foto do quadro. A gente diz se é urgente antes de ir até aí.</p><button class="zap" type="button">Mandar a foto</button></div></div></section>
+
+<section class="duv" id="duvidas" style="padding-top:clamp(80px,10vw,150px)"><div class="l"><h2>Antes de chamar</h2><div>
+  <details open><summary>Vocês atendem fora de Caxias do Sul?</summary><p>Sim, em Farroupilha e Flores da Cunha também.</p></details>
+  <details><summary>Posso mandar só uma foto?</summary><p>Pode. Foto do quadro ou da tomada já ajuda a entender se é simples ou urgente.</p></details>
+  <details><summary>Fazem serviço no sábado?</summary><p>Sim, das 8h às 12h.</p></details>
+  <details><summary>Atendem empresa?</summary><p>Sim. Loja, galpão e indústria, com horário combinado para não parar o trabalho.</p></details>
+</div></div></section>
+</div>
+
+<section class="fim" id="contato"><img src="/assets/oferta/casa/lampadas.webp" width="1200" height="900" alt="Três lâmpadas de filamento acesas" loading="lazy"><div class="l"><div><h2>Chama que a gente vai.</h2><button class="zap" type="button">Chamar no WhatsApp</button></div><dl><div><dt>Telefone</dt><dd>(54) 00000-0000</dd></div><div><dt>Horário</dt><dd>Segunda a sexta, 8h às 18h<br>Sábado, 8h às 12h</dd></div><div><dt>Endereço</dt><dd>Rua de Exemplo, 100<br>Caxias do Sul</dd></div><div><dt>Atende</dt><dd>Caxias do Sul, Farroupilha<br>e Flores da Cunha</dd></div></dl></div></section>
 </main>
 <footer><div class="l">Elétrica Boa Fase, empresa fictícia.</div></footer>
 <p class="aviso" role="status"></p>
-<script src="modelo.js" defer></script>
+<script src="modelo.js?v=20261218b"></script>
+<script src="/assets/oferta/casa/luz.js?v=20261218b"></script>
+<script src="casa.js?v=20261218b"></script>
 </body>
 </html>
