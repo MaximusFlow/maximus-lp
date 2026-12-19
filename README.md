@@ -21,6 +21,7 @@ Then open `http://localhost:8080`. This is exactly what production serves.
 
 The repository is public. Nothing secret is ever committed (`.env*` is ignored).
 
+- **Leads:** the forms post to a Google Apps Script bound to the "Leads" spreadsheet, which adds one row per lead. Its source is `deploy/leads.gs` (not served); after changing it, paste it in the spreadsheet's Apps Script editor and deploy a new version. The address is `LEAD_URL` in `assets/site.js`.
 - **Image:** `Dockerfile` copies the pages into `nginxinc/nginx-unprivileged` (non-root, port 8080) with `deploy/nginx.conf`: security headers, a one-year cache for `/assets/`, revalidation for everything else, `/healthz`. HTTPS, HSTS and the `www` → apex redirect belong to the nginx in front on the server.
 - **CI** (`.github/workflows/ci.yml`): every pull request builds the image, serves it and checks that the pages answer 200 and that drafts and repository files answer 404. Required to merge into `main`.
 - **Deploy** (`.github/workflows/deploy.yml`): every push to `main` builds the arm64 image, pushes it to `ghcr.io/maximusflow/maximus-lp`, attests its provenance and writes the image digest into `deploy/compose.yml` on the `production` branch (`deploy/promote.sh`). Doco-CD on the server polls that branch every 3 minutes and applies it. CI never reaches the server.
