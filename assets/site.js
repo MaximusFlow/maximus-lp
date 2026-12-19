@@ -24,7 +24,7 @@
 
   // ---------- grava o contato na planilha de leads antes de abrir o WhatsApp ----------
   // Endereço do Apps Script da planilha (deploy/leads.gs). Vazio: nada é gravado.
-  const LEAD_URL = 'https://script.google.com/macros/s/AKfycbweEa1OL3DOGlL3aqAJ5l5jVImR550Fp-lxEjP0f0G9PWxOABafcuuSqYViau1X9-9qPg/exec';
+  const LEAD_URL = 'https://script.google.com/macros/s/AKfycbxgMpypmAn6VH24OVqKX4hvEX5AbQtziHA9cliP3b3HdF7IZy7iwgcYQxRNok7XyuT0Eg/exec';
   const query = new URLSearchParams(location.search);
   const fromAd = query.has('gclid') || query.get('utm_source') === 'google';
   function saveLead(lead) {
