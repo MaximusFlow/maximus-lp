@@ -6,12 +6,20 @@
 const MAX_PER_HOUR = 60;
 const NOTIFY = 'marco.hartz@maximusflow.com';
 
-// Tabs are found by id, so they can be renamed. Field order = column order in the tab;
-// new columns go to the right of "Observações".
+// Tabs are found by id and columns by their header, so tabs can be renamed and columns moved or added.
+// `columns` maps each form field to its header. A field whose header is missing goes to "Observações".
+const CONTACT = { nome: 'Nome', email: 'E-mail', telefone: 'WhatsApp', empresa: 'Empresa' };
+const SOURCE = { pagina: 'Página', campanha: 'Campanha', gclid: 'ID do clique (Google)' };
 const TABS = {
-  orcamento: { id: 369898025, label: 'Sistema sob medida', fields: ['nome', 'telefone', 'empresa', 'tipos', 'dor', 'origem', 'pagina', 'campanha', 'gclid'] },
-  visita: { id: 1259702246, label: 'Agendar uma visita', fields: ['nome', 'telefone', 'empresa', 'origem', 'pagina', 'campanha', 'gclid'] },
-  site: { id: 0, label: 'Quero meu site', fields: ['nome', 'telefone', 'empresa', 'pessoas', 'pagina', 'campanha', 'gclid'] }
+  orcamento: {
+    id: 369898025, label: 'Sistema sob medida',
+    columns: Object.assign({}, CONTACT, { tipos: 'O que precisam', dor: 'O que o sistema precisa fazer', origem: 'Como conheceu' }, SOURCE)
+  },
+  visita: {
+    id: 1259702246, label: 'Pedir uma visita',
+    columns: Object.assign({}, CONTACT, { pessoas: 'Pessoas na empresa', dor: 'O que mais trava hoje', origem: 'Como conheceu' }, SOURCE)
+  },
+  site: { id: 0, label: 'Quero meu site', columns: Object.assign({}, CONTACT, { pessoas: 'Pessoas na empresa' }, SOURCE) }
 };
 
 function doPost(e) {
@@ -31,12 +39,7 @@ function doPost(e) {
     if (count >= MAX_PER_HOUR) return reply('busy');
     const sheet = SpreadsheetApp.getActiveSpreadsheet().getSheets().find(s => s.getSheetId() === tab.id);
     if (!sheet) throw new Error('Tab not found: ' + lead.form);
-    // The leading apostrophe keeps the value as text: no formula runs and no phone becomes a number.
-    const cells = tab.fields.map(name => {
-      const value = text(name, name === 'dor' ? 3000 : 300);
-      return value ? "'" + value : '';
-    });
-    sheet.appendRow([new Date()].concat(cells, 'Novo'));
+    sheet.appendRow(buildRow(sheet, tab, text));
     SpreadsheetApp.flush();
     cache.put(key, String(count + 1), 3600);
   } finally {
@@ -47,17 +50,34 @@ function doPost(e) {
   return reply('ok');
 }
 
-const LABELS = {
-  nome: 'Nome', telefone: 'WhatsApp', empresa: 'Empresa', pessoas: 'Pessoas na empresa', tipos: 'O que precisam',
-  dor: 'O que o sistema precisa fazer', origem: 'Como conheceu', pagina: 'Página', campanha: 'Campanha'
-};
+function buildRow(sheet, tab, text) {
+  const headers = sheet.getRange(1, 1, 1, sheet.getLastColumn()).getValues()[0].map(h => String(h).trim());
+  const row = headers.map(() => '');
+  const extra = [];
+  // The leading apostrophe keeps the value as text: no formula runs and no phone becomes a number.
+  Object.keys(tab.columns).forEach(name => {
+    const value = text(name, name === 'dor' ? 3000 : 300);
+    if (!value) return;
+    const at = headers.indexOf(tab.columns[name]);
+    if (at >= 0) row[at] = "'" + value; else extra.push(tab.columns[name] + ': ' + value);
+  });
+  const put = (header, value) => { const at = headers.indexOf(header); if (at >= 0) row[at] = value; };
+  put('Data', new Date());
+  put('Status', 'Novo');
+  if (extra.length) {
+    if (headers.indexOf('Observações') < 0) throw new Error('Missing columns: ' + extra.join(', '));
+    put('Observações', "'" + extra.join('\n'));
+  }
+  return row;
+}
 
 function notify(tab, text) {
   const digits = text('telefone', 40).replace(/\D/g, '');
   const phone = digits.length === 10 || digits.length === 11 ? '55' + digits : digits;
-  const lines = tab.fields.filter(name => LABELS[name] && text(name, 1)).map(name => LABELS[name] + ': ' + text(name, 3000));
+  const lines = Object.keys(tab.columns).filter(name => name !== 'gclid' && text(name, 1)).map(name => tab.columns[name] + ': ' + text(name, 3000));
   MailApp.sendEmail({
     to: NOTIFY,
+    replyTo: /^[^\s@,;<>]+@[^\s@,;<>]+$/.test(text('email', 200)) ? text('email', 200) : NOTIFY,
     name: 'Leads do site',
     subject: ('Lead novo: ' + text('empresa', 80) + ' (' + tab.label + ')').replace(/\s+/g, ' '),
     body: lines.join('\n') + '\n\nChamar no WhatsApp: https://wa.me/' + phone +
@@ -67,7 +87,7 @@ function notify(tab, text) {
 
 // Run once in the editor: asks for the permission to send e-mail and sends an example. Writes nothing to the spreadsheet.
 function testEmail() {
-  const lead = { nome: 'Teste', telefone: '54 99999-0000', empresa: 'Empresa Teste', pessoas: '5 a 9', pagina: '/site/' };
+  const lead = { nome: 'Teste', email: 'teste@empresa.com.br', telefone: '54 99999-0000', empresa: 'Empresa Teste', pessoas: '5 a 9', pagina: '/site/' };
   notify(TABS.site, (name, max) => (lead[name] || '').slice(0, max));
 }
 

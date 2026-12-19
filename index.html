@@ -34,7 +34,7 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap"></noscript>
-<link rel="stylesheet" href="assets/site.css?v=20261218d">
+<link rel="stylesheet" href="assets/site.css?v=20261219a">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -253,26 +253,37 @@
 <dialog class="form-dlg" id="dlg-visita" aria-labelledby="fv-h">
   <form method="dialog" class="lead-form" data-kind="visita">
     <button class="dlg-x" value="cancel" aria-label="Fechar" formnovalidate>×</button>
-    <h2 id="fv-h">Agendar uma visita</h2>
-    <ol class="dlg-next"><li>Abre o WhatsApp com a mensagem pronta.</li><li>A gente responde e combina o dia.</li><li>A visita, na empresa ou por vídeo.</li></ol>
-
-    <label>Nome<input name="nome" autocomplete="name" required></label>
-    <label>WhatsApp<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-    <label>Empresa<input name="empresa" autocomplete="organization" required></label>
-        <label>Como conheceu a Maximus<select name="origem"><option value="">Escolha uma opção</option><option>LinkedIn</option><option>Instagram</option><option>Indicação</option><option>Google</option><option>Outro</option></select></label>
-    <button class="btn btn-lg" type="submit" value="ok">Agendar</button>
+    <h2 id="fv-h">Conte sobre a sua empresa</h2>
+    <p class="form-lede">A visita é gratuita, leva de 1 a 2 horas e pode ser na empresa ou por vídeo. Preencha os dados e combinamos o dia com você pelo WhatsApp.</p>
+    <label>Nome e sobrenome<input name="nome" autocomplete="name" placeholder="Seu nome completo" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" placeholder="nome@empresa.com.br" required></label>
+    <label>WhatsApp com DDD<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(54) 99999-9999" required></label>
+    <label>Empresa<input name="empresa" autocomplete="organization" placeholder="Nome da empresa" required></label>
+    <label>Quantas pessoas trabalham na empresa<select name="pessoas" required><option value="">Selecione</option><option>Até 4</option><option>5 a 9</option><option>10 a 30</option><option>Mais de 30</option></select></label>
+    <label><span>Como conheceu a Maximus <i>(opcional)</i></span><select name="origem"><option value="">Selecione</option><option>LinkedIn</option><option>Instagram</option><option>Indicação</option><option>Google</option><option>Outro</option></select></label>
+    <label class="wide"><span>O que mais trava hoje <i>(opcional)</i></span><textarea name="dor" rows="3" placeholder="Ex.: pedidos em planilha, retrabalho no financeiro, cliente sem resposta"></textarea></label>
+    <div class="form-end">
+      <p class="lgpd">Usamos seus dados só para responder a este pedido. <a href="/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+      <button class="btn btn-lg" type="submit" value="ok">Pedir uma visita</button>
+    </div>
   </form>
+  <div class="form-done" hidden>
+    <form method="dialog"><button class="dlg-x" aria-label="Fechar">×</button></form>
+    <h2 tabindex="-1">Recebemos seu pedido</h2>
+    <p>Abrimos o WhatsApp com uma mensagem pronta. Envie para adiantar a conversa. Se não puder agora, a gente chama você no número que informou.</p>
+    <a class="btn btn-lg" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+  </div>
 </dialog>
 <dialog class="form-dlg" id="dlg-orcamento" aria-labelledby="fo-h">
   <form method="dialog" class="lead-form" data-kind="orcamento">
     <button class="dlg-x" value="cancel" aria-label="Fechar" formnovalidate>×</button>
-    <h2 id="fo-h">Sistema sob medida</h2>
-    <ol class="dlg-next"><li>Abre o WhatsApp com a mensagem pronta.</li><li>A gente responde e combina o dia.</li><li>Uma conversa para entender o sistema e montar o projeto.</li></ol>
-
-    <label>Nome<input name="nome" autocomplete="name" required></label>
-    <label>WhatsApp<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-    <label>Empresa<input name="empresa" autocomplete="organization" required></label>
-    <fieldset><legend>O que vocês precisam</legend>
+    <h2 id="fo-h">Conte sobre o sistema que você quer</h2>
+    <p class="form-lede">Com estas respostas, a primeira conversa já começa pelo seu caso. Lemos o pedido e chamamos você no WhatsApp.</p>
+    <label>Nome e sobrenome<input name="nome" autocomplete="name" placeholder="Seu nome completo" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" placeholder="nome@empresa.com.br" required></label>
+    <label>WhatsApp com DDD<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(54) 99999-9999" required></label>
+    <label>Empresa<input name="empresa" autocomplete="organization" placeholder="Nome da empresa" required></label>
+    <fieldset class="wide"><legend>O que vocês precisam <i>(pode marcar mais de um)</i></legend>
       <label class="chip"><input type="checkbox" name="tipo" value="Sistema de gestão">Sistema de gestão</label>
       <label class="chip"><input type="checkbox" name="tipo" value="Automação de tarefas">Automação de tarefas</label>
       <label class="chip"><input type="checkbox" name="tipo" value="Atendimento no WhatsApp">Atendimento no WhatsApp</label>
@@ -280,10 +291,19 @@
       <label class="chip"><input type="checkbox" name="tipo" value="Site">Site</label>
       <label class="chip"><input type="checkbox" name="tipo" value="Outro">Outro</label>
     </fieldset>
-    <label>O que o sistema precisa fazer<textarea name="dor" rows="4" required></textarea></label>
-        <label>Como conheceu a Maximus<select name="origem"><option value="">Escolha uma opção</option><option>LinkedIn</option><option>Instagram</option><option>Indicação</option><option>Google</option><option>Outro</option></select></label>
-    <button class="btn btn-lg" type="submit" value="ok">Enviar</button>
+    <label class="wide">O que o sistema precisa fazer<textarea name="dor" rows="3" placeholder="Ex.: controlar pedidos, avisar o cliente e mostrar o que falta entregar" required></textarea></label>
+    <label class="wide"><span>Como conheceu a Maximus <i>(opcional)</i></span><select name="origem"><option value="">Selecione</option><option>LinkedIn</option><option>Instagram</option><option>Indicação</option><option>Google</option><option>Outro</option></select></label>
+    <div class="form-end">
+      <p class="lgpd">Usamos seus dados só para responder a este pedido. <a href="/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+      <button class="btn btn-lg" type="submit" value="ok">Enviar pedido</button>
+    </div>
   </form>
+  <div class="form-done" hidden>
+    <form method="dialog"><button class="dlg-x" aria-label="Fechar">×</button></form>
+    <h2 tabindex="-1">Recebemos seu pedido</h2>
+    <p>Abrimos o WhatsApp com uma mensagem pronta. Envie para adiantar a conversa. Se não puder agora, a gente chama você no número que informou.</p>
+    <a class="btn btn-lg" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+  </div>
 </dialog>
 
 

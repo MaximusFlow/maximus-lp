@@ -638,19 +638,32 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .quem .t2{margin-top:0}
 .socios li{padding-bottom:24px}
 
-.form-dlg{width:min(520px,calc(100vw - 32px));padding:0;border:1px solid var(--hair);border-radius:2px;background:var(--raise);color:var(--ink)}
+.form-dlg{width:min(760px,calc(100vw - 32px));padding:0;border:1px solid var(--hair);border-radius:2px;background:var(--raise);color:var(--ink);color-scheme:dark;scrollbar-width:thin}
 .form-dlg::backdrop{background:rgba(10,9,8,.78);backdrop-filter:blur(4px)}
-.lead-form{position:relative;display:grid;gap:16px;padding:32px 28px 28px}
-.lead-form h2{font:500 32px/1.1 var(--serif);margin-bottom:4px}
-.lead-form label{display:grid;gap:7px;font:500 14px/1.2 var(--body);color:var(--text-secondary)}
-.lead-form input:not([type=checkbox]),.lead-form textarea{width:100%;padding:12px 14px;border:1px solid var(--hair);border-radius:2px;background:var(--black);color:var(--ink);font:400 16px/1.4 var(--body)}
-.lead-form input:focus-visible,.lead-form textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.lead-form{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:40px}
+.lead-form[hidden]{display:none}
+.lead-form h2,.form-done h2{grid-column:1/-1;font:500 36px/1.1 var(--serif);padding-right:40px}
+.form-lede{text-wrap:pretty;grid-column:1/-1;margin:-8px 0 8px;max-width:60ch;font-size:16px;line-height:1.5;color:var(--text-secondary)}
+.lead-form .wide,.form-end{grid-column:1/-1}
+.lead-form label{display:grid;gap:8px;align-content:start;font:500 15px/1.3 var(--body);color:var(--ink)}
+.lead-form i{font-style:normal;font-weight:400;color:var(--text-secondary)}
+.lead-form input:not([type=checkbox]),.lead-form select,.lead-form textarea{width:100%;min-height:52px;padding:13px 16px;border:1px solid rgba(255,255,255,.22);border-radius:2px;background-color:var(--black);color:var(--ink);font:400 16px/1.5 var(--body);transition:border-color .2s var(--ease)}
+.lead-form input:not([type=checkbox]):hover,.lead-form select:hover,.lead-form textarea:hover{border-color:rgba(255,255,255,.4)}
+.lead-form ::placeholder{color:var(--text-secondary);opacity:.8}
+.lead-form select{appearance:none;padding-right:44px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12' fill='none' stroke='%23d9951c' stroke-width='1.5'%3E%3Cpath d='M2 4l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 16px center;background-size:14px}
+.lead-form textarea{min-height:96px;resize:vertical}
+.lead-form :is(input,select,textarea):focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 .lead-form fieldset{border:0;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px}
-.lead-form legend{font:500 14px/1.2 var(--body);color:var(--text-secondary);margin-bottom:9px}
-.lead-form .chip{display:inline-flex;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--hair);border-radius:2px;color:var(--ink);cursor:pointer}
+.lead-form legend{padding:0;font:500 15px/1.3 var(--body);color:var(--ink);margin-bottom:10px}
+.lead-form .chip{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 14px;border:1px solid rgba(255,255,255,.22);border-radius:2px;cursor:pointer}
 .lead-form .chip:has(input:checked){border-color:var(--accent);background:rgba(217,149,28,.1)}
 .lead-form .chip input{accent-color:var(--accent)}
-.lead-form .btn{margin-top:6px;justify-content:center}
+.form-end{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-top:4px}
+.form-end .btn{flex:none}
+.lgpd{margin:0;max-width:44ch;font-size:14px;line-height:1.45;color:var(--text-secondary)}.lgpd a{white-space:nowrap;color:var(--ink);text-underline-offset:3px}
+.form-done{position:relative;display:grid;justify-items:start;gap:16px;padding:40px}.form-done[hidden]{display:none}
+.form-done h2:focus{outline:0}.form-done p{margin:0 0 8px;max-width:52ch;line-height:1.5;color:var(--text-secondary)}
+@media (max-width:640px){.lead-form{grid-template-columns:1fr;gap:18px;padding:28px 20px}.form-done{padding:32px 20px}.lead-form h2,.form-done h2{font-size:30px}.form-end{flex-direction:column-reverse;align-items:stretch;gap:14px}.form-end .btn,.form-done .btn{width:100%}}
 .dlg-x{position:absolute;top:10px;right:12px;width:40px;height:40px;border:0;background:none;color:var(--text-secondary);font-size:26px;cursor:pointer}
 .dlg-x:hover{color:var(--ink)}
 
@@ -719,11 +732,6 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .t1 em,.t2 em{font:italic 500 1.06em/1 var(--serif);color:var(--accent);letter-spacing:-.01em}
 .st-out{margin-top:14px;padding-top:12px;border-top:1px solid var(--hair);color:var(--ink);font-size:15px;line-height:1.45}
 .st-out span{display:block;margin-bottom:6px;font:400 10.5px/1 var(--carved);letter-spacing:.18em;text-transform:uppercase;color:var(--accent)}
-.dlg-next{list-style:none;counter-reset:dn;margin:4px 0 6px;padding:0;display:flex;flex-direction:column;gap:6px}
-.dlg-next li{counter-increment:dn;display:flex;gap:10px;font-size:14px;color:var(--text-secondary)}
-.dlg-next li::before{content:counter(dn);flex:none;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font:500 11px/1 var(--mono);color:var(--black);background:var(--accent)}
-.lead-form select{width:100%;padding:12px 14px;border:1px solid var(--hair);border-radius:2px;background:var(--black);color:var(--ink);font:400 16px/1.4 var(--body)}
-.lead-form select:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
 
 
 /* rodada 9 (11/12): hero B1, a bagunça de ferramentas ligada ao painel do dono */
@@ -887,11 +895,10 @@ section:not(.hero){border-top:1px solid var(--hair)}
 
 /* formulários: rolam com o teclado aberto e o fechar fica à mão */
 .form-dlg{max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);overflow-y:auto;overscroll-behavior:contain}
-.lead-form .chip{min-height:44px}
 @media (max-width:640px),(max-height:760px){
   .lead-form{padding-bottom:calc(32px + env(safe-area-inset-bottom,0px))}
-  .lead-form .dlg-x{position:sticky;top:6px;grid-row:1;grid-column:1;justify-self:end;align-self:start;width:44px;height:44px;margin:-26px -22px 0 0;z-index:2;background:var(--raise);border-radius:2px}
-  .lead-form h2{grid-row:1;grid-column:1;padding-right:24px}
+  .lead-form .dlg-x{position:sticky;top:6px;grid-row:1;grid-column:1/-1;justify-self:end;align-self:start;width:44px;height:44px;margin:-22px -20px 0 0;z-index:2;background:var(--raise);border-radius:2px}
+  .lead-form h2{grid-row:1;grid-column:1/-1;padding-right:24px}
 }
 @media (min-width:441px) and (max-width:860px){.socios{max-width:560px}}
 
