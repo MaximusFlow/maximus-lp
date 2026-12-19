@@ -30,8 +30,8 @@
 <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500;600&amp;family=Geist:wght@400;500;600&amp;family=Geist+Mono:wght@400;500&amp;family=Tenor+Sans&amp;display=swap"></noscript>
-<link rel="stylesheet" href="/assets/site.css?v=20261218d">
-<link rel="stylesheet" href="/assets/oferta.css?v=20261218d">
+<link rel="stylesheet" href="/assets/site.css?v=20261219a">
+<link rel="stylesheet" href="/assets/oferta.css?v=20261219a">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Service","@id":"https://maximusflow.com/site/#oferta","name":"Site para empresa em 7 dias","serviceType":"Criação de site","url":"https://maximusflow.com/site/","description":"O site da sua empresa no ar em 7 dias, com botão de WhatsApp, Google Meu Negócio, domínio e e-mail configurados. Para empresas da Serra Gaúcha e região.","provider":{"@id":"https://maximusflow.com/#org"},"areaServed":{"@type":"AdministrativeArea","name":"Serra Gaúcha"}},{"@type":["ProfessionalService","Organization"],"@id":"https://maximusflow.com/#org","name":"Maximus","legalName":"Maximus Flow","url":"https://maximusflow.com/"},{"@type":"WebPage","@id":"https://maximusflow.com/site/","url":"https://maximusflow.com/site/","name":"Site para empresa no ar em 7 dias · Maximus","description":"O site da sua empresa no ar em 7 dias, com botão de WhatsApp, Google Meu Negócio, domínio e e-mail configurados. Para empresas da Serra Gaúcha e região.","inLanguage":"pt-BR","isPartOf":{"@id":"https://maximusflow.com/#website"},"publisher":{"@id":"https://maximusflow.com/#org"},"about":{"@id":"https://maximusflow.com/site/#oferta"},"dateModified":"2026-12-17"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Maximus","item":"https://maximusflow.com/"},{"@type":"ListItem","position":2,"name":"Site em 7 dias","item":"https://maximusflow.com/site/"}]},{"@type":"FAQPage","@id":"https://maximusflow.com/site/#faq","inLanguage":"pt-BR","mainEntity":[{"@type":"Question","name":"Vou aparecer em primeiro no Google ou no ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"Esse é o objetivo. A gente configura tudo para isso: o site, o Google Meu Negócio, os seus serviços e as cidades que você atende. A partir daí, chegar ao topo depende muito das avaliações que a sua empresa recebe no Google. Por isso o site já vem com a plaquinha, que facilita pedir avaliação a cada cliente. A posição final é o Google e a IA que decidem."}},{"@type":"Question","name":"Os 7 dias contam de quando?","acceptedAnswer":{"@type":"Answer","text":"Do envio de todo o material."}},{"@type":"Question","name":"O domínio é meu?","acceptedAnswer":{"@type":"Answer","text":"Sim, registrado no nome da sua empresa."}},{"@type":"Question","name":"Quanto custa?","acceptedAnswer":{"@type":"Answer","text":"O valor vem fechado na proposta, antes de começar. Depois de pronto, uma mensalidade mantém o site no ar, com pequenos ajustes, como trocar horário, foto ou serviço. O registro do domínio e as contas de e-mail são pagos à parte, direto ao fornecedor."}},{"@type":"Question","name":"Já tenho Google Meu Negócio. E agora?","acceptedAnswer":{"@type":"Answer","text":"A gente usa o que já existe: corrige os dados, completa o que falta e coloca o link do site novo."}},{"@type":"Question","name":"Já tenho site. Serve?","acceptedAnswer":{"@type":"Answer","text":"Sim. Usamos o seu domínio e trocamos o site."}},{"@type":"Question","name":"E se eu precisar de loja virtual ou mais páginas?","acceptedAnswer":{"@type":"Answer","text":"Fazemos, com orçamento separado."}}]}]}
@@ -262,14 +262,24 @@
 <dialog class="form-dlg" id="dlg-site" aria-labelledby="fs-h">
   <form method="dialog" class="lead-form" data-kind="site">
     <button class="dlg-x" value="cancel" aria-label="Fechar" formnovalidate>×</button>
-    <h2 id="fs-h">Quero meu site</h2>
-    <label>Nome<input name="nome" autocomplete="name" required></label>
-    <label>WhatsApp<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" minlength="8" required></label>
-    <label>Empresa<input name="empresa" autocomplete="organization" required></label>
-    <label>Quantas pessoas trabalham nela<select name="pessoas" required><option value="">Escolha uma opção</option><option>Até 4</option><option>5 a 9</option><option>10 a 30</option><option>Mais de 30</option></select></label>
-    <button class="btn btn-lg" type="submit" value="ok">Continuar no WhatsApp</button>
-    <p class="lgpd">Usamos seus dados só para falar com você sobre o site. <a href="/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+    <h2 id="fs-h">Peça o site da sua empresa</h2>
+    <p class="form-lede">Deixe seus dados e chamamos você no WhatsApp para entender o que o site precisa ter.</p>
+    <label>Nome e sobrenome<input name="nome" autocomplete="name" placeholder="Seu nome completo" required></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email" placeholder="nome@empresa.com.br" required></label>
+    <label>WhatsApp com DDD<input name="telefone" type="tel" autocomplete="tel" inputmode="tel" placeholder="(54) 99999-9999" required></label>
+    <label>Empresa<input name="empresa" autocomplete="organization" placeholder="Nome da empresa" required></label>
+    <label class="wide">Quantas pessoas trabalham na empresa<select name="pessoas" required><option value="">Selecione</option><option>Até 4</option><option>5 a 9</option><option>10 a 30</option><option>Mais de 30</option></select></label>
+    <div class="form-end">
+      <p class="lgpd">Usamos seus dados só para responder a este pedido. <a href="/privacidade.html" target="_blank" rel="noopener">Política de privacidade</a></p>
+      <button class="btn btn-lg" type="submit" value="ok">Pedir meu site</button>
+    </div>
   </form>
+  <div class="form-done" hidden>
+    <form method="dialog"><button class="dlg-x" aria-label="Fechar">×</button></form>
+    <h2 tabindex="-1">Recebemos seu pedido</h2>
+    <p>Abrimos o WhatsApp com uma mensagem pronta. Envie para adiantar a conversa. Se não puder agora, a gente chama você no número que informou.</p>
+    <a class="btn btn-lg" target="_blank" rel="noopener">Abrir o WhatsApp</a>
+  </div>
 </dialog>
 
 <footer class="foot o-foot">
@@ -279,7 +289,7 @@
   </div>
 </footer>
 
-<script src="/assets/site.js?v=20261218e" defer></script>
+<script src="/assets/site.js?v=20261219a" defer></script>
 <script src="/assets/oferta.js?v=20261218d" defer></script>
 <script src="/assets/ads.js?v=20261219a" defer></script>
 </body>
