@@ -22,16 +22,15 @@
   wire('a.wa-orc', 'orcamento');
   wire('a.wa-site', 'site');
 
-  // ---------- grava o contato na planilha de leads antes de abrir o WhatsApp ----------
-  // Endereço do Apps Script da planilha (deploy/leads.gs). Vazio: nada é gravado.
-  const LEAD_URL = 'https://script.google.com/macros/s/AKfycbyD7F885CzxhhpwFQdcc_Kh3L3XnrZRx8o7esGw5VdE6PLMVaxNYbBXStPrIUHlKpUyTA/exec';
+  // ---------- envia o contato ao MaxOS (Comercial > Prospecção) antes de abrir o WhatsApp ----------
+  const LEAD_URL = 'https://os.maximusflow.com/api/public/sales/leads';
+  const LEAD_FORM = { visita: 'VISIT', orcamento: 'CUSTOM_SYSTEM', site: 'WEBSITE' };
   const query = new URLSearchParams(location.search);
   const fromAd = query.has('gclid') || query.get('utm_source') === 'google';
   function saveLead(lead) {
-    if (!LEAD_URL) return;
     // keepalive: o envio termina mesmo se o celular trocar a página pelo WhatsApp.
-    // no-cors com texto simples: o Apps Script não responde à consulta prévia (OPTIONS) do navegador.
-    fetch(LEAD_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: JSON.stringify(lead) }).catch(() => {});
+    // no-cors com campos de formulário: o navegador envia direto, sem consulta prévia (OPTIONS).
+    fetch(LEAD_URL, { method: 'POST', mode: 'no-cors', credentials: 'omit', keepalive: true, body: new URLSearchParams(lead) }).catch(() => {});
   }
   document.querySelectorAll('.lead-form').forEach(f => {
     f.addEventListener('submit', e => {
@@ -39,9 +38,9 @@
       const v = n => (f.elements[n] ? f.elements[n].value.trim() : '');
       const tipos = [...f.querySelectorAll('input[name="tipo"]:checked')].map(c => c.value).join(', ');
       saveLead({
-        form: f.dataset.kind, nome: v('nome'), email: v('email'), telefone: v('telefone'), empresa: v('empresa'),
-        pessoas: v('pessoas'), tipos, dor: v('dor'), origem: v('origem'),
-        pagina: location.pathname, campanha: query.get('utm_campaign') || '', gclid: query.get('gclid') || ''
+        form: LEAD_FORM[f.dataset.kind], name: v('nome'), email: v('email'), phone: v('telefone'), company: v('empresa'),
+        employees: v('pessoas'), needs: tipos, request: v('dor'), source: v('origem'),
+        page: location.pathname, campaign: query.get('utm_campaign') || '', clickId: query.get('gclid') || ''
       });
       const text = f.dataset.kind === 'visita'
         ? 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (v('dor') ? '\nO que mais trava hoje: ' + v('dor') : '')
@@ -60,7 +59,7 @@
       f.reset();
     });
     f.parentElement.addEventListener('close', () => { f.hidden = false; f.parentElement.querySelector('.form-done').hidden = true; });
-    // DDD + número: sem isso o contato não serve e a planilha recusa
+    // DDD + número: sem isso o contato não serve e o MaxOS recusa
     const tel = f.elements.telefone;
     tel.addEventListener('input', () => tel.setCustomValidity(tel.value.replace(/\D/g, '').length < 10 ? 'Informe o DDD e o número.' : ''));
   });
