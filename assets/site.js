@@ -22,22 +22,27 @@
   wire('a.wa-orc', 'orcamento');
   wire('a.wa-site', 'site');
 
-  // ---------- grava o contato do formulário do site antes de abrir o WhatsApp ----------
-  // Recebe um POST com JSON. Vazio: ainda não há destino e nada é gravado.
+  // ---------- grava o contato na planilha de leads antes de abrir o WhatsApp ----------
+  // Endereço do Apps Script da planilha (deploy/leads.gs). Vazio: nada é gravado.
   const LEAD_URL = '';
   const query = new URLSearchParams(location.search);
   const fromAd = query.has('gclid') || query.get('utm_source') === 'google';
   function saveLead(lead) {
     if (!LEAD_URL) return;
-    // keepalive: o envio termina mesmo se o celular trocar a página pelo WhatsApp
-    fetch(LEAD_URL, { method: 'POST', keepalive: true, headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(lead) }).catch(() => {});
+    // keepalive: o envio termina mesmo se o celular trocar a página pelo WhatsApp.
+    // no-cors com texto simples: o Apps Script não responde à consulta prévia (OPTIONS) do navegador.
+    fetch(LEAD_URL, { method: 'POST', mode: 'no-cors', keepalive: true, body: JSON.stringify(lead) }).catch(() => {});
   }
   document.querySelectorAll('.lead-form').forEach(f => {
     f.addEventListener('submit', e => {
       if (e.submitter && e.submitter.value === 'cancel') return;
       const v = n => (f.elements[n] ? f.elements[n].value.trim() : '');
       const tipos = [...f.querySelectorAll('input[name="tipo"]:checked')].map(c => c.value).join(', ');
-      if (f.dataset.kind === 'site') saveLead({ nome: v('nome'), telefone: v('telefone'), empresa: v('empresa'), pessoas: v('pessoas'), gclid: query.get('gclid') || '', campanha: query.get('utm_campaign') || '' });
+      saveLead({
+        form: f.dataset.kind, nome: v('nome'), telefone: v('telefone'), empresa: v('empresa'),
+        pessoas: v('pessoas'), tipos, dor: v('dor'), origem: v('origem'),
+        pagina: location.pathname, campanha: query.get('utm_campaign') || '', gclid: query.get('gclid') || ''
+      });
       const text = f.dataset.kind === 'visita'
         ? 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa')
         : f.dataset.kind === 'site'
