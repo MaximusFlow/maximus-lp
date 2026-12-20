@@ -15,9 +15,9 @@ Nome legal: Maximus Flow. CNPJ 69.163.198/0001-20.
 - Diagnóstico da operação: mapeia processos e gargalos com cada pessoa do time e entrega a lista de prioridades, o que destrava a operação e dá resultado mais rápido.
 - Sistema sob medida: desenvolve sistemas do zero, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
 - Automação de processos com IA: tira as tarefas repetitivas (digitar, copiar, conferir, cobrar). Inclui atendimento no WhatsApp, follow-up comercial, postagens programadas e um assistente de IA que responde com os dados da empresa. A IA não age sozinha: toda ação passa pela aprovação de alguém do time.
-- Painel do dono: os números que importam numa tela só, atualizados sozinhos.
+- Painel de dados: os números que importam numa tela só, atualizados sozinhos.
 
-Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, Operação, Assistente de IA e Painel do dono.
+Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, Operação, Assistente de IA e Painel de dados.
 
 ## Como funciona
 
