@@ -942,3 +942,18 @@ section:not(.hero){border-top:1px solid var(--hair)}
 
 .quem .lede+.lede{margin-top:16px}
 @media (max-width:345px){.nav .brand img{width:80px}}
+
+/* aplicativo (20/12): texto à esquerda, os dois celulares à direita */
+.mobile{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(36px,6vw,96px);align-items:center}
+.mobile .t2{max-width:15ch}
+.mobile .lede{margin-top:18px;max-width:46ch;color:var(--text-secondary)}
+.mobile-quem{list-style:none;margin:clamp(28px,3.5vw,44px) 0 0;padding:0;display:grid;gap:26px}
+.mobile-quem li{padding-top:20px;border-top:1px solid var(--hair);display:grid;gap:8px}
+.mobile-quem b{font:500 26px/1.15 var(--serif);color:var(--ink)}
+.mobile-quem p{color:var(--text-secondary);line-height:1.55;max-width:52ch}
+.lojas{list-style:none;margin:28px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:12px 28px}
+.lojas li{display:inline-flex;align-items:center;gap:9px;font:500 15px/1 var(--body);color:var(--text-secondary)}
+.lojas svg{width:18px;height:18px;fill:var(--ink)}
+.mobile-foto{margin:0;position:relative;aspect-ratio:4/5;border:1px solid var(--hair);border-radius:2px;overflow:hidden;background:radial-gradient(120% 80% at 70% 20%,rgba(217,149,28,.10),transparent 60%),var(--panel)}
+.mobile-foto img{display:block;width:100%;height:100%;object-fit:cover}
+@media (max-width:900px){.mobile{grid-template-columns:1fr}.mobile-foto{max-width:520px}}

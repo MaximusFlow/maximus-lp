@@ -16,6 +16,7 @@ Nome legal: Maximus Flow. CNPJ 69.163.198/0001-20.
 - Sistema sob medida: desenvolve sistemas do zero, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
 - Automação de processos com IA: tira as tarefas repetitivas (digitar, copiar, conferir, cobrar). Inclui atendimento no WhatsApp, follow-up comercial, postagens programadas e um assistente de IA que responde com os dados da empresa. A IA não age sozinha: toda ação passa pela aprovação de alguém do time.
 - Painel de dados: os números que importam numa tela só, atualizados sozinhos.
+- Aplicativo de celular: o aplicativo da empresa, ligado ao sistema, para o time usar no dia a dia (pedido, visita, foto, assinatura) e para os clientes da empresa (pedido, entrega, agendamento, avisos). A Maximus publica na App Store e no Google Play, com o nome e a marca da empresa.
 
 Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, Operação, Assistente de IA e Painel de dados.
 
