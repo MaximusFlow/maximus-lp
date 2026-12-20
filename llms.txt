@@ -13,7 +13,7 @@ Nome legal: Maximus Flow. CNPJ 69.163.198/0001-20.
 ## O que a Maximus faz
 
 - Diagnóstico da operação: mapeia processos e gargalos com cada pessoa do time e entrega a lista de prioridades, o que destrava a operação e dá resultado mais rápido.
-- Sistema sob medida: desenvolve sistemas do zero, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
+- Sistema e aplicativo mobile sob medida: desenvolve sistemas e aplicativos mobile do zero, para uso interno da empresa ou para os clientes dela, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
 - Automação de processos com IA: tira as tarefas repetitivas (digitar, copiar, conferir, cobrar). Inclui atendimento no WhatsApp, follow-up comercial, postagens programadas e um assistente de IA que responde com os dados da empresa. A IA não age sozinha: toda ação passa pela aprovação de alguém do time.
 - Painel de dados: os números que importam numa tela só, atualizados sozinhos.
 
@@ -44,7 +44,7 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 - Já temos um ERP. Por que contratar vocês? O ERP guarda os dados, mas não diz onde o trabalho trava. A Maximus começa antes: conversa com cada pessoa, encontra os gargalos e monta o passo a passo. Na maioria das vezes o ERP fica, e o que é construído conversa com ele.
 - Quanto tempo leva? A visita leva de 1 a 2 horas. O diagnóstico leva de 2 a 4 semanas, conforme o número de áreas da empresa. Depois, a construção começa pela prioridade número 1 e segue uma etapa de cada vez.
 - Vocês fazem a automação que a gente pedir? Primeiro a que der mais resultado, segundo a lista de prioridades do diagnóstico.
-- Vocês desenvolvem um sistema do zero? Sim, sistemas sob medida, do zero.
+- Vocês desenvolvem um sistema ou aplicativo do zero? Sim, sistemas e aplicativos mobile sob medida, do zero.
 - Quanto custa? A visita é gratuita. O diagnóstico tem um valor que depende do tamanho da empresa, informado na proposta, e é descontado 100% do projeto se a empresa seguir com a construção. Quem já sabe o sistema que precisa recebe direto a proposta de desenvolvimento.
 - Precisamos trocar o que usamos hoje? Não. O sistema se conecta com o que a empresa já usa.
 - E se o time não usar? O sistema nasce das conversas com cada pessoa e sai em partes testadas por quem vai usar. A Maximus acompanha o time até virar rotina.
