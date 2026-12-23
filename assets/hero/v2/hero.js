@@ -93,6 +93,10 @@ window.CENA = {"n":221,"par":[[0,0],[36,46],[68,78],[100,110],[132,142],[164,174
     const pega = async n => { const r = await fetch(url(n)); if (!r.ok) throw r.status; return r.blob(); };
     for (const p of [8, 4, 2, 1]) for (let i = 0; i < N; i += p) if (!fila.includes(i)) fila.push(i);
     try { const m = await createImageBitmap(await pega('capa')); if (g !== ger) return m.close(); capa = m; sujo = true; acordar(); } catch { /* fica o primeiro quadro */ }
+    // os quadros só descem depois que a página carregou: nem antes das fontes: não disputam a rede com o texto
+    if (document.readyState !== 'complete') await new Promise(r => addEventListener('load', r, { once: true }));
+    await document.fonts.ready;
+    if (g !== ger) return;
     let q = 0;
     const um = async () => {
       while (q < fila.length && g === ger) {
