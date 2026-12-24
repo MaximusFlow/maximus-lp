@@ -1,7 +1,7 @@
 # Written by CI from deploy/production on the main branch. Change it there, never on this branch.
 services:
   site:
-    image: ghcr.io/maximusflow/maximus-lp@sha256:eef8f3e9cb81ed376df92da5609d2cba33402b7857dfcb5e73df27f13d5cd158
+    image: ghcr.io/maximusflow/maximus-lp@sha256:d3b5dc6c8b6aa4d587ff07ab120003b48ee3119bda26904451eca0e2f50637d1
     container_name: maximus-lp
     restart: unless-stopped
     read_only: true
