@@ -1,30 +1,27 @@
-// Maximus v3, rodada 5 (10/12). Abertura com um texto só; formulários de visita e de sistema sob medida.
+// Maximus v3. Home: one form on the page for the first conversation. /site: the site form in a dialog.
 (() => {
   'use strict';
 
-  // ---------- WhatsApp: as duas portas ----------
+  // ---------- WhatsApp ----------
   const WHATSAPP = '5554999450868';
-  const WA = {
-    visita: 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nEmpresa:\nSetor:\nPessoas no time:',
-    orcamento: 'Oi, vim pelo site da Maximus. Quero um sistema sob medida para a minha empresa.\n\nEmpresa:\nO que o sistema precisa fazer:',
-    site: 'Oi, quero um site para a minha empresa.\n\nEmpresa:\nPessoas na empresa:'
-  };
   const waLink = t => 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t);
-  const dlg = { visita: document.getElementById('dlg-visita'), orcamento: document.getElementById('dlg-orcamento'), site: document.getElementById('dlg-site') };
-  function wire(sel, kind) {
-    document.querySelectorAll(sel).forEach(a => {
-      a.href = waLink(WA[kind]); a.target = '_blank'; a.rel = 'noopener';
-      const d = dlg[kind];
-      if (d && d.showModal) a.addEventListener('click', e => { e.preventDefault(); d.showModal(); if (matchMedia('(pointer: fine)').matches) d.querySelector('input').focus(); });
-    });
-  }
-  wire('a.wa', 'visita');
-  wire('a.wa-orc', 'orcamento');
-  wire('a.wa-site', 'site');
+
+  // /site: the buttons open the form dialog (without the dialog, they open WhatsApp)
+  const dlgSite = document.getElementById('dlg-site');
+  document.querySelectorAll('a.wa-site').forEach(a => {
+    a.href = waLink('Oi, quero um site para a minha empresa.\n\nEmpresa:\nPessoas na empresa:'); a.target = '_blank'; a.rel = 'noopener';
+    if (dlgSite && dlgSite.showModal) a.addEventListener('click', e => { e.preventDefault(); dlgSite.showModal(); if (matchMedia('(pointer: fine)').matches) dlgSite.querySelector('input').focus(); });
+  });
+
+  // home: the buttons scroll to the form on the page; with a mouse, the first field gets the cursor
+  const contato = document.querySelector('#contato .lead-form');
+  if (contato) document.querySelectorAll('a[href="#contato"]').forEach(a => a.addEventListener('click', () => {
+    if (matchMedia('(pointer: fine)').matches) setTimeout(() => contato.elements.nome.focus({ preventScroll: true }), 700);
+  }));
 
   // ---------- envia o contato ao MaxOS (Comercial > Prospecção) antes de abrir o WhatsApp ----------
   const LEAD_URL = 'https://os.maximusflow.com/api/public/sales/leads';
-  const LEAD_FORM = { visita: 'VISIT', orcamento: 'CUSTOM_SYSTEM', site: 'WEBSITE' };
+  const LEAD_FORM = { visita: 'VISIT', site: 'WEBSITE' };
   const query = new URLSearchParams(location.search);
   const fromAd = query.has('gclid') || query.get('utm_source') === 'google';
   function saveLead(lead) {
@@ -42,20 +39,18 @@
         employees: v('pessoas'), needs: tipos, request: v('dor'), source: v('origem'),
         page: location.pathname, campaign: query.get('utm_campaign') || '', clickId: query.get('gclid') || ''
       });
-      const text = f.dataset.kind === 'visita'
-        ? 'Oi, vim pelo site da Maximus e quero agendar uma visita.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (v('dor') ? '\nO que mais trava hoje: ' + v('dor') : '')
-        : f.dataset.kind === 'site'
+      const text = f.dataset.kind === 'site'
         ? 'Oi, quero um site para a minha empresa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (fromAd ? '\nComo conheci: anúncio do Google' : '')
-        : 'Oi, vim pelo site da Maximus e quero um sistema sob medida.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + (tipos ? '\nPreciso de: ' + tipos : '') + '\nO que o sistema precisa fazer: ' + v('dor');
+        : 'Oi, vim pelo site da Maximus e quero marcar a primeira conversa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (v('dor') ? '\nO que mais trava hoje: ' + v('dor') : '');
       const origem = v('origem');
       const link = waLink(text + (origem ? '\nComo conheci: ' + origem : ''));
       window.open(link, '_blank', 'noopener');
-      // a janela continua aberta com a confirmação: o navegador pode bloquear a aba do WhatsApp
+      // the confirmation stays on screen: the browser may block the WhatsApp tab
       e.preventDefault();
       const done = f.parentElement.querySelector('.form-done');
       done.querySelector('a').href = link;
       f.hidden = true; done.hidden = false;
-      done.querySelector('h2').focus();
+      done.querySelector('[tabindex="-1"]').focus();
       f.reset();
     });
     f.parentElement.addEventListener('close', () => { f.hidden = false; f.parentElement.querySelector('.form-done').hidden = true; });
