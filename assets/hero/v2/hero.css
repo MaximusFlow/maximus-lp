@@ -57,11 +57,12 @@
 @media (max-width:820px),(max-aspect-ratio:4/5){
   .solucoes .copy{top:74px;transform:none;width:auto;right:var(--gutter)}
   .hero.solucoes .t1{font-size:clamp(23px,min(6.7vw,3.5vh),46px);line-height:1.12;text-wrap:pretty}
-  .solucoes .sub,.solucoes .cta-note{display:none}
+  .solucoes .cta-note{display:none}
+  .hero.solucoes .sub{display:block;margin-top:10px;font-size:15px;line-height:1.45;max-width:42ch}
   .hero.solucoes .cta-row{margin-top:14px;flex-wrap:nowrap;gap:14px}
   .solucoes .cta-row .btn{white-space:nowrap;padding-left:14px;padding-right:14px}
   .solucoes .cta-alt{font-size:14px;line-height:1.2;padding:8px 0}
-  .cena{left:0;top:calc(86px + min(27vw,14vh) + 62px)}
+  .cena{left:0;top:calc(86px + min(27vw,14vh) + 62px + 76px)}
   .cena canvas{-webkit-mask-image:none;mask-image:none}
   .role{bottom:calc(100vh - 100svh + 12px)}
   .ex{bottom:calc(100vh - 100svh + 10px);left:auto;right:14px;font-size:13px}

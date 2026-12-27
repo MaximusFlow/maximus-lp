@@ -382,18 +382,9 @@ html:not(.js) .reveal > *{opacity:1;transform:none}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq details p{padding:0 0 24px;color:var(--text-secondary);max-width:62ch}
 
-/* chamada final: as duas portas */
+/* chamada final dos cases */
 .final{text-align:center;display:flex;flex-direction:column;align-items:center;gap:36px;padding-bottom:clamp(100px,12vw,160px)!important}
 .final .t1{max-width:16ch}
-.portas{display:grid;grid-template-columns:1fr 1fr;gap:16px;width:100%;max-width:980px;text-align:left}
-.porta{border-radius:18px;padding:clamp(24px,3vw,36px);background:var(--panel);border:1px solid rgba(124,137,150,.3);display:flex;flex-direction:column;gap:12px;align-items:flex-start}
-.porta h3{font:600 clamp(21px,1.9vw,26px)/1.2 var(--display)}
-.porta p{color:var(--text-secondary);margin-bottom:12px}
-.porta .btn{margin-top:auto}
-.porta-main{background:var(--ink);color:#fff;border-color:var(--ink)}
-.porta-main p{color:#B5BDC4}
-.porta-main :focus-visible{outline-color:#fff}
-@media (max-width:720px){.portas{grid-template-columns:1fr}.porta .btn{white-space:normal}}
 
 /* rodapé */
 .foot{background:var(--ink);color:#B5BDC4;padding:72px var(--gutter) 28px;font-size:15px}
@@ -578,11 +569,6 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .faq summary{font:500 clamp(18px,1.4vw,20px)/1.35 var(--display)}
 .faq summary::after{color:var(--accent)}
 
-/* portas */
-.porta{border-radius:2px;background:var(--panel);border-color:var(--hair)}
-.porta h3{font:500 clamp(28px,2.5vw,36px)/1.08 var(--serif)}
-.porta-main{background:var(--raise);color:var(--ink);border-color:rgba(217,149,28,.55)}
-.porta-main p{color:var(--text-secondary)}
 
 /* rodapé */
 .foot{background:var(--black);color:var(--text-secondary);border-top:1px solid var(--hair)}
@@ -906,11 +892,6 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .cta-row{align-items:center}
 .cta-alt{font:500 15px/1.3 var(--body);color:var(--ink);text-decoration:underline;text-decoration-color:rgba(236,230,218,.35);text-underline-offset:4px;padding:12px 4px;min-height:44px;display:inline-flex;align-items:center}
 .cta-alt:hover{text-decoration-color:var(--accent)}
-/* clientes: logos viram links para os cases */
-.cli-link{display:flex;flex-direction:column;align-items:center;gap:20px;text-decoration:none;color:inherit;padding:8px 12px;border-radius:4px}
-.cli-link img{transition:opacity .25s var(--ease)}
-.cli-link:hover img{opacity:.75}
-.cli-grid .cli-case{font:400 11px/1 var(--mono);letter-spacing:.08em;text-transform:none;color:var(--accent);border-bottom:1px solid currentColor;padding-bottom:4px}
 /* dores: lista corrida com marcador âmbar, sem cartão */
 .dor-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(28px,4vw,64px)}
 .dor{border-top:0;border-bottom:1px solid var(--hair);padding:24px 0 24px 36px}
@@ -930,9 +911,8 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .legal .pg-faq summary{font-size:19px}
 
 /* ===== 17/12: botão para a página de sites (/site) ===== */
-.nav>.btn.wa{white-space:nowrap;gap:0}
-.nav>.btn.wa::before{margin-right:12px}
-@media (max-width:520px){.nav>.btn.wa span{display:none}.nav>.btn.wa::before{margin-right:8px}}
+.nav-cta{white-space:nowrap;gap:0}
+@media (max-width:520px){.nav-cta span{display:none}}
 @media (max-width:389px){.nav .brand img{height:auto;width:104px}}
 
 .quem .lede+.lede{margin-top:16px}
@@ -952,3 +932,55 @@ section:not(.hero){border-top:1px solid var(--hair)}
 .mobile-foto{margin:0;position:relative;aspect-ratio:4/5;border:1px solid var(--hair);border-radius:2px;overflow:hidden;background:var(--panel)}
 .mobile-foto img{display:block;width:100%;height:100%;object-fit:cover}
 @media (max-width:900px){.mobile{grid-template-columns:1fr}.mobile-foto{max-width:520px}}
+
+/* ===== 27/12: diagnóstico como porta única, formulário na página ===== */
+/* o diagnóstico por dentro: resumo fixo à esquerda, detalhes à direita */
+.diag{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(40px,6vw,96px);align-items:start}
+.diag-head{position:sticky;top:112px}
+.diag-head .t2{max-width:14ch}
+.diag-head .lede{margin-top:20px}
+.diag-fatos{margin:clamp(32px,4vw,48px) 0 0;display:grid;grid-template-columns:1fr 1fr;gap:28px 24px}
+.diag-fatos div{display:grid;gap:8px;align-content:start}
+.diag-fatos dt{font:500 clamp(26px,2.3vw,34px)/1.05 var(--serif);color:var(--accent)}
+.diag-fatos dd{margin:0;font-size:15px;line-height:1.45;color:var(--text-secondary)}
+.diag-corpo{display:grid;gap:clamp(40px,5vw,64px)}
+.diag-corpo h3{font:500 clamp(26px,2.3vw,34px)/1.1 var(--serif);color:var(--ink);margin-bottom:24px}
+.diag-como{list-style:none;margin:0;padding:0;display:grid;gap:24px}
+.diag-como li{display:grid;gap:8px}
+.diag-como b{font:600 18px/1.3 var(--display);color:var(--ink)}
+.diag-como p{color:var(--text-secondary);line-height:1.55;max-width:56ch}
+.diag-pacote{padding:clamp(28px,3vw,40px);background:var(--panel);border:1px solid var(--hair);border-radius:2px}
+.diag-entregas{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:28px 32px}
+.diag-entregas li{display:grid;gap:8px;align-content:start;padding-left:20px;box-shadow:inset 2px 0 0 var(--accent)}
+.diag-entregas b{font:600 17px/1.3 var(--display);color:var(--ink)}
+.diag-entregas span{font-size:15px;line-height:1.5;color:var(--text-secondary)}
+.diag-gera p{font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:var(--ink);opacity:.86;max-width:56ch}
+.diag-gera .btn{margin-top:28px}
+@media (max-width:900px){.diag{grid-template-columns:1fr}.diag-head{position:static}}
+@media (max-width:560px){.diag-entregas{grid-template-columns:1fr;gap:24px}.diag-fatos{gap:24px 16px}}
+
+/* contato: o que o formulário faz à esquerda, o formulário à direita */
+.contato{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(40px,6vw,96px);align-items:start;border-top:1px solid var(--hair);padding-bottom:clamp(100px,12vw,160px)!important}
+.contato-txt .t2{max-width:14ch}
+.contato-txt .lede{margin-top:20px}
+.contato-passos{list-style:none;margin:clamp(32px,4vw,48px) 0 0;padding:0;display:grid;gap:28px;counter-reset:passo}
+.contato-passos li{display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:20px;row-gap:8px}
+.contato-passos li::before{counter-increment:passo;content:counter(passo);grid-row:span 2;width:44px;height:44px;display:grid;place-items:center;border-radius:2px;background:var(--accent);color:var(--black);font:600 17px/1 var(--display)}
+.contato-passos b{align-self:center;font:500 clamp(22px,1.8vw,26px)/1.2 var(--serif);color:var(--ink)}
+.contato-passos p{color:var(--text-secondary);line-height:1.55;max-width:46ch}
+.contato-card{background:var(--raise);border:1px solid var(--hair);border-radius:2px;color-scheme:dark}
+.contato-card .lead-form{padding:clamp(24px,3vw,40px)}
+.contato-card .form-end{flex-direction:column-reverse;align-items:stretch;gap:16px}
+.contato-card .form-end .btn{width:100%}
+.contato-card .lgpd{max-width:none}
+.contato-card .form-done{padding:clamp(28px,3vw,40px)}
+.contato-card .form-done h3{font:500 clamp(28px,2.4vw,36px)/1.1 var(--serif)}
+.contato-card .form-done h3:focus{outline:0}
+@media (max-width:900px){.contato{grid-template-columns:1fr}}
+@media (max-width:640px){.contato-card .lead-form{padding:24px 20px}}
+
+/* rodapé: contato em texto, sem levar para fora da página */
+.foot-col p{margin:0;color:var(--text-secondary);overflow-wrap:anywhere}
+.nav nav a{white-space:nowrap}
+@media (max-width:1180px){.nav{gap:20px}.nav nav{gap:18px}}
+.contato-card .lead-form{align-items:end}
