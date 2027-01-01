@@ -1,31 +1,19 @@
 # Maximus
 
-> A Maximus descobre onde a operação de empresas de serviços trava, constrói o sistema sob medida e as automações com IA, e acompanha até virar rotina. Fica em Nova Petrópolis, RS.
+> Assessoria em IA para comissárias, agentes de carga e tradings: diagnóstico da operação e implementação de agentes de IA, automações e sistemas sob medida no comercial, no operacional e no financeiro.
 
 <!-- URL CANÔNICA: https://maximusflow.com/ . Aparece também nos JSON-LD, em og:url/og:image/twitter:image, robots.txt, sitemap.xml e llms.txt. -->
 
-A Maximus é uma assessoria de estratégia com IA e automações: entende a operação da empresa, constrói o sistema dela e acompanha o resultado. Começou em 2025, construindo automações e sistemas para empresas de todo o Brasil, e também da Espanha, dos Estados Unidos e da Austrália. Os sócios são Marco Hartz e Gustavo, técnicos em Informática pelo IFRS, Campus Feliz, onde se conheceram durante o curso.
-
-Atende empresas de serviços. Tudo começa por uma conversa online e gratuita com um dos sócios. Na Serra Gaúcha e no Vale do Caí, a Maximus também pode ir até a empresa.
+A Maximus é uma assessoria em IA para empresas de comércio exterior: comissárias, agentes de carga e tradings. Começou em 2025, construindo automações e sistemas para empresas de todo o Brasil, e também da Espanha, dos Estados Unidos e da Austrália. Os sócios são Marco Hartz e Gustavo, técnicos em Informática pelo IFRS, Campus Feliz, onde se conheceram durante o curso.
 
 Nome legal: Maximus Flow. CNPJ 69.163.198/0001-20.
 
-## O que a Maximus faz
-
-- Diagnóstico da operação (a porta de entrada): mapeia processos e gargalos com cada área, mede quanto cada gargalo custa e entrega o plano do que resolver primeiro. Depois, a equipe da Maximus constrói o que resolve.
-- Sistema sob medida: desenvolve sistemas do zero, feitos para o jeito que a empresa trabalha. Conecta com o que a empresa já usa e substitui só o que está atrapalhando.
-- Automação de processos com IA: tira as tarefas repetitivas (digitar, copiar, conferir, cobrar). Inclui atendimento no WhatsApp, follow-up comercial, postagens programadas e um assistente de IA que responde com os dados da empresa. A IA não age sozinha: toda ação passa pela aprovação de alguém do time.
-- Painel de dados: os números que importam numa tela só, atualizados sozinhos.
-- Aplicativo de celular: o aplicativo da empresa, ligado ao sistema, para o time usar no dia a dia (pedido, visita, foto, assinatura) e para os clientes da empresa (pedido, entrega, agendamento, avisos). A Maximus publica na App Store e no Google Play, com o nome e a marca da empresa.
-
-Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, Operação, Assistente de IA e Painel de dados.
-
 ## Como funciona
 
-1. Conversa (online, gratuita): a empresa conta como funciona e onde trava, e recebe a proposta do diagnóstico, com prazo e valor.
-2. Diagnóstico (2 a 4 semanas, conforme o número de áreas, conduzido por um sócio): conversas com o diretor e os sócios, com o gestor de cada área e com 1 ou 2 pessoas de cada área, de 10 a 18 conversas. Cada gargalo é medido em horas do time, erros e retrabalho, vendas paradas e capacidade. A empresa recebe o mapa dos processos, os gargalos e quanto cada um custa, o mapa das ferramentas (o que integrar e o que substituir), os ganhos rápidos da primeira semana e o plano de 30, 60 e 90 dias, apresentados ao vivo para os sócios. O diagnóstico tem valor próprio, informado na proposta, e é descontado 100% do projeto de quem segue com a construção.
-3. Construção sob medida (por etapas): começa pela prioridade número 1 do plano e segue uma de cada vez. A ordem segue o gargalo da operação, não o pedido.
-4. Acompanhamento (contínuo): ajustes, documentação e acompanhamento. O sistema fica no ar 24 horas, com aviso automático se algo cair.
+1. Diagnóstico gratuito: Você conta como a operação funciona hoje. A gente aponta os primeiros gargalos e explica como seria o mapeamento completo da operação no seu caso.
+2. Mapping: Fazemos reuniões com a diretoria e com o time, mapeamos cada tarefa e montamos o plano do que resolver primeiro.
+3. Implementação: Agentes de IA, automações e sistemas sob medida, começando pela prioridade número 1, ligados ao que vocês já usam.
+4. Acompanhamento: Ajustamos, treinamos o time e acompanhamos o resultado. Tudo fica no ar 24 horas.
 
 ## Segurança e propriedade
 
@@ -42,27 +30,21 @@ Módulos de exemplo do sistema: Comercial, Automações comerciais, Financeiro, 
 
 ## Perguntas frequentes
 
-- Já temos um ERP. Por que contratar vocês? O ERP guarda os dados, mas não diz onde o trabalho trava. A Maximus começa antes: conversa com cada pessoa, encontra os gargalos e monta o passo a passo. Na maioria das vezes o ERP fica, e o que é construído conversa com ele.
-- Quanto tempo leva? O diagnóstico leva de 2 a 4 semanas, conforme o número de áreas da empresa. Depois, a construção começa pela prioridade número 1 e segue uma etapa de cada vez.
-- Vocês fazem a automação que a gente pedir? Primeiro a que der mais resultado, segundo a lista de prioridades do diagnóstico.
-- Vocês desenvolvem um sistema do zero? Sim, sistemas sob medida, do zero. A construção começa pelo que o diagnóstico mostrar como prioridade.
-- E se eu já sei o sistema que preciso? Se o que a empresa pensou resolve a causa do problema, a Maximus vai direto para a proposta da construção. Se resolve só o sintoma, o diagnóstico vem antes.
-- Quanto custa? A primeira conversa é gratuita. O diagnóstico tem um valor que depende do número de pessoas na empresa, informado na proposta, e é descontado 100% do projeto se a empresa seguir com a construção.
-- Precisamos trocar o que usamos hoje? Não. O sistema se conecta com o que a empresa já usa.
-- E se o time não usar? O sistema nasce das conversas com cada pessoa e sai em partes testadas por quem vai usar. A Maximus acompanha o time até virar rotina.
-- A IA mexe nas coisas sozinha? Não. Ela responde, sugere e prepara; toda ação passa pela aprovação de alguém do time.
-- De quem são o sistema e os dados? Da empresa cliente.
-- A conversa é presencial? A primeira conversa é online, por vídeo. Na Serra Gaúcha e no Vale do Caí, a Maximus também pode ir até a empresa.
+- Nosso time precisa parar para implementar? Não. O time só participa das reuniões do Mapping e dos testes. A implementação é feita por etapas, começando pela prioridade número 1, e treinamos as pessoas antes de cada parte entrar na rotina.
+- Já usamos Conexos, Fazcomex ou Logcomex. Por que vocês? O sistema do setor continua. A gente implementa em volta dele o que ele não cobre: agentes de IA, automações, margem por processo, custo previsto contra custo real e follow-up de cotação.
+- Quanto custa e quanto tempo leva? O diagnóstico gratuito é a primeira conversa, online. O Mapping é feito em reuniões com o time, então o prazo e o valor dependem do tamanho da empresa. Se vocês seguirem com a implementação, esse valor é descontado integralmente do projeto.
+- De quem são o sistema e os dados? Da sua empresa. Os dados ficam num servidor só de vocês, cada pessoa vê só o que é dela e a IA não age sem a aprovação de alguém do time. Se um dia vocês encerrarem com a gente, nada é desligado.
+- Vocês fazem aplicativo de celular? Sim, como módulo opcional. Fazemos o aplicativo para o seu time e para os seus clientes acompanharem os processos, ligado ao mesmo sistema e publicado na App Store e no Google Play com a marca da sua empresa.
 
 ## Contato
 
-- Agendar a primeira conversa (online, gratuita e sem compromisso): formulário em [maximusflow.com/#contato](https://maximusflow.com/#contato) ou WhatsApp [+55 54 99945-0868](https://wa.me/5554999450868)
+- Pedir o diagnóstico gratuito (primeira conversa, online): formulário em [maximusflow.com/#contato](https://maximusflow.com/#contato) ou WhatsApp [+55 54 99945-0868](https://wa.me/5554999450868)
 - E-mail: [marco.hartz@maximusflow.com](mailto:marco.hartz@maximusflow.com)
 - LinkedIn de Marco Hartz: [linkedin.com/in/marcoavhartz](https://www.linkedin.com/in/marcoavhartz/)
 
 ## Páginas
 
-- [Página inicial](https://maximusflow.com/): o que a Maximus faz, como funciona, o diagnóstico por dentro, segurança, quem somos, perguntas frequentes e o formulário da primeira conversa
+- [Página inicial](https://maximusflow.com/): o Mapping, como funciona, o sistema, quem somos, perguntas frequentes e o formulário do diagnóstico gratuito
 - [Site em 7 dias](https://maximusflow.com/site/): site de uma página para empresas, no ar em 7 dias a partir do material completo, com WhatsApp, Google Meu Negócio, domínio e e-mail configurados, plaquinha de avaliação do Google inclusa, preparado para busca (SEO), respostas de IA (AIEO) e carregamento rápido
 - [Política de privacidade](https://maximusflow.com/privacidade.html): como os dados pessoais são tratados, conforme a LGPD
 - [Termos de uso](https://maximusflow.com/termos.html): regras de uso do site, primeira conversa e propostas

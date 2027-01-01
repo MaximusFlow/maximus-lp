@@ -1,13 +1,13 @@
 {
   "name": "Maximus",
   "short_name": "Maximus",
-  "description": "Sistema sob medida e automação de processos com IA para empresas de serviços.",
+  "description": "IA, automação e sistemas sob medida para o comércio exterior.",
   "lang": "pt-BR",
   "start_url": "/",
   "scope": "/",
   "display": "browser",
-  "background_color": "#0E0D0B",
-  "theme_color": "#0E0D0B",
+  "background_color": "#061A21",
+  "theme_color": "#061A21",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
