@@ -33,7 +33,7 @@
     f.addEventListener('submit', e => {
       if (e.submitter && e.submitter.value === 'cancel') return;
       const v = n => (f.elements[n] ? f.elements[n].value.trim() : '');
-      const tipos = [...f.querySelectorAll('input[name="tipo"]:checked')].map(c => c.value).join(', ');
+      const tipos = [...f.querySelectorAll('input[name="tipo"]:checked')].map(c => c.value).join(', ') || v('tipo');
       saveLead({
         form: LEAD_FORM[f.dataset.kind], name: v('nome'), email: v('email'), phone: v('telefone'), company: v('empresa'),
         employees: v('pessoas'), needs: tipos, request: v('dor'), source: v('origem'),
@@ -41,7 +41,7 @@
       });
       const text = f.dataset.kind === 'site'
         ? 'Oi, quero um site para a minha empresa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (fromAd ? '\nComo conheci: anúncio do Google' : '')
-        : 'Oi, vim pelo site da Maximus e quero marcar a primeira conversa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + '\nPessoas na empresa: ' + v('pessoas') + (v('dor') ? '\nO que mais trava hoje: ' + v('dor') : '');
+        : 'Oi, vim pelo site da Maximus e quero marcar a primeira conversa.\n\nNome: ' + v('nome') + '\nWhatsApp: ' + v('telefone') + '\nEmpresa: ' + v('empresa') + (v('tipo') ? '\nSegmento: ' + v('tipo') : '') + '\nTamanho do time: ' + v('pessoas') + (v('dor') ? '\nO que mais trava hoje: ' + v('dor') : '');
       const origem = v('origem');
       const link = waLink(text + (origem ? '\nComo conheci: ' + origem : ''));
       window.open(link, '_blank', 'noopener');

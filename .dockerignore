@@ -35,5 +35,9 @@ assets/logos/casagrande.png
 assets/logos/super-render.png
 assets/img/marco.jpg
 assets/img/gustavo.jpg
+# Home before 2027-01-01
+assets/hero/v2
+assets/video
+assets/app
 # Self-hosted fonts (option A, not used): remove this line if the <head> starts using assets/fonts
 assets/fonts
